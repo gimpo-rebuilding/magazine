@@ -1,0 +1,360 @@
+{
+  "updated": "2026-12-04",
+  "districts": [
+    [
+      "고촌읍",
+      "사우동",
+      "풍무동"
+    ],
+    [
+      "김포본동",
+      "장기동"
+    ],
+    [
+      "통진읍",
+      "양촌읍",
+      "대곶면",
+      "월곶면",
+      "하성면",
+      "구래동"
+    ],
+    [
+      "장기본동",
+      "마산동",
+      "운양동"
+    ]
+  ],
+  "people": [
+    {
+      "name": "김주영",
+      "role": "국회의원",
+      "party": "더불어민주당",
+      "district": "김포시갑",
+      "source": "https://www.assembly.go.kr/",
+      "phone": "",
+      "pledges": [
+        "서울지하철 5호선 예타 면제 및 조기 착공",
+        "풍무2역·김포경찰서역 신설",
+        "감정역 환승역 지정",
+        "마을버스 증차 및 김포시내 30분 이동",
+        "풍무역세권 대학병원 유치",
+        "그린벨트 해제 및 테크기업 유치"
+      ],
+      "pledgeSource": "https://policy.nec.go.kr/"
+    },
+    {
+      "name": "박상혁",
+      "role": "국회의원",
+      "party": "더불어민주당",
+      "district": "김포시을",
+      "source": "https://www.assembly.go.kr/",
+      "phone": "",
+      "pledges": [
+        "서울지하철 5호선 연장 예타 면제",
+        "김포 북부권 발전",
+        "주거·산업·환경이 조화를 이루는 도시 조성"
+      ],
+      "pledgeSource": "https://policy.nec.go.kr/"
+    },
+    {
+      "name": "이기형",
+      "role": "김포시장",
+      "party": "더불어민주당",
+      "district": "김포시 전역",
+      "source": "https://www.gimpo.go.kr/portal/index.do",
+      "phone": "",
+      "pledges": [
+        "5호선·인천2호선 연장, GTX-D 강남 직결 추진",
+        "일산대교 전면 무료화, 수요응답형 버스 확대",
+        "교통소외지역 통학 지원, 아동 자립펀드",
+        "제2통합사회복지관, 출산지원금 확대",
+        "지역화폐 할인 충전 한도 확대",
+        "청소년복합문화센터, 라베니체 활성화",
+        "공공목욕탕 건립, 공원 물놀이장 확충"
+      ],
+      "pledgeSource": "https://www.gimpo.go.kr/portal/index.do",
+      "pledgeLabel": "민선 9기 주요 추진 약속 (공약실천계획과 구분)"
+    },
+    {
+      "name": "최명진",
+      "role": "경기도의원",
+      "party": "더불어민주당",
+      "district": "1선거구",
+      "source": "https://www.ggc.go.kr/site/regional/city/31",
+      "phone": "",
+      "pledges": [
+        "5호선 연장 조속 추진",
+        "풍무2역 신설",
+        "경로당 주 5일 점심 지원",
+        "통합돌봄 거점 구축",
+        "김포페이 고도화"
+      ],
+      "pledgeSource": "https://www.kyeonggi.com/article/20260526580555"
+    },
+    {
+      "name": "채신덕",
+      "role": "경기도의원",
+      "party": "더불어민주당",
+      "district": "2선거구",
+      "source": "https://www.ggc.go.kr/site/regional/city/31",
+      "phone": "",
+      "pledges": [],
+      "pledgeSource": ""
+    },
+    {
+      "name": "신명순",
+      "role": "경기도의원",
+      "party": "더불어민주당",
+      "district": "3선거구",
+      "source": "https://www.ggc.go.kr/site/regional/city/31",
+      "phone": "",
+      "pledges": [],
+      "pledgeSource": ""
+    },
+    {
+      "name": "김철환",
+      "role": "경기도의원",
+      "party": "더불어민주당",
+      "district": "4선거구",
+      "source": "https://www.ggc.go.kr/site/regional/city/31",
+      "phone": "",
+      "pledges": [],
+      "pledgeSource": ""
+    },
+    {
+      "name": "김계순",
+      "role": "김포시의원",
+      "party": "더불어민주당",
+      "district": "가선거구",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8600",
+      "pledges": [],
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "title": "의장"
+    },
+    {
+      "name": "진병삼",
+      "role": "김포시의원",
+      "party": "더불어민주당",
+      "district": "가선거구",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8613",
+      "pledges": [
+        "고촌 아라마리나 해양레저교육센터",
+        "풍무역세권 인하대 메디컬캠퍼스",
+        "사우동 스마트 골목상권"
+      ],
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "pledgeLabel": "선거 당시 발표 자료 · 선거공보 원문 대조 예정"
+    },
+    {
+      "name": "박재영",
+      "role": "김포시의원",
+      "party": "국민의힘",
+      "district": "가선거구",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8610",
+      "pledges": [
+        "도시숲 및 지하 공영주차장 조성",
+        "풍무역·고촌역 공공자전거 대여소 신설"
+      ],
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "pledgeLabel": "공약 수집 자료 · 선거공보 원문 대조 예정"
+    },
+    {
+      "name": "김기남",
+      "role": "김포시의원",
+      "party": "더불어민주당",
+      "district": "나선거구",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8606",
+      "pledges": [],
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "title": "도시환경위원장"
+    },
+    {
+      "name": "전하준",
+      "role": "김포시의원",
+      "party": "더불어민주당",
+      "district": "나선거구",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8603",
+      "pledges": [],
+      "pledgeSource": "https://policy.nec.go.kr/"
+    },
+    {
+      "name": "황성석",
+      "role": "김포시의원",
+      "party": "국민의힘",
+      "district": "나선거구",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8601",
+      "pledges": [],
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "title": "부의장"
+    },
+    {
+      "name": "유매희",
+      "role": "김포시의원",
+      "party": "더불어민주당",
+      "district": "다선거구",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8605",
+      "pledges": [],
+      "pledgeSource": "https://policy.nec.go.kr/"
+    },
+    {
+      "name": "김재상",
+      "role": "김포시의원",
+      "party": "더불어민주당",
+      "district": "다선거구",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8614",
+      "pledges": [],
+      "pledgeSource": "https://policy.nec.go.kr/"
+    },
+    {
+      "name": "조한석",
+      "role": "김포시의원",
+      "party": "국민의힘",
+      "district": "다선거구",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8604",
+      "pledges": [],
+      "pledgeSource": "https://policy.nec.go.kr/"
+    },
+    {
+      "name": "이희성",
+      "role": "김포시의원",
+      "party": "더불어민주당",
+      "district": "라선거구",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8609",
+      "pledges": [],
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "title": "의회운영위원장"
+    },
+    {
+      "name": "정영혜",
+      "role": "김포시의원",
+      "party": "더불어민주당",
+      "district": "라선거구",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8607",
+      "pledges": [],
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "title": "행정복지위원장"
+    },
+    {
+      "name": "김현주",
+      "role": "김포시의원",
+      "party": "국민의힘",
+      "district": "라선거구",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8611",
+      "pledges": [],
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "title": "윤리특별위원장"
+    },
+    {
+      "name": "박세진",
+      "role": "김포시의원",
+      "party": "더불어민주당",
+      "district": "비례대표",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8608",
+      "pledges": [],
+      "pledgeSource": "https://policy.nec.go.kr/"
+    },
+    {
+      "name": "반주영",
+      "role": "김포시의원",
+      "party": "국민의힘",
+      "district": "비례대표",
+      "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "phone": "031-5186-8612",
+      "pledges": [],
+      "pledgeSource": "https://policy.nec.go.kr/"
+    }
+  ],
+  "contacts": [
+    [
+      "일반 민원",
+      "민원콜센터",
+      "031-980-2114",
+      "https://www.gimpo.go.kr/portal/sub.do?key=1009"
+    ],
+    [
+      "가족관계등록",
+      "가족관계팀",
+      "031-980-2711",
+      "https://www.gimpo.go.kr/portal/selectEmployeeGuidanceList.do?deptCode=40900000000&key=1249"
+    ],
+    [
+      "여권 발급",
+      "여권팀",
+      "031-980-2700",
+      "https://www.gimpo.go.kr/portal/selectEmployeeGuidanceList.do?deptCode=40900000000&key=1249"
+    ],
+    [
+      "주민등록·인감",
+      "민원행정팀",
+      "031-980-2705",
+      "https://www.gimpo.go.kr/portal/selectEmployeeGuidanceList.do?deptCode=40900000000&key=1249"
+    ],
+    [
+      "불법주정차",
+      "주차질서팀",
+      "031-980-5955",
+      "https://www.safetyreport.go.kr/"
+    ],
+    [
+      "대형폐기물",
+      "배출 신고",
+      "031-980-2765",
+      "https://www.gimpo.go.kr/portal/contents.do?key=1437"
+    ],
+    [
+      "도로 파임·포트홀",
+      "도로보수팀",
+      "031-5186-4572",
+      "https://www.gimpo.go.kr/portal/selectEmployeeGuidanceList.do?deptCode=40900000000&key=1249"
+    ],
+    [
+      "상수도",
+      "맑은물사업본부",
+      "031-5186-4416",
+      "https://www.gimpo.go.kr/portal/selectEmployeeGuidanceList.do?deptCode=40900000000&key=1249"
+    ]
+  ],
+  "services": [
+    [
+      "일반 행정민원",
+      "https://www.epeople.go.kr/"
+    ],
+    [
+      "증명서 발급",
+      "https://www.gov.kr/"
+    ],
+    [
+      "안전·불법주정차 신고",
+      "https://www.safetyreport.go.kr/"
+    ],
+    [
+      "지방세 납부",
+      "https://www.wetax.go.kr/"
+    ],
+    [
+      "생활쓰레기",
+      "https://m.gimpo.go.kr/portal/contents.do?key=2723"
+    ],
+    [
+      "대형폐기물",
+      "https://www.gimpo.go.kr/portal/contents.do?key=1437"
+    ],
+    [
+      "담당 공무원 검색",
+      "https://www.gimpo.go.kr/portal/selectEmployeeGuidanceList.do?deptCode=40900000000&key=1249"
+    ]
+  ]
+}
