@@ -24,7 +24,16 @@ for a in data['articles']:
     if a.get('image'):
         im=f'<figure><img src="{e(url+a["image"])}" alt="{e(a.get("imageAlt"))}" style="width:100%;height:auto">'+(f'<figcaption>{e(a["imageCaption"])}</figcaption>' if a.get('imageCaption') else '')+'</figure>'
     body=f'<article class="article"><a href="{url}?section={e(a["category"])}">{e(cats.get(a["category"]))}</a><h1>{e(a["title"])}</h1><div class="date">{e(a["date"])} · {e(a.get("type"))}</div>'
-    body+=(im if a.get('imagePlacement')!='after-body' else '')+''.join(f'<p>{e(p)}</p>' for p in a['body'])+(im if a.get('imagePlacement')=='after-body' else '')
+    if a.get('imagePlacement') not in ('after-body','thumbnail-only'):
+        body+=im
+    for i,p in enumerate(a['body']):
+        heading=a.get('headings',{}).get(str(i))
+        if heading: body+=f'<h2 class="feature-heading">{e(heading)}</h2>'
+        body+=f'<p>{e(p)}</p>'
+        for f in a.get('figures',[]):
+            if f.get('after')==i and f.get('image','').startswith('assets/'):
+                body+=f'<figure class="feature-figure"><img src="{e(url+f["image"])}" alt="{e(f.get("alt"))}"><figcaption>{e(f.get("caption"))}</figcaption></figure>'
+    if a.get('imagePlacement')=='after-body': body+=im
     body+='<div class="sources"><h2>원문 및 자료</h2>'+''.join(f'<p><a href="{e(s["url"])}">{e(s["label"])}</a></p>' for s in a.get('sources',[]) if s['url'].startswith(('https://','http://')))+'</div>'+f'<p><a href="{url}">김포 매거진 홈</a></p></article>'
     page=re.sub(r'<title>.*?</title>.*?(?=<link rel="stylesheet")',lambda _:f'<title>{e(a["title"])} | 김포 매거진</title>'+meta(a),template,count=1,flags=re.S)
     page=re.sub(r'<script defer src="[^"]+"></script>','',page)
