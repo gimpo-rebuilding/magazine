@@ -1,0 +1,53 @@
+from pathlib import Path
+import json, html, re
+from datetime import datetime, timezone, timedelta
+from email.utils import format_datetime
+from xml.etree import ElementTree as ET
+root=Path(__file__).resolve().parents[1]
+url='https://gimpo-rebuilding.github.io/magazine/'
+data=json.loads((root/'content/articles.json').read_text(encoding='utf-8'))
+cats=dict(json.loads((root/'config/site.json').read_text(encoding='utf-8'))['categories'])
+e=lambda x:html.escape(str(x or ''),quote=True)
+loc=lambda a:url+'articles/'+a['id']+'.html'
+index=root/'index.html'
+template=index.read_text(encoding='utf-8')
+def main_replace(s, body):
+    return re.sub(r'(<main\b[^>]*>).*?(</main>)',lambda m:m[1]+body+m[2],s,count=1,flags=re.S)
+def meta(a):
+    return f'<meta name="description" content="{e(a.get("summary"))}"><link rel="canonical" href="{loc(a)}"><meta property="og:title" content="{e(a["title"])}"><meta property="og:description" content="{e(a.get("summary"))}"><meta property="og:url" content="{loc(a)}"><meta property="og:type" content="article">'+(f'<meta property="og:image" content="{e(url+a["image"])}">' if a.get('image') else '')+f'<link rel="alternate" type="application/rss+xml" title="김포 매거진 RSS" href="{url}rss.xml">'
+articles=root/'articles'
+articles.mkdir(exist_ok=True)
+for a in data['articles']:
+    assert re.fullmatch('[a-z0-9-]+',a['id'])
+    im=''
+    if a.get('image'):
+        im=f'<figure><img src="{e(url+a["image"])}" alt="{e(a.get("imageAlt"))}" style="width:100%;height:auto">'+(f'<figcaption>{e(a["imageCaption"])}</figcaption>' if a.get('imageCaption') else '')+'</figure>'
+    body=f'<article class="article"><a href="{url}?section={e(a["category"])}">{e(cats.get(a["category"]))}</a><h1>{e(a["title"])}</h1><div class="date">{e(a["date"])} · {e(a.get("type"))}</div>'
+    body+=(im if a.get('imagePlacement')!='after-body' else '')+''.join(f'<p>{e(p)}</p>' for p in a['body'])+(im if a.get('imagePlacement')=='after-body' else '')
+    body+='<div class="sources"><h2>원문 및 자료</h2>'+''.join(f'<p><a href="{e(s["url"])}">{e(s["label"])}</a></p>' for s in a.get('sources',[]) if s['url'].startswith(('https://','http://')))+'</div>'+f'<p><a href="{url}">김포 매거진 홈</a></p></article>'
+    page=re.sub(r'<title>.*?</title>.*?(?=<link rel="stylesheet")',lambda _:f'<title>{e(a["title"])} | 김포 매거진</title>'+meta(a),template,count=1,flags=re.S)
+    page=re.sub(r'<script defer src="[^"]+"></script>','',page)
+    page=page.replace('href="assets/css/','href="../assets/css/').replace('href="./"','href="../"').replace('src="assets/ci/','src="../assets/ci/').replace('href="greeting.html"','href="../greeting.html"')
+    page=page.replace('<nav id="nav" aria-label="섹션"></nav>','<nav id="nav" aria-label="섹션">'+''.join(f'<a href="{url}?section={k}">{e(v)}</a>' for k,v in cats.items())+'</nav>')
+    page=page.replace('<div class="edition" id="edition"></div>',f'<div class="edition">{e(a["date"])}</div>')
+    (articles/(a['id']+'.html')).write_text(main_replace(page,body),encoding='utf-8')
+listing='<h1>김포 매거진</h1><p>김포 지역뉴스와 생활정책, 혁신당 소식, 위원장 칼럼</p><ul>'+''.join(f'<li><a href="{loc(a)}">{e(a["title"])}</a> <span>{e(a["date"])}</span></li>' for a in data['articles'])+'</ul>'
+index.write_text(main_replace(template,listing),encoding='utf-8')
+sm=ET.Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+for u in [url,url+'greeting.html']:
+    ET.SubElement(ET.SubElement(sm,'url'),'loc').text=u
+for a in data['articles']:
+    n=ET.SubElement(sm,'url')
+    ET.SubElement(n,'loc').text=loc(a)
+    ET.SubElement(n,'lastmod').text=a.get('updated') or a['date']
+ET.ElementTree(sm).write(root/'sitemap.xml',encoding='utf-8',xml_declaration=True)
+rss=ET.Element('rss',version='2.0')
+channel=ET.SubElement(rss,'channel')
+for k,v in [('title','김포 매거진'),('link',url),('description','김포 지역뉴스, 생활정책, 혁신당 소식 및 위원장 칼럼'),('language','ko')]:
+    ET.SubElement(channel,k).text=v
+for a in data['articles']:
+    item=ET.SubElement(channel,'item')
+    for k,v in [('title',a['title']),('link',loc(a)),('guid',loc(a)),('description',a.get('summary','')),('pubDate',format_datetime(datetime.fromisoformat(a['date']+'T00:00:00+09:00')))]:
+        ET.SubElement(item,k).text=v
+ET.ElementTree(rss).write(root/'rss.xml',encoding='utf-8',xml_declaration=True)
+print(f'Generated {len(data["articles"])} search pages, sitemap and RSS')

@@ -1,0 +1,31 @@
+name: Refresh search pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/articles.json'
+      - 'scripts/generate_seo.py'
+      - '.github/workflows/seo.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: magazine-seo
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/generate_seo.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add articles index.html sitemap.xml rss.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh search index files"
+            git push
+          fi
