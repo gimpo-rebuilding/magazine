@@ -40,7 +40,10 @@
         "풍무역세권 대학병원 유치",
         "그린벨트 해제 및 테크기업 유치"
       ],
-      "pledgeSource": "https://policy.nec.go.kr/"
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "photo": "assets/images/officials/person-1.jpg",
+      "photoSource": "https://ampos.nanet.go.kr/activityCongressDetail.do?congress_no=G1899703",
+      "photoPage": "https://ampos.nanet.go.kr/activityCongressDetail.do?congress_no=G1899703"
     },
     {
       "name": "박상혁",
@@ -54,7 +57,10 @@
         "김포 북부권 발전",
         "주거·산업·환경이 조화를 이루는 도시 조성"
       ],
-      "pledgeSource": "https://policy.nec.go.kr/"
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "photo": "assets/images/officials/person-2.jpg",
+      "photoSource": "https://ampos.nanet.go.kr/activityCongressDetail.do?congress_no=G1899704",
+      "photoPage": "https://ampos.nanet.go.kr/activityCongressDetail.do?congress_no=G1899704"
     },
     {
       "name": "이기형",
@@ -73,7 +79,10 @@
         "공공목욕탕 건립, 공원 물놀이장 확충"
       ],
       "pledgeSource": "https://www.gimpo.go.kr/portal/index.do",
-      "pledgeLabel": "민선 9기 주요 추진 약속 (공약실천계획과 구분)"
+      "pledgeLabel": "민선 9기 주요 추진 약속 (공약실천계획과 구분)",
+      "photo": "assets/images/officials/person-3.jpg",
+      "photoSource": "https://gimpo.go.kr/mayor/contents.do?key=12111",
+      "photoPage": "https://gimpo.go.kr/mayor/contents.do?key=12111"
     },
     {
       "name": "최명진",
@@ -89,7 +98,10 @@
         "통합돌봄 거점 구축",
         "김포페이 고도화"
       ],
-      "pledgeSource": "https://www.kyeonggi.com/article/20260526580555"
+      "pledgeSource": "https://www.kyeonggi.com/article/20260526580555",
+      "photo": "assets/images/officials/person-4.jpg",
+      "photoSource": "https://www.ggc.go.kr/site/regional/city/31",
+      "photoUrl": "https://www.ggc.go.kr/site/main/gwstorage/PhotoPath/lilyjh21c_org%5Ejpg"
     },
     {
       "name": "채신덕",
@@ -99,7 +111,10 @@
       "source": "https://www.ggc.go.kr/site/regional/city/31",
       "phone": "",
       "pledges": [],
-      "pledgeSource": ""
+      "pledgeSource": "",
+      "photo": "assets/images/officials/person-5.jpg",
+      "photoSource": "https://www.ggc.go.kr/site/regional/city/31",
+      "photoUrl": "https://www.ggc.go.kr/site/main/gwstorage/PhotoPath/roots50_org%5Ejpg"
     },
     {
       "name": "신명순",
@@ -109,7 +124,10 @@
       "source": "https://www.ggc.go.kr/site/regional/city/31",
       "phone": "",
       "pledges": [],
-      "pledgeSource": ""
+      "pledgeSource": "",
+      "photo": "assets/images/officials/person-6.jpg",
+      "photoSource": "https://www.ggc.go.kr/site/regional/city/31",
+      "photoUrl": "https://www.ggc.go.kr/site/main/gwstorage/PhotoPath/92free_org%5Ejpg"
     },
     {
       "name": "김철환",
@@ -119,7 +137,10 @@
       "source": "https://www.ggc.go.kr/site/regional/city/31",
       "phone": "",
       "pledges": [],
-      "pledgeSource": ""
+      "pledgeSource": "",
+      "photo": "assets/images/officials/person-7.jpg",
+      "photoSource": "https://www.ggc.go.kr/site/regional/city/31",
+      "photoUrl": "https://www.ggc.go.kr/site/main/gwstorage/PhotoPath/chulhwani_org%5Ejpg"
     },
     {
       "name": "김계순",
@@ -130,7 +151,10 @@
       "phone": "031-5186-8600",
       "pledges": [],
       "pledgeSource": "https://policy.nec.go.kr/",
-      "title": "의장"
+      "title": "의장",
+      "photo": "assets/images/officials/person-8.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00067.jpg"
     },
     {
       "name": "진병삼",
@@ -145,7 +169,10 @@
         "사우동 스마트 골목상권"
       ],
       "pledgeSource": "https://policy.nec.go.kr/",
-      "pledgeLabel": "선거 당시 발표 자료 · 선거공보 원문 대조 예정"
+      "pledgeLabel": "선거 당시 발표 자료 · 선거공보 원문 대조 예정",
+      "photo": "assets/images/officials/person-9.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00087.jpg"
     },
     {
       "name": "박재영",
@@ -159,7 +186,10 @@
         "풍무역·고촌역 공공자전거 대여소 신설"
       ],
       "pledgeSource": "https://policy.nec.go.kr/",
-      "pledgeLabel": "공약 수집 자료 · 선거공보 원문 대조 예정"
+      "pledgeLabel": "공약 수집 자료 · 선거공보 원문 대조 예정",
+      "photo": "assets/images/officials/person-10.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00088.jpg"
     },
     {
       "name": "김기남",
@@ -170,7 +200,10 @@
       "phone": "031-5186-8606",
       "pledges": [],
       "pledgeSource": "https://policy.nec.go.kr/",
-      "title": "도시환경위원장"
+      "title": "도시환경위원장",
+      "photo": "assets/images/officials/person-11.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00072.jpg"
     },
     {
       "name": "전하준",
@@ -180,7 +213,10 @@
       "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
       "phone": "031-5186-8603",
       "pledges": [],
-      "pledgeSource": "https://policy.nec.go.kr/"
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "photo": "assets/images/officials/person-12.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00089.jpg"
     },
     {
       "name": "황성석",
@@ -191,7 +227,10 @@
       "phone": "031-5186-8601",
       "pledges": [],
       "pledgeSource": "https://policy.nec.go.kr/",
-      "title": "부의장"
+      "title": "부의장",
+      "photo": "assets/images/officials/person-13.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00071.jpg"
     },
     {
       "name": "유매희",
@@ -201,7 +240,10 @@
       "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
       "phone": "031-5186-8605",
       "pledges": [],
-      "pledgeSource": "https://policy.nec.go.kr/"
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "photo": "assets/images/officials/person-14.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00074.jpg"
     },
     {
       "name": "김재상",
@@ -211,7 +253,10 @@
       "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
       "phone": "031-5186-8614",
       "pledges": [],
-      "pledgeSource": "https://policy.nec.go.kr/"
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "photo": "assets/images/officials/person-15.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00090.jpg"
     },
     {
       "name": "조한석",
@@ -221,7 +266,10 @@
       "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
       "phone": "031-5186-8604",
       "pledges": [],
-      "pledgeSource": "https://policy.nec.go.kr/"
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "photo": "assets/images/officials/person-16.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00091.jpg"
     },
     {
       "name": "이희성",
@@ -232,7 +280,10 @@
       "phone": "031-5186-8609",
       "pledges": [],
       "pledgeSource": "https://policy.nec.go.kr/",
-      "title": "의회운영위원장"
+      "title": "의회운영위원장",
+      "photo": "assets/images/officials/person-17.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00079.jpg"
     },
     {
       "name": "정영혜",
@@ -243,7 +294,10 @@
       "phone": "031-5186-8607",
       "pledges": [],
       "pledgeSource": "https://policy.nec.go.kr/",
-      "title": "행정복지위원장"
+      "title": "행정복지위원장",
+      "photo": "assets/images/officials/person-18.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00076.jpg"
     },
     {
       "name": "김현주",
@@ -254,7 +308,10 @@
       "phone": "031-5186-8611",
       "pledges": [],
       "pledgeSource": "https://policy.nec.go.kr/",
-      "title": "윤리특별위원장"
+      "title": "윤리특별위원장",
+      "photo": "assets/images/officials/person-19.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00075.jpg"
     },
     {
       "name": "박세진",
@@ -264,7 +321,10 @@
       "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
       "phone": "031-5186-8608",
       "pledges": [],
-      "pledgeSource": "https://policy.nec.go.kr/"
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "photo": "assets/images/officials/person-20.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00092.jpg"
     },
     {
       "name": "반주영",
@@ -274,7 +334,10 @@
       "source": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
       "phone": "031-5186-8612",
       "pledges": [],
-      "pledgeSource": "https://policy.nec.go.kr/"
+      "pledgeSource": "https://policy.nec.go.kr/",
+      "photo": "assets/images/officials/person-21.jpg",
+      "photoSource": "https://www.gimpocouncil.go.kr/cnts/mbr/mbrView.php?bbsCd=mbr&bbsSubCd=mbr0101",
+      "photoUrl": "https://www.gimpocouncil.go.kr/upload/mbr/MBR00093.jpg"
     }
   ],
   "contacts": [
