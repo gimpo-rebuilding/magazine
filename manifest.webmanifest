@@ -1,0 +1,25 @@
+{
+  "id": "/magazine/",
+  "name": "김포 매거진 | GIMPO MAGAZINE",
+  "short_name": "김포 매거진",
+  "lang": "ko",
+  "start_url": "/magazine/",
+  "scope": "/magazine/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00398d",
+  "icons": [
+    {
+      "src": "/magazine/assets/icons/gm-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/magazine/assets/icons/gm-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -11,6 +11,7 @@ e=lambda x:html.escape(str(x or ''),quote=True)
 loc=lambda a:url+'articles/'+a['id']+'.html'
 index=root/'index.html'
 template=index.read_text(encoding='utf-8')
+# Keep absolute PWA manifest, icon and install script links in generated pages.
 def main_replace(s, body):
     return re.sub(r'(<main\b[^>]*>).*?(</main>)',lambda m:m[1]+body+m[2],s,count=1,flags=re.S)
 def meta(a):
