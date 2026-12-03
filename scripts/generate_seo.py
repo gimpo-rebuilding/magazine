@@ -34,7 +34,9 @@ for a in data['articles']:
         for f in a.get('figures',[]):
             if f.get('after')==i and f.get('image','').startswith(('assets/','https://')):
                 image_url=url+f['image'] if f['image'].startswith('assets/') else f['image']
-                body+=f'<figure class="feature-figure"><img src="{e(image_url)}" alt="{e(f.get("alt"))}" loading="lazy" referrerpolicy="no-referrer"><figcaption>{e(f.get("caption"))}</figcaption></figure>'
+                original=f.get('sourceUrl','')
+                fallback=f'<a class="photo-fallback" href="{e(original)}">원본 사진 보기</a>' if original.startswith('https://') else ''
+                body+=f'<figure class="feature-figure"><img src="{e(image_url)}" alt="{e(f.get("alt"))}" loading="lazy" onerror="this.hidden=true"><figcaption>{e(f.get("caption"))} {fallback}</figcaption></figure>'
     if a.get('imagePlacement')=='after-body': body+=im
     body+='<div class="sources"><h2>원문 및 자료</h2>'+''.join(f'<p><a href="{e(s["url"])}">{e(s["label"])}</a></p>' for s in a.get('sources',[]) if s['url'].startswith(('https://','http://')))+'</div>'+f'<p><a href="{url}">김포 매거진 홈</a></p></article>'
     page=re.sub(r'<title>.*?</title>.*?(?=<link rel="stylesheet")',lambda _:f'<title>{e(a["title"])} | 김포 매거진</title>'+meta(a),template,count=1,flags=re.S)

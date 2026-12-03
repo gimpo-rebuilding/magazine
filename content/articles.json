@@ -28,10 +28,10 @@
       "figures": [
         {
           "after": 1,
-          "image": "https://www.ganghwa.go.kr/images/tour/images/full/1_gapgotnaru_seonchakjang_seokchukro_ganghwado.jpg",
-          "alt": "강화 갑곶나루 선착장 석축로 주변 전경",
-          "caption": "강화 갑곶나루 선착장 석축로 주변. 사진: 강화군 문화관광(촬영일 미상).",
-          "sourceUrl": "https://www.ganghwa.go.kr/open_content/tour/tour/tourInfoDetail.do?tour_seq=2&tourdiv=all"
+          "image": "https://www.incheon.go.kr/comm/getImage?fileNo=373548&fileTy=ATTACH&srvcId=BBSTY3&thumbTy=L&upperNo=1519215",
+          "alt": "갑곶나루 선착장 석축로",
+          "caption": "갑곶나루 선착장 석축로. 출처: 2002년도 인천광역시사, 인천광역시 사진으로 보는 역사 (공공누리 제4유형).",
+          "sourceUrl": "https://www.incheon.go.kr/IC040316/1519215"
         },
         {
           "after": 3,
@@ -72,6 +72,10 @@
         {
           "label": "연합뉴스 | 김포시·강화군 통합 논의(2011.12.6)",
           "url": "https://www.yna.co.kr/view/AKR20111206089700065"
+        },
+        {
+          "label": "인천광역시 | 갑곶나루 선착장 석축로 사진 (2002년도 인천광역시사)",
+          "url": "https://www.incheon.go.kr/IC040316/1519215"
         }
       ],
       "tags": [
