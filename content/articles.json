@@ -1,4 +1,188 @@
 {
-  "updated": null,
-  "articles": []
+  "updated": "2026-12-03",
+  "articles": [
+    {
+      "id": "20261203-hwang-supreme-council",
+      "title": "12·3 비상계엄 2년, 황현선 최고위원 사법부 책임 문제 제기",
+      "category": "party",
+      "priority": 100,
+      "summary": "황현선 최고위원은 3일 공개발언에서 내란 관련 재판과 대법원장 탄핵 논의에 대한 입장을 밝혔다.",
+      "body": [
+        "황현선 조국혁신당 최고위원은 12월 3일 공개발언에서 2024년 비상계엄 사태 2년을 맞아 사법부의 책임을 강조했다.",
+        "황 최고위원은 윤석열 전 대통령과 한덕수 전 국무총리 등 관련 인사들의 재판에 대한 문제의식을 드러냈다. 또 조희대 대법원장 탄핵 추진에 반발하는 법관들의 움직임을 비판했다.",
+        "이번 발언은 앞서 조국혁신당이 공개한 대법원장 탄핵 추진 입장과 연결된다. 탄핵 추진 측의 주장과 법관들의 사법권 독립 관련 문제 제기는 구분해서 살펴볼 필요가 있다.",
+        "자료: 12월 3일 황현선 최고위원 공개발언 중 편집부 제공 발췌문. 아래 링크는 11월 30일 최고위원회 발언 및 12월 3일 재판 현황 관련 참고자료이며, 3일 발언 전문 링크는 확인되는 대로 추가한다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 11월 30일 최고위원회의 모두발언(관련 자료)",
+          "url": "https://rebuildingkoreaparty.kr/news/press-release/9941"
+        },
+        {
+          "label": "MBC 12월 3일 내란 관련 재판 현황(관련 보도)",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870518_37013.html"
+        }
+      ],
+      "tags": [
+        "황현선",
+        "최고위원회",
+        "12·3",
+        "사법부"
+      ],
+      "date": "2026-12-03",
+      "type": "뉴스",
+      "image": "assets/images/20261203-hwang-supreme-council.svg",
+      "imageAlt": "12·3 비상계엄 2년 편집 그래픽"
+    },
+    {
+      "id": "20261203-gimpo-welfare-plan",
+      "title": "김포시, 2027년 지역사회보장 시행계획 확정",
+      "category": "policy",
+      "priority": 95,
+      "summary": "2027~2030년 지역사회보장계획의 첫해 실행안이 확정됐다. 지역 복지사업의 구체적인 시행에 관심이 모인다.",
+      "body": [
+        "김포시는 11월 27일 지역사회보장협의체 회의를 열고 2027년 연차별 시행계획을 확정했다. 시는 11월 30일 보도자료를 통해 관련 내용을 알렸다.",
+        "제6기 지역사회보장계획은 2027년부터 2030년까지 적용된다. 김포시는 지역사회보장조사와 주민 및 복지 현장의 의견을 반영해 계획을 수립했다고 설명했다.",
+        "시행계획은 8개 추진전략과 42개 세부사업·과업으로 구성된다. 향후 사업별 예산, 지원 대상, 신청 방법과 실제 집행 일정을 확인할 필요가 있다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 보도자료(11월 30일)",
+          "url": "https://m.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1039714&pageIndex=1&pageUnit=10&searchCnd=all&searchKrwd=%EA%B9%80%ED%8F%AC"
+        },
+        {
+          "label": "관련 보도",
+          "url": "https://www.ksw-news.com/news/articleView.html?idxno=3069392"
+        }
+      ],
+      "tags": [
+        "복지",
+        "사회보장",
+        "김포시",
+        "2027"
+      ],
+      "date": "2026-12-03",
+      "type": "뉴스",
+      "image": "assets/images/20261203-gimpo-welfare-plan.svg",
+      "imageAlt": "2027 지역사회보장 편집 그래픽"
+    },
+    {
+      "id": "20261203-masan-green",
+      "title": "마산동 원형교차로에 녹색공간 조성",
+      "category": "news",
+      "priority": 60,
+      "summary": "김포시가 마산동 724번지 일원 원형교차로의 녹지 조성사업 완료를 발표했다.",
+      "body": [
+        "김포시는 12월 2일 마산동 원형교차로 쌈지공원 조성사업을 완료했다고 밝혔다.",
+        "시는 9천만원을 투입해 소나무 12주와 초화류 1만8270본을 식재하고 기존 수목도 재배치했다고 설명했다.",
+        "교차로 경관 개선 사업으로, 보행자 이용이 가능한 일반 공원인지 여부와는 구분할 필요가 있다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 2일 보도자료",
+          "url": "https://m.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1039909&pageIndex=1&pageUnit=10&searchCnd=all&searchKrwd=%EA%B9%80%ED%8F%AC"
+        },
+        {
+          "label": "국제뉴스 관련 보도",
+          "url": "https://www.gukjenews.com/news/articleViewAmp.html?idxno=3770123"
+        }
+      ],
+      "tags": [
+        "마산동",
+        "녹지",
+        "교차로"
+      ],
+      "date": "2026-12-03",
+      "type": "뉴스",
+      "image": "assets/images/20261203-masan-green.svg",
+      "imageAlt": "마산동 녹색공간 편집 그래픽"
+    },
+    {
+      "id": "20261203-gimpo-local-leaders",
+      "title": "김포시 14개 읍면동 통·리장 역량강화 교육",
+      "category": "administration",
+      "priority": 55,
+      "summary": "12월 1일 김포아트홀에서 통·리장 등 약 500명이 참석한 교육이 열렸다.",
+      "body": [
+        "김포시는 12월 1일 김포아트홀에서 통·리장 역량강화 교육을 개최했다고 2일 밝혔다.",
+        "관내 14개 읍면동 통·리장 등 약 500명이 참석했으며 지역사회 발전과 주민화합에 기여한 28명이 표창을 받았다.",
+        "이기형 시장은 통·리장과의 지속적인 소통과 협력의 필요성을 강조했다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 2일 보도자료",
+          "url": "https://m1.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1039889&pageIndex=1&pageUnit=10&searchCnd=all&searchKrwd=%EC%9D%B4%EA%B8%B0%ED%98%95"
+        }
+      ],
+      "tags": [
+        "김포시",
+        "통리장",
+        "주민소통"
+      ],
+      "date": "2026-12-03",
+      "type": "뉴스",
+      "image": "assets/images/20261203-gimpo-local-leaders.svg",
+      "imageAlt": "읍면동 주민소통 편집 그래픽"
+    },
+    {
+      "id": "20261203-nutcracker",
+      "title": "김포아트홀, 크리스마스에 발레 호두까기 인형 공연",
+      "category": "culture",
+      "priority": 45,
+      "summary": "12월 24~25일 김포아트홀에서 크리스마스 특별기획공연이 열린다.",
+      "body": [
+        "김포문화재단은 12월 1일 크리스마스 특별기획공연 발레 호두까기 인형 개최 소식을 발표했다.",
+        "공연은 김포아트홀 공연장에서 12월 24일과 25일 진행될 예정이다. 빨간색 또는 초록색 의상을 착용하는 관객을 대상으로 20% 할인 행사도 안내됐다.",
+        "공연별 시간, 관람 조건 및 예매 가능 여부는 김포문화재단 공식 공연 안내에서 확인할 수 있다."
+      ],
+      "sources": [
+        {
+          "label": "김포문화재단 공식 공연 안내",
+          "url": "https://www.gcf.or.kr/main/exh/view.do?exh_sn=1918&mthd=SHOW"
+        },
+        {
+          "label": "김포문화재단 12월 1일 보도자료",
+          "url": "https://www.gcf.or.kr/main/pst/view.do?pst_id=news&pst_sn=5725"
+        }
+      ],
+      "tags": [
+        "김포아트홀",
+        "문화",
+        "크리스마스",
+        "발레"
+      ],
+      "date": "2026-12-03",
+      "type": "뉴스",
+      "image": "assets/images/20261203-nutcracker.svg",
+      "imageAlt": "크리스마스 발레 편집 그래픽"
+    },
+    {
+      "id": "20261203-namgu-council",
+      "title": "광주 남구의원 9명 윤리심판원 회부, 혁신당 철회 요구",
+      "category": "party",
+      "priority": 75,
+      "summary": "조국혁신당은 2일 남구의회 원 구성과 관련한 민주당의 징계 추진을 비판했다.",
+      "body": [
+        "노컷뉴스의 12월 2일 보도에 따르면 민주당 전남광주시당은 7월 남구의회 사회건설위원장 선거에서 조국혁신당 김광수 의원이 선출된 후 소속 의원 9명을 윤리심판원에 회부했다.",
+        "무기명 결선투표 결과는 5대 5였으며 규정에 따라 연장자인 김 의원이 선출됐다. 민주당 측은 이탈표를 던진 의원을 특정하기 어려워 모두에게 소명을 요구했으며 회부 자체가 징계 확정을 뜻하지는 않는다는 입장이다.",
+        "조국혁신당 전남광주통합특별시당은 비밀투표의 취지와 의원의 자율적 판단을 이유로 절차 철회를 요구했다. 심의는 12월 7일로 예정됐다고 보도됐다."
+      ],
+      "sources": [
+        {
+          "label": "노컷뉴스 12월 2일 기사",
+          "url": "https://www.nocutnews.co.kr/news/6615863"
+        }
+      ],
+      "tags": [
+        "지방의회",
+        "남구",
+        "협치",
+        "윤리심판원"
+      ],
+      "date": "2026-12-03",
+      "type": "뉴스",
+      "image": "assets/images/20261203-namgu-council.svg",
+      "imageAlt": "지방의회 원 구성 편집 그래픽"
+    }
+  ]
 }
