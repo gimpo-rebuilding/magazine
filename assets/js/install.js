@@ -1,1 +1,16 @@
-(()=>{let promptEvent=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvent=e});const ready=()=>{const b=document.getElementById('gm-install'),h=document.getElementById('gm-install-help');if(!b||!h)return;const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;const show=t=>{h.textContent=t;h.hidden=false;b.setAttribute('aria-expanded','true')};const msg=()=>{const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);show(ios?'Safari에서 공유 버튼 → 홈 화면에 추가 → 추가를 누르세요. 카카오톡 등 앱 내 브라우저라면 Safari에서 먼저 열어 주세요.':'Chrome 또는 삼성 인터넷에서 메뉴(⋮ 또는 ≡) → 홈 화면에 추가 또는 앱 설치를 선택하세요. 앱 내 브라우저라면 외부 브라우저에서 열어 주세요. PC는 브라우저의 앱 설치 또는 바로가기 만들기 메뉴를 이용하세요.')};const done=()=>{b.textContent='홈 화면에서 이용 중';b.disabled=true;h.hidden=true;b.setAttribute('aria-expanded','false')};if(standalone())done();window.addEventListener('appinstalled',done);b.addEventListener('click',async()=>{if(!promptEvent){msg();return}const p=promptEvent;promptEvent=null;try{await p.prompt();const r=await p.userChoice;if(r.outcome==='accepted'){if(!b.disabled)show('홈 화면 추가 요청을 완료했습니다.')}else msg()}catch{msg()}})};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready()})();
+(()=>{'use strict';
+let deferred=null, installed=false, prompting=false, ready=false, timer;
+const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const inApp=/KAKAOTALK|FBAN|FBAV|Instagram|NAVER\(inapp/i.test(navigator.userAgent);
+const b=()=>document.getElementById('gm-install'),h=()=>document.getElementById('gm-install-help');
+function help(text){if(!h()||!b())return;h().textContent=text;h().hidden=false;b().setAttribute('aria-expanded','true')}
+function render(){if(!ready||!b())return;if(installed||standalone()){b().hidden=true;h().hidden=true;return}b().hidden=false;b().disabled=prompting;if(prompting){b().textContent='설치 확인 중';return}if(deferred){b().textContent='＋ 홈 화면에 추가';h().hidden=true;b().setAttribute('aria-expanded','false')}else{b().textContent='홈 화면 추가 방법'}}
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;clearTimeout(timer);render()});
+window.addEventListener('appinstalled',()=>{installed=true;deferred=null;render()});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('/magazine/sw.js',{scope:'/magazine/',updateViaCache:'none'}).catch(e=>console.warn('PWA registration',e))}
+function init(){if(!b()||!h())return;ready=true;if(deferred||standalone())render();else timer=setTimeout(render,2200);
+b().addEventListener('click',async()=>{if(prompting||installed||standalone())return;if(deferred){const p=deferred;deferred=null;prompting=true;render();try{await p.prompt();const result=await p.userChoice;if(result.outcome==='accepted'){installed=true;render()}else{render()}}catch(e){console.warn('Install prompt',e);render();help('브라우저에서 앱 설치를 다시 시도해 주세요.')}finally{prompting=false;render()}return}
+if(ios){help('Safari에서 공유 → 홈 화면에 추가 → 추가를 선택하세요. 앱 내 브라우저에서는 Safari로 먼저 열어 주세요.')}else if(inApp){help('이 앱의 브라우저는 직접 설치를 지원하지 않습니다. 메뉴에서 Chrome으로 열기를 선택한 후 홈 화면에 추가 버튼을 누르세요.')}else{help('현재 브라우저에서 직접 설치창을 제공하지 않습니다. Chrome에서 다시 열거나 브라우저 메뉴의 앱 설치 또는 홈 화면에 추가를 선택하세요. 이미 설치된 경우 앱 목록을 확인하세요.')}})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
