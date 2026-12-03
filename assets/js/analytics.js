@@ -1,0 +1,15 @@
+(()=>{'use strict';
+const key='gimpo-analytics-consent-v1',id='G-3MEC23LVCP';let started=false;
+function get(){try{return localStorage.getItem(key)}catch{return null}}
+function set(v){try{localStorage.setItem(key,v)}catch{}}
+function start(){if(started)return;started=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};
+const q=new URLSearchParams(location.search),base=location.origin+'/magazine/';let page=base;
+if(q.has('article')||location.pathname.includes('/articles/'))page=base+'article';else if(location.pathname.endsWith('/greeting.html'))page=base+'greeting.html';else if(q.has('search'))page=base+'search';else if(q.has('section'))page=base+'section';
+let ref='';try{if(document.referrer)ref=new URL(document.referrer).origin+'/'}catch{}
+gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false,send_page_view:false,page_location:page,page_title:'GIMPO MAGAZINE',page_referrer:ref});
+gtag('event','page_view',{page_location:page,page_title:'GIMPO MAGAZINE',page_referrer:ref});
+const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;s.referrerPolicy='no-referrer';document.head.append(s)}
+function ui(){const footer=document.querySelector('footer')||document.body;const box=document.createElement('div');box.style.cssText='font-size:13px;line-height:1.6;margin:12px 0';const info=document.createElement('p');info.textContent='방문 통계: 동의한 경우에만 Google Analytics로 방문 및 페이지 유형별 조회 통계를 측정합니다. 쿠키와 온라인 식별자가 사용될 수 있으며 Google에서 데이터를 처리합니다. 광고 개인화는 사용하지 않습니다. 거부해도 모든 기사를 읽을 수 있습니다.';const privacy=document.createElement('a');privacy.href='https://policies.google.com/technologies/partner-sites?hl=ko';privacy.textContent='Google 데이터 처리 안내';privacy.target='_blank';privacy.rel='noopener noreferrer';const yes=document.createElement('button'),no=document.createElement('button');yes.textContent='통계 수집 동의';no.textContent='거부 / 동의 철회';for(const b of [yes,no]){b.type='button';b.style.cssText='margin:4px 8px 4px 0;padding:6px 10px;cursor:pointer'}const state=document.createElement('span');state.setAttribute('aria-live','polite');function show(){state.textContent=get()==='yes'?'현재: 동의':get()==='no'?'현재: 거부':'현재: 미선택'}yes.onclick=()=>{set('yes');start();show()};no.onclick=()=>{set('no');window['ga-disable-'+id]=true;if(window.gtag)gtag('consent','update',{analytics_storage:'denied'});for(const c of document.cookie.split(';')){const n=c.split('=')[0].trim();if(/^_ga(?:_|$)/.test(n)){for(const path of ['/','/magazine','/magazine/'])document.cookie=n+'=; Max-Age=0; path='+path}}show();if(started)location.reload()};box.append(info,privacy,document.createElement('br'),yes,no,state);footer.append(box);show();if(get()==='yes')start()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ui);else ui();
+})();
