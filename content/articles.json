@@ -29,6 +29,23 @@
         "여성노동자",
         "한국노총",
         "민주노총"
+      ],
+      "image": "assets/images/20261204-ilo-1.webp",
+      "imageAlt": "ILO 제190호 협약 비준 촉구 국회 기자회견",
+      "thumbnailType": "photo",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/20261204-ilo-2.webp",
+          "alt": "양대노총 여성위원회 공동기자회견 전경",
+          "caption": "사진: 정춘생 의원 페이스북 (2026.12.2.)"
+        },
+        {
+          "after": 4,
+          "image": "assets/images/20261204-ilo-3.webp",
+          "alt": "ILO 제190호 협약 비준 촉구 기자회견 발언",
+          "caption": "사진: 정춘생 의원 페이스북 (2026.12.2.)"
+        }
       ]
     },
     {
@@ -56,6 +73,18 @@
         "평택을",
         "공직선거법",
         "불송치"
+      ],
+      "image": "assets/images/20261204-party-statement.webp",
+      "imageAlt": "조국혁신당 대변인실 공식 입장문 원본",
+      "thumbnailType": "photo",
+      "imagePlacement": "thumbnail-only",
+      "figures": [
+        {
+          "after": 4,
+          "image": "assets/images/20261204-party-statement.webp",
+          "alt": "공식 입장문 원본",
+          "caption": "조국혁신당 대변인실 공식 입장문 (2026.12.4.)"
+        }
       ]
     },
     {
