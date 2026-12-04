@@ -32,7 +32,11 @@
       ],
       "category": "party",
       "date": "2026-12-04",
-      "type": "뉴스"
+      "type": "뉴스",
+      "image": "assets/images/infographics/20261204-seo-dispatched-worker-bills.svg",
+      "imageAlt": "파견근로자 직접고용 — 직접고용 명령, 불이행 이행강제금, 공공조달 입찰 제한; 연계 개정안 3건 · 발의 단계",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261204-cho-welfare-alliance",
@@ -61,7 +65,11 @@
       ],
       "category": "party",
       "date": "2026-12-04",
-      "type": "뉴스"
+      "type": "뉴스",
+      "image": "assets/images/infographics/20261204-cho-welfare-alliance.svg",
+      "imageAlt": "조국 원장의 연대 구상 — 내란 격퇴 기존 연대, 민생·복지 확대 제안; 2026.12.03 발언 · 제안 단계",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261204-busan-dec3-statement",
@@ -83,7 +91,11 @@
       ],
       "category": "party",
       "date": "2026-12-04",
-      "type": "뉴스"
+      "type": "뉴스",
+      "image": "assets/images/infographics/20261204-busan-dec3-statement.svg",
+      "imageAlt": "부산시당 논평 — 12·3 2주년, 진상 규명 촉구, 내란 종식 강조; 2026.12.03 부산시당 입장",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261204-lim-commentary",
@@ -107,7 +119,11 @@
       ],
       "category": "party",
       "date": "2026-12-04",
-      "type": "뉴스"
+      "type": "뉴스",
+      "image": "assets/images/infographics/20261204-lim-commentary.svg",
+      "imageAlt": "중앙당 논평 — 민주주의 시민의 수호, 내란 청산 필요성, 제도 개혁 지속 강조; 2026.12.03 임명희 대변인 입장",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261204-gurae-police-station",
@@ -138,7 +154,11 @@
         "국비"
       ],
       "date": "2026-12-04",
-      "type": "뉴스"
+      "type": "뉴스",
+      "image": "assets/images/infographics/20261204-gurae-police-station.svg",
+      "imageAlt": "구래동 치안시설 — 11.03 신설 승인, 12.02 국비 반영, 향후 건립·개소; 2026년 기준 · 개소 일정 미확정",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261204-youth-participatory-budget",
@@ -163,7 +183,11 @@
         "풍무동"
       ],
       "date": "2026-12-04",
-      "type": "뉴스"
+      "type": "뉴스",
+      "image": "assets/images/infographics/20261204-youth-participatory-budget.svg",
+      "imageAlt": "청소년 주민참여예산 — 7곳 청소년시설, 50개 안내 노면표시; 2025년 청소년 제안 → 2026년 사업 추진",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261204-sharing-relay",
@@ -191,7 +215,11 @@
         "김포복지재단"
       ],
       "date": "2026-12-04",
-      "type": "뉴스"
+      "type": "뉴스",
+      "image": "assets/images/infographics/20261204-sharing-relay.svg",
+      "imageAlt": "김포복지재단 나눔릴레이 — 62일 캠페인 기간, 15곳 개인·기관·단체 참여; 2026.12.01 ~ 2027.01.31",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261204-urban-healing-agriculture",
@@ -219,7 +247,11 @@
         "농업기술센터"
       ],
       "date": "2026-12-04",
-      "type": "뉴스"
+      "type": "뉴스",
+      "image": "assets/images/infographics/20261204-urban-healing-agriculture.svg",
+      "imageAlt": "도시·치유농업 — 도시농업 일상과 농업, 치유농업 농업과 돌봄, 평가회 사업 성과·방향; 2026.12.02 종합평가회",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261203-jeollyuri-port",
@@ -607,7 +639,10 @@
       ],
       "date": "2026-12-03",
       "type": "뉴스",
-      "thumbnailType": "summary-card"
+      "thumbnailType": "infographic",
+      "image": "assets/images/infographics/20261203-hangang-fence-trail.svg",
+      "imageAlt": "평화누리길 — 3코스 김포 한강철책길, 189㎞ 전체 12개 코스; 김포 → 고양 → 파주 → 연천",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261203-gimpo-vector-control",
@@ -633,7 +668,10 @@
       ],
       "date": "2026-12-03",
       "type": "뉴스",
-      "thumbnailType": "summary-card"
+      "thumbnailType": "infographic",
+      "image": "assets/images/infographics/20261203-gimpo-vector-control.svg",
+      "imageAlt": "감염병 매개체 방제 — 2년 연속 기관상 수상; 2026.12.01 질병관리청 평가회",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261203-gimpo-water-evaluation",
@@ -659,7 +697,10 @@
       ],
       "date": "2026-12-03",
       "type": "뉴스",
-      "thumbnailType": "summary-card"
+      "thumbnailType": "infographic",
+      "image": "assets/images/infographics/20261203-gimpo-water-evaluation.svg",
+      "imageAlt": "일반수도사업 운영·관리 — A등급 2026년 평가, 3년 연속 최상위권; 김포시 발표 · 2026.11.30",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261203-gimpo-policy-review-01",
@@ -914,7 +955,10 @@
         "제7공화국",
         "이성호"
       ],
-      "thumbnailType": "summary-text"
+      "thumbnailType": "infographic",
+      "image": "assets/images/infographics/20261203-social-rights-01.svg",
+      "imageAlt": "사회권 선진국 이야기 ① — 주거 건강, 노동 교육, 돌봄 문화; 경제 규모에서 시민의 삶으로",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261203-hwang-supreme-council",
@@ -1209,7 +1253,10 @@
       ],
       "date": "2026-12-03",
       "type": "해설",
-      "thumbnailType": "summary-text"
+      "thumbnailType": "infographic",
+      "image": "assets/images/infographics/20261203-judges.svg",
+      "imageAlt": "법관대표회의 의장 고발 — 정치적 중립 의무 위반 주장, 고발 12월 2일; 위법 여부 미확정",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261203-merger",
@@ -1239,7 +1286,10 @@
       ],
       "date": "2026-12-03",
       "type": "해설",
-      "thumbnailType": "summary-text"
+      "thumbnailType": "infographic",
+      "image": "assets/images/infographics/20261203-merger.svg",
+      "imageAlt": "조국 원장 인터뷰 — 신뢰 회복 선행 과제, 민생·복지 협력 제안, 합당 논의 별도 의제; 2026.12.02 KBC 인터뷰",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261203-civil",
@@ -1264,7 +1314,10 @@
       ],
       "date": "2026-12-03",
       "type": "해설",
-      "thumbnailType": "summary-text"
+      "thumbnailType": "infographic",
+      "image": "assets/images/infographics/20261203-civil.svg",
+      "imageAlt": "광주 시민사회 간담회 — 시민사회 지역 관계자, 민주주의 회복 논의, 지역정치 발전 과제; 2026.12.03 보도",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261203-rice",
@@ -1302,7 +1355,10 @@
       ],
       "date": "2026-12-03",
       "type": "해설",
-      "thumbnailType": "summary-text"
+      "thumbnailType": "infographic",
+      "image": "assets/images/infographics/20261203-rice.svg",
+      "imageAlt": "2026년산 공공비축미 — 261.6톤 매입량; 11.26 시작 → 12.01 매입 완료",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261203-shin-jangsik-public-statement",

@@ -15,3 +15,5 @@
 
 /* Long-form feature reporting */
 .article .feature-heading{font-size:clamp(21px,3vw,28px);line-height:1.4;margin:36px 0 12px;border-top:1px solid #c4d0dc;padding-top:18px;color:#103a78}.feature-figure{margin:26px 0 34px}.feature-figure img{width:100%;height:auto;display:block}.feature-figure figcaption{font-size:12px;color:#536678;margin-top:9px;line-height:1.6}.article:has(.feature-heading)>p{line-height:1.95;margin:18px 0}.article:has(.feature-heading)>p:first-of-type{font-size:19px;font-weight:600;line-height:1.8}@media(max-width:480px){.article:has(.feature-heading)>p{font-size:16px}.article:has(.feature-heading)>p:first-of-type{font-size:17px}}
+
+.hero .thumb[src*='/infographics/'],.gallery .thumb[src*='/infographics/']{aspect-ratio:16/9;object-fit:contain;background:#f0f5f8}
