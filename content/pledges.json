@@ -203,6 +203,49 @@
           "evidence": []
         }
       ]
+    },
+    {
+      "name": "신명순",
+      "office": "경기도의원 후보",
+      "district": "김포시 제3선거구",
+      "party": "더불어민주당",
+      "election": "2026-06-03",
+      "source": {
+        "title": "더불어민주당 김포시 경기도의원 신명순 후보",
+        "publisher": "김포신문",
+        "author": "최형미",
+        "date": "2026-05-06",
+        "acquisition": "사용자 제공 기사 본문",
+        "url": "https://www.igimpo.com/news/articleView.html?idxno=92829"
+      },
+      "notes": [
+        "선거공보 원문 미확보",
+        "당선 여부 미확인",
+        "기사에 실린 핵심 공약 3건"
+      ],
+      "pledges": [
+        {
+          "id": "shin-2026-01",
+          "category": "교통",
+          "title": "광역도로망 확충 및 DRT 교통체계 확대",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-02",
+          "category": "의료·복지",
+          "title": "AI 헬스케어 도입 및 생활밀착 복지 강화",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-03",
+          "category": "여성·일자리",
+          "title": "경력보유여성 커뮤니티 조성",
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
     }
   ]
 }
