@@ -211,41 +211,472 @@
       "party": "더불어민주당",
       "election": "2026-06-03",
       "source": {
+        "title": "제9회 전국동시지방선거 신명순 책자형 선거공보",
+        "pages": "PDF 3~6",
+        "acquisition": "사용자 제공 원문",
+        "url": null
+      },
+      "notes": [
+        "당선 여부 별도 확인",
+        "공보의 세부 항목 기준으로 재등록"
+      ],
+      "pledges": [
+        {
+          "id": "shin-2026-01",
+          "category": "교통",
+          "title": "5호선 김포연장 신속 추진, 김포북부권 (통진·대곶) 역사 신설 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-02",
+          "category": "교통",
+          "title": "계양~강화, 김포~파주 고속도로 적기 개통",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-03",
+          "category": "교통",
+          "title": "일산대교 통행료 전면 무료화",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-04",
+          "category": "교통",
+          "title": "김포~서울도심 30분대 직결 서부권 광역급행철도 신속 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-05",
+          "category": "교통",
+          "title": "김포골드라인 학운·검단 연장 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-06",
+          "category": "교통",
+          "title": "북부권 교통 개선 - 수요응답형 교통 (DRT) 획기적 확대",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-07",
+          "category": "교통",
+          "title": "김포~강남 직결 GTX-D 노선 추진(제5차 국가철도망구축계획 반영 추진)",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-08",
+          "category": "미래성장",
+          "title": "김포한강신도시 완성 (제2청사 건립 행정복합문화타운 조성)",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-09",
+          "category": "미래성장",
+          "title": "김포형 햇빛소득마을 확대 및 공동주택 태양광 보급 지원",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-10",
+          "category": "미래성장",
+          "title": "공공산후조리원 설치 지원",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-11",
+          "category": "미래성장",
+          "title": "대곶 환경재생혁신복합단지 건설 차질 없이 추진 (친환경 RE100 첨단전략산업단지 조성)",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-12",
+          "category": "미래성장",
+          "title": "경기도 평화경제특구 유치 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-13",
+          "category": "미래성장",
+          "title": "청년창업 인큐베이팅·스타트업 시스템 구축 및 공간 조성",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-14",
+          "category": "미래성장",
+          "title": "김포시 제조업 경쟁력 확보 (스마트공장 지원사업, 기술창업지원 확대)",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-15",
+          "category": "생활",
+          "title": "유수지 활용 체육문화 복합시설 건립 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-16",
+          "category": "생활",
+          "title": "장애인 작업장 확충, 특별교통수단 확대",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-17",
+          "category": "생활",
+          "title": "그냥해드림센터 설치 추진 (65세 이상 어르신 생활불편 해소)",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-18",
+          "category": "생활",
+          "title": "AI 헬스케어 24시간 원격 모니터링 시스템 도입",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-19",
+          "category": "생활",
+          "title": "다함께돌봄센터·아이발달지원센터 운영 지원 확대",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-20",
+          "category": "생활",
+          "title": "경력보유여성 커뮤니티 공간 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-21",
+          "category": "생활",
+          "title": "농민기본 소득 및 농자재 지원 확대",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-22",
+          "category": "지역",
+          "title": "서암체육공원 내 체육·부대 시설 확충",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-23",
+          "category": "지역",
+          "title": "여울 복합문화교류센터 조기 착공",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-24",
+          "category": "지역",
+          "title": "상습침수 지역 개선 사업 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-25",
+          "category": "지역",
+          "title": "도시재생으로 원도심 활성화",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-26",
+          "category": "지역",
+          "title": "산업단지 전세 셔틀버스로 통근지원",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-27",
+          "category": "지역",
+          "title": "독립운동기념관 역사·문화 콘텐츠 강화",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-28",
+          "category": "지역",
+          "title": "어린이 전용 놀이터 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-29",
+          "category": "지역",
+          "title": "수안산 발굴조사 마무리 및 복원",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-30",
+          "category": "지역",
+          "title": "대명항~함상공원~덕포진~부래도 관광 클러스터 조성",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-31",
+          "category": "지역",
+          "title": "청룡회관 주민 이용 편의 개선",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-32",
+          "category": "지역",
+          "title": "월곶~용강 시도 22호선 확·포장 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-33",
+          "category": "지역",
+          "title": "조각공원 관광명소화",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-34",
+          "category": "지역",
+          "title": "전류리 포구 관광 활성화",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-35",
+          "category": "지역",
+          "title": "마곡~시암간 도로 조속 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-36",
+          "category": "지역",
+          "title": "공공 목욕탕 건립 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-37",
+          "category": "지역",
+          "title": "파출소 설치 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-38",
+          "category": "지역",
+          "title": "문화행정 복합시설 (도서관 등) 건립 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "shin-2026-39",
+          "category": "지역",
+          "title": "GTX-A (킨텍스 등) 연계버스 추가 투입",
+          "status": "미점검",
+          "evidence": []
+        }
+      ],
+      "previousSource": {
         "title": "더불어민주당 김포시 경기도의원 신명순 후보",
         "publisher": "김포신문",
         "author": "최형미",
         "date": "2026-05-06",
         "acquisition": "사용자 제공 기사 본문",
         "url": "https://www.igimpo.com/news/articleView.html?idxno=92829"
-      },
-      "notes": [
-        "선거공보 원문 미확보",
-        "당선 여부 미확인",
-        "기사에 실린 핵심 공약 3건"
-      ],
-      "pledges": [
-        {
-          "id": "shin-2026-01",
-          "category": "교통",
-          "title": "광역도로망 확충 및 DRT 교통체계 확대",
-          "status": "미점검",
-          "evidence": []
-        },
-        {
-          "id": "shin-2026-02",
-          "category": "의료·복지",
-          "title": "AI 헬스케어 도입 및 생활밀착 복지 강화",
-          "status": "미점검",
-          "evidence": []
-        },
-        {
-          "id": "shin-2026-03",
-          "category": "여성·일자리",
-          "title": "경력보유여성 커뮤니티 조성",
-          "status": "미점검",
-          "evidence": []
-        }
-      ]
+      }
+    }
+  ],
+  "sourceInventory": [
+    {
+      "office": "경기도의원",
+      "district": "김포시 제1선거구",
+      "name": "최명진",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "경기도의원",
+      "district": "김포시 제2선거구",
+      "name": "채신덕",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "공약 등록"
+    },
+    {
+      "office": "경기도의원",
+      "district": "김포시 제3선거구",
+      "name": "신명순",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "공약 등록"
+    },
+    {
+      "office": "경기도의원",
+      "district": "김포시 제4선거구",
+      "name": "김철환",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "김포시의원",
+      "district": "김포시 가선거구",
+      "name": "김계순",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "김포시의원",
+      "district": "김포시 가선거구",
+      "name": "박재영",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "김포시의원",
+      "district": "김포시 가선거구",
+      "name": "진병삼",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "김포시의원",
+      "district": "김포시 나선거구",
+      "name": "김기남",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "김포시의원",
+      "district": "김포시 나선거구",
+      "name": "전하준",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "김포시의원",
+      "district": "김포시 나선거구",
+      "name": "황성석",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "김포시의원",
+      "district": "김포시 다선거구",
+      "name": "김재상",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "김포시의원",
+      "district": "김포시 다선거구",
+      "name": "유매희",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "김포시의원",
+      "district": "김포시 다선거구",
+      "name": "조한석",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "김포시의원",
+      "district": "김포시 라선거구",
+      "name": "김현주",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "김포시의원",
+      "district": "김포시 라선거구",
+      "name": "이희성",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "김포시의원",
+      "district": "김포시 라선거구",
+      "name": "정영혜",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "office": "경기도지사",
+      "district": "경기도",
+      "name": "추미애",
+      "election": "2026-06-03",
+      "sourceType": "선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "name": "추미애",
+      "office": "경기도지사",
+      "sourceType": "5대공약",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "name": "국민의힘",
+      "sourceType": "정당 선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
+    },
+    {
+      "name": "더불어민주당",
+      "sourceType": "정당 선거공보",
+      "acquisition": "사용자 제공 PDF",
+      "processingStatus": "원문 확보"
     }
   ]
 }
