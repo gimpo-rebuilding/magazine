@@ -2,6 +2,152 @@
   "updated": "2026-12-04",
   "articles": [
     {
+      "id": "20261204-rail-plan-hearing",
+      "title": "GTX-D·서울 2호선 김포 연장, 국가철도망 계획안에 포함",
+      "category": "administration",
+      "priority": 125,
+      "summary": "4일 공청회에서 신규사업으로 공개됐다. 최종 계획 확정과 후속 절차가 남아 있다.",
+      "date": "2026-12-04",
+      "type": "뉴스",
+      "body": [
+        "김포시는 4일 대전 국가철도공단에서 열린 제5차 국가철도망 구축계획(2026~2035) 공청회에서 GTX-D와 서울 2호선 신정지선 김포 연장이 신규사업으로 제시됐다고 발표했다.",
+        "GTX-D는 김포에서 강남과 하남을 거쳐 원주로 연결하는 구상이다. 김포시는 장기역에서 강남역까지 현재 약 70분이 걸리지만 사업 실현 시 30~40분대 이동이 가능할 것으로 전망했다.",
+        "서울 2호선 신정지선 연장은 까치산역과 김포를 연결하는 사업이다. 두 사업 모두 공청회 계획안 단계로 최종 확정 및 후속 행정절차가 필요하다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 4일 발표",
+          "url": "https://gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040005"
+        },
+        {
+          "label": "매일일보 12월 4일 보도",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2027219"
+        }
+      ],
+      "tags": [
+        "GTX-D",
+        "철도",
+        "2호선"
+      ],
+      "image": "assets/images/infographics/20261204-rail-plan-hearing.svg",
+      "imageAlt": "철도망 계획안: 12월 4일 공청회; GTX-D  김포 → 강남 → 하남 → 원주; 2호선 신정지선  까치산 → 김포; 장기~강남  약 70분 → 30~40분대 전망; 현재 단계: 공청회 계획안",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261204-transport-minister-meeting",
+      "title": "김포시장·김주영·박상혁 의원, 국토부에 광역교통 4대 과제 건의",
+      "category": "administration",
+      "priority": 105,
+      "summary": "3일 국토부 장관 면담에서 철도·도로 확충과 재정 지원을 요청했다.",
+      "date": "2026-12-04",
+      "type": "뉴스",
+      "body": [
+        "이기형 김포시장과 김주영·박상혁 국회의원은 3일 홍지선 국토교통부 장관을 만나 김포한강2·김포아라 공공주택지구 교통대책을 논의했다. 김포시는 면담 내용을 4일 공개했다.",
+        "건의 내용은 서울 5호선 연장과 통합 차량기지, 향산대교·양촌대교 건설, 김포한강로와 올림픽대로 확장 및 BRT, 광역교통개선대책 사업비 20% 이상 편성과 지원이다.",
+        "국토부는 특별교통대책과 재정·자족 기능 보완 방안을 관계 부처와 검토하겠다는 입장을 밝혔다. 건의 사항의 수용이나 사업비 확정이 발표된 것은 아니다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 4일 보도자료",
+          "url": "https://m.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1039992"
+        },
+        {
+          "label": "헬로tv뉴스 12월 4일 보도",
+          "url": "https://news.lghellovision.net/news/articleView.html?idxno=564838"
+        }
+      ],
+      "tags": [
+        "광역교통",
+        "김주영",
+        "박상혁"
+      ],
+      "image": "assets/images/infographics/20261204-transport-minister-meeting.svg",
+      "imageAlt": "국토부에 전달한 4대 건의; 철도: 5호선 연장·통합 차량기지; 교량: 향산대교·양촌대교; 도로: 한강로~올림픽대로 확장·BRT; 재원: 광역교통개선대책 사업비 20% 이상",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261204-provincial-budget-request",
+      "title": "김포시장, 경기도의회에 내년도 현안사업 재정지원 요청",
+      "category": "administration",
+      "priority": 85,
+      "summary": "3일 도의회 방문에서 2027년도 예산안 반영을 건의했다.",
+      "date": "2026-12-04",
+      "type": "뉴스",
+      "body": [
+        "이기형 김포시장은 3일 경기도의회를 방문해 남종섭 의장과 안광률 원내대표, 백승기 예산결산특별위원장 등을 만났다. 김포시는 4일 주요 현안사업의 예산 건의서를 전달했다고 밝혔다.",
+        "이번 방문은 경기도의 내년도 예산안 심의에 맞춰 진행됐다. 시는 재정 여건이 어려운 상황에서 지역 사업의 필요성을 설명하고 지원을 요청했다. 건의는 예산 확정과 구별된다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 4일 보도자료",
+          "url": "https://m1.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040001"
+        }
+      ],
+      "tags": [
+        "경기도의회",
+        "예산"
+      ]
+    },
+    {
+      "id": "20261204-daegot-health-check",
+      "title": "대곶 환경피해 인정 주민 61명 건강검진 실시",
+      "category": "policy",
+      "priority": 100,
+      "summary": "김포시 자료에 따르면 대상 주민 전원이 중금속 등 113개 항목 검사를 받았다.",
+      "date": "2026-12-04",
+      "type": "뉴스",
+      "body": [
+        "김포시가 제공한 자료를 인용한 4일 시티줌뉴스 보도에 따르면 대곶면 두 마을의 환경오염 피해 인정 주민 61명이 건강검진을 받았다.",
+        "검진은 중금속 등을 포함한 113개 항목으로 진행됐다. 보도에 따르면 유기화합물 3종에서 기준 초과자는 없었으며 시는 정기 검진을 이어갈 계획이다. 해당 결과만으로 전체 환경피해가 해소됐다고 볼 수는 없다."
+      ],
+      "sources": [
+        {
+          "label": "시티줌뉴스 12월 4일 김포시정 브리핑",
+          "url": "https://cityzoomnews.co.kr/article/1299/"
+        }
+      ],
+      "tags": [
+        "대곶",
+        "환경",
+        "건강검진"
+      ],
+      "image": "assets/images/infographics/20261204-daegot-health-check.svg",
+      "imageAlt": "대곶 환경피해 주민 검진; 대상 주민 61명 전원 참여; 검사 항목 113개; 유기화합물 3종 기준 초과 없음",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261204-jeonbuk-local-currency",
+      "title": "혁신당 전북도당, 지방 예산 재점검과 지역사랑상품권 확대 제안",
+      "category": "party",
+      "priority": 115,
+      "summary": "3일 논평에서 관행성 지출을 줄이고 지역사랑상품권에 재원을 배분하자고 촉구했다.",
+      "date": "2026-12-04",
+      "type": "뉴스",
+      "body": [
+        "조국혁신당 전북특별자치도당은 3일 논평을 통해 전북도와 시·군, 지방의회에 기존 지출을 재검토하고 지역사랑상품권 지원을 늘릴 것을 요청했다. 투데이안은 4일 논평 내용을 보도했다.",
+        "전북도당은 지방의회 재량사업비, 업무추진비, 행사홍보비 등을 점검 대상으로 제시했다. 절감한 재원을 전주 돼지카드와 익산 다이로움 등 지역사랑상품권에 우선 배분하자는 입장이다.",
+        "이는 전북도당의 예산 배분 제안으로, 실제 삭감 규모나 상품권 지원 확대가 확정된 것은 아니다."
+      ],
+      "sources": [
+        {
+          "label": "투데이안 12월 4일 전북도당 논평 보도",
+          "url": "https://www.todayan.com/news/articleView.html?idxno=639340"
+        }
+      ],
+      "tags": [
+        "전북도당",
+        "지역사랑상품권",
+        "지방재정"
+      ],
+      "image": "assets/images/infographics/20261204-jeonbuk-local-currency.svg",
+      "imageAlt": "전북도당의 재원 배분 제안; 재량사업비·업무추진비·행사홍보비 점검; 절감 재원 → 지역사랑상품권 지원; 전주 돼지카드 · 익산 다이로움",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261204-aegibong-winter-playlist",
       "title": "애기봉에서 만나는 겨울 공연, 5일부터 토요상설공연",
       "category": "culture",
@@ -147,7 +293,8 @@
       "body": [
         "조희대 대법원장 탄핵소추를 추진하는 더불어민주당 내부 추진단이 12월 2일 지도부에 자체 소추안 완성본을 보고한 것으로 3일 연합뉴스 보도를 통해 알려졌다. 민주당 원내대변인은 오는 9일 의원총회에서 관련 보고가 이뤄질 것으로 전망했다.",
         "조국혁신당 신장식 대표와 김준형 원내대표는 3일 국회 내란극복 표지석 앞에서 열린 최고위원·국회의원 연석회의에서 조 대법원장 탄핵과 사법개혁을 촉구했다. 황현선 최고위원도 사법행정 책임을 묻는 헌법 절차라는 입장을 밝혔다.",
-        "5당 공동 소추안의 문안과 발의·표결 일정은 아직 확정되지 않았다. 연합뉴스가 전한 15일 본회의 처리 가능성 역시 전망 단계다."
+        "5당 공동 소추안의 문안과 발의·표결 일정은 아직 확정되지 않았다. 연합뉴스가 전한 15일 본회의 처리 가능성 역시 전망 단계다.",
+        "4일 조호제 혁신당 부대변인은 정점식 국민의힘 원내대표의 탄핵 기각 시 민주당 의원 사퇴 및 정당 해산 요구를 비판했다. 조 부대변인은 국회의 탄핵소추 권한과 헌법재판소의 심판 권한을 강조하며 공동추진단의 소추 추진과 민주당의 의결 일정 확정을 촉구했다."
       ],
       "sources": [
         {
@@ -161,6 +308,14 @@
         {
           "label": "12월 3일 혁신당 공개회의 영상",
           "url": "https://www.youtube.com/watch?v=blt2A6fGZaI"
+        },
+        {
+          "label": "조국혁신당 12월 4일 조호제 부대변인 브리핑",
+          "url": "https://rebuildingkoreaparty.kr/news/commentary-briefing/9984"
+        },
+        {
+          "label": "한국시민일보 12월 4일 브리핑 보도",
+          "url": "https://www.ksw-news.com/news/articleView.html?idxno=3072170"
         }
       ],
       "tags": [
@@ -173,7 +328,8 @@
       "image": "assets/images/infographics/20261204-chief-justice-impeachment-progress.svg",
       "imageAlt": "탄핵소추안 추진 경과 12.02 민주당 지도부 보고 12.09 의원총회 보고 전망 5당 공동 문안·발의·표결 일정 미정",
       "thumbnailType": "infographic",
-      "imagePlacement": "thumbnail-only"
+      "imagePlacement": "thumbnail-only",
+      "updated": "2026-12-04"
     },
     {
       "id": "20261204-hwang-jeonbuk-university",
