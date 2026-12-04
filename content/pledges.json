@@ -503,6 +503,3293 @@
         "acquisition": "사용자 제공 기사 본문",
         "url": "https://www.igimpo.com/news/articleView.html?idxno=92829"
       }
+    },
+    {
+      "name": "최명진",
+      "office": "경기도의원",
+      "district": "김포시 제1선거구",
+      "party": "더불어민주당",
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 최명진 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "choi-2026-01",
+          "category": "교통·인프라",
+          "title": "서울 5호선 조속 추진 및 풍무2역 신설 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-02",
+          "category": "교통·인프라",
+          "title": "일산대교 완전 무료화 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-03",
+          "category": "교통·인프라",
+          "title": "서창-김포 지하 고속도로 신속 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-04",
+          "category": "교통·인프라",
+          "title": "풍무-고촌과 일산을 연결하는 향산대교 건립 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-05",
+          "category": "보건·복지",
+          "title": "풍무역세권 대학병원 신속 추진 및 산학연 복합 거점 조성",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-06",
+          "category": "보건·복지",
+          "title": "김포형 공공산후조리원 모델 구축",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-07",
+          "category": "보건·복지",
+          "title": "공공노인 복지시설 확충",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-08",
+          "category": "보건·복지",
+          "title": "고촌 체육시설 건립",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-09",
+          "category": "보건·복지",
+          "title": "가다실 9가 지원 확대",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-10",
+          "category": "지역균형·미래전략",
+          "title": "유엔AI허브 클러스터 조성 등 첨단산업 평화경제특구 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-11",
+          "category": "교육·보육",
+          "title": "미래 직업체험관 잡월드(Job World) 센터 유치 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-12",
+          "category": "교육·보육",
+          "title": "18세 이하 무료교통 도입 및 통학버스 시스템 구축 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-13",
+          "category": "경제·일자리",
+          "title": "경력보유여성·어르신 일자리 지원체계 강화",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-14",
+          "category": "보건·복지",
+          "title": "경로당 주5일 점심 지원",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-15",
+          "category": "보건·복지",
+          "title": "김포형 통합돌봄서비스 거점 구축",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-16",
+          "category": "경제·일자리",
+          "title": "김포페이 생활 밀착형 플랫폼 고도화",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "choi-2026-17",
+          "category": "환경·안전",
+          "title": "김포형 치유-에코 순환 모델 확산",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "김철환",
+      "office": "경기도의원",
+      "district": "김포시 제4선거구",
+      "party": "더불어민주당",
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 김철환 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "kimch-2026-01",
+          "category": "교통·인프라",
+          "title": "5호선 김포연장 신속 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-02",
+          "category": "교통·인프라",
+          "title": "김포~서울도심 30분대 직결 서부권 광역급행철도 신속 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-03",
+          "category": "교통·인프라",
+          "title": "김포~강남 직결 GTX-D 노선 조기 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-04",
+          "category": "교통·인프라",
+          "title": "일산대교 통행료 전면무료화",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-05",
+          "category": "교통·인프라",
+          "title": "계양~강화, 김포~파주 고속도로 적기 개통",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-06",
+          "category": "교통·인프라",
+          "title": "버스 전용차로 단계적 확대 및 도로망 개선",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-07",
+          "category": "교통·인프라",
+          "title": "골드라인 혼잡 시간대 버스 투입·배차간격 단축",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-08",
+          "category": "교통·인프라",
+          "title": "수요응답형 버스(DRT) 도입을 통한 마을노선 개선",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-09",
+          "category": "교통·인프라",
+          "title": "GTX-A(킨텍스) 연계버스 도입",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-10",
+          "category": "교통·인프라",
+          "title": "심야 광역버스 신설",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-11",
+          "category": "지역균형·미래전략",
+          "title": "한강신도시 내 제2청사 건립 및 행정·생활·문화 복합공간 조성",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-12",
+          "category": "지역균형·미래전략",
+          "title": "콤팩트시티 연계 김포 산업 경쟁력 확보(국비·도비·시비 지원 확대)",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-13",
+          "category": "문화·체육·관광",
+          "title": "한강신도시 문화예술회관",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-14",
+          "category": "문화·체육·관광",
+          "title": "신도시 내 청소년 복합문화센터 신설",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-15",
+          "category": "문화·체육·관광",
+          "title": "한강변 철책 철거 및 시민 친화공간 조성",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-16",
+          "category": "문화·체육·관광",
+          "title": "모담산 둘레길·조류생태공원·금빛수로 생활문화공간 업그레이드",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-17",
+          "category": "교육·보육",
+          "title": "학군·배정문제 및 과밀학급 해소",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-18",
+          "category": "교육·보육",
+          "title": "친환경 무상급식의 안정적 공급",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-19",
+          "category": "교육·보육",
+          "title": "원거리 배정 통학버스 및 교통비 지원",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-20",
+          "category": "교육·보육",
+          "title": "출산지원금 확대",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-21",
+          "category": "교육·보육",
+          "title": "육아코디 배치 및 육아용품 찾아가는 서비스",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-22",
+          "category": "교육·보육",
+          "title": "긴급·상시 시설·방문 통합돌봄 연중지원",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-23",
+          "category": "교육·보육",
+          "title": "초·중·고 AI 역량 강화 및 AI 인재양성 지원",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-24",
+          "category": "보건·복지",
+          "title": "공공산후조리원 설립 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-25",
+          "category": "보건·복지",
+          "title": "달빛어린이병원 확대",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-26",
+          "category": "문화·체육·관광",
+          "title": "도시공원 내 물놀이장 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-27",
+          "category": "문화·체육·관광",
+          "title": "김포 아트빌리지 한옥마을 활성화",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-28",
+          "category": "문화·체육·관광",
+          "title": "학교 체육관 개방 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-29",
+          "category": "문화·체육·관광",
+          "title": "G스포츠 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-30",
+          "category": "문화·체육·관광",
+          "title": "김포형 웨딩라운지 조성",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-31",
+          "category": "보건·복지",
+          "title": "장애인 자립과 돌봄 강화",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-32",
+          "category": "보건·복지",
+          "title": "어르신 일자리 지원 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-33",
+          "category": "보건·복지",
+          "title": "사회복지종사자 처우개선",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-34",
+          "category": "보건·복지",
+          "title": "반려동물 진료비 개선",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-35",
+          "category": "보건·복지",
+          "title": "반려동물 공공진료센터 운영 지원",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-36",
+          "category": "보건·복지",
+          "title": "HPV 9가 백신 무료 접종 지원",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-37",
+          "category": "환경·안전",
+          "title": "LED 바닥신호등 추가 신설",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-38",
+          "category": "환경·안전",
+          "title": "개인형 이동장치 안전규제 강화",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimch-2026-39",
+          "category": "경제·일자리",
+          "title": "지역화폐 충전금액 2배로 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "김계순",
+      "office": "김포시의원",
+      "district": "김포시 가선거구",
+      "party": "더불어민주당",
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 김계순 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "kimks-2026-01",
+          "category": "교통·인프라",
+          "title": "맞춤형 셔틀버스 운행(주요단지에서 인근도시 환승거점 연결)",
+          "sourcePage": 2,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimks-2026-02",
+          "category": "교통·인프라",
+          "title": "5호선 김포연장 조기 확정",
+          "sourcePage": 2,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimks-2026-03",
+          "category": "교통·인프라",
+          "title": "풍무2역사 신설 추진",
+          "sourcePage": 2,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimks-2026-04",
+          "category": "보건·복지",
+          "title": "풍무역세권 대학병원 조속 추진(인하대병원 메디컬캠퍼스 조성)",
+          "sourcePage": 2,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimks-2026-05",
+          "category": "보건·복지",
+          "title": "달빛어린이병원 지원 확대",
+          "sourcePage": 2,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimks-2026-06",
+          "category": "교육·보육",
+          "title": "김포형 돌봄 공백 ZERO(다함께돌봄센터·아이발달지원센터 운영지원 확충)",
+          "sourcePage": 2,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimks-2026-07",
+          "category": "문화·체육·관광",
+          "title": "한강변 시민공원 조성",
+          "sourcePage": 2,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimks-2026-08",
+          "category": "문화·체육·관광",
+          "title": "생활체육 인프라 고도화(실내구장 확충·파크골프장 신설)",
+          "sourcePage": 2,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimks-2026-09",
+          "category": "교육·보육",
+          "title": "어린이 통학안전 강화",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimks-2026-10",
+          "category": "교육·보육",
+          "title": "영유아 보육지원 확대",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimks-2026-11",
+          "category": "문화·체육·관광",
+          "title": "아라뱃길·계양천 보행연결로",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimks-2026-12",
+          "category": "문화·체육·관광",
+          "title": "맨발걷기길 확충",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimks-2026-13",
+          "category": "환경·안전",
+          "title": "항공기 소음피해 보상 확대",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "박재영",
+      "office": "김포시의원",
+      "district": "김포시 가선거구",
+      "party": "국민의힘",
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 박재영 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "parkjy-2026-01",
+          "category": "교통·인프라",
+          "title": "서울 5호선 연장 조기 착공",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-02",
+          "category": "교통·인프라",
+          "title": "서울 2호선 신정지선 고촌 남부 연장 추진 및 가칭 보름초 사거리역 신설 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-03",
+          "category": "교통·인프라",
+          "title": "고촌 남측-대곡역 GTX-A 직결 버스 노선 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-04",
+          "category": "교통·인프라",
+          "title": "김포골드라인 배차 간격 2분 10초대 단축",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-05",
+          "category": "교통·인프라",
+          "title": "똑버스 2배 증차 및 광역버스 재조정",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-06",
+          "category": "교통·인프라",
+          "title": "고촌-풍무-공항 출근 전용 셔틀 검토 및 고촌역-김포공항역 직결 노선 신설(70C·D 병행)",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-07",
+          "category": "교통·인프라",
+          "title": "풍무동 버스정류장 지하철 입구 이전",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-08",
+          "category": "교육·보육",
+          "title": "유보통합 전환기 영아반(0~2세) 운영비·교사 인건비 시비 직접 보조",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-09",
+          "category": "교육·보육",
+          "title": "김포형 틈새 돌봄 및 권역별 긴급 돌봄 거점 센터 확대·돌보미 매칭 대기시간 절반 이하 단축",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-10",
+          "category": "보건·복지",
+          "title": "인하대 메디컬캠퍼스 24시간 소아전문 응급의료센터 조기 안착 및 개원 전 소아 응급 전문의 인건비 지원",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-11",
+          "category": "문화·체육·관광",
+          "title": "고촌도담수영장 운영 방식 개편(3자 협의체·주말 공휴일 개방 확대·셔틀버스 도입)",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-12",
+          "category": "문화·체육·관광",
+          "title": "사우종합운동장 부지 랜드마크 도시숲 및 지하 대형 공영주차장 조성",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-13",
+          "category": "문화·체육·관광",
+          "title": "아라뱃길~계양천 자전거·보행로 완전 연결",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-14",
+          "category": "문화·체육·관광",
+          "title": "풍무역·고촌역 공공자전거 김포 페달 대여소 신설",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-15",
+          "category": "보건·복지",
+          "title": "반려동물 공공진료소 고촌·풍무 확대 설치 및 찾아가는 반려견 건강 상담",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-16",
+          "category": "환경·안전",
+          "title": "등굣길 대각선 횡단보도·LED 스마트 횡단보도·AI 지능형 CCTV 설치",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-17",
+          "category": "환경·안전",
+          "title": "공항소음 방지법 기준 61Lden→57Lden 개정 추진 및 소음대책지역 격상",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "parkjy-2026-18",
+          "category": "환경·안전",
+          "title": "전기료 지원 확대 및 건강검진 바우처·청각 수면 관리 지원금 신설",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "진병삼",
+      "office": "김포시의원",
+      "district": "김포시 가선거구",
+      "party": "더불어민주당",
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 진병삼 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "jin-2026-01",
+          "category": "교통·인프라",
+          "title": "출퇴근·등하교 시간 버스 증편 및 노선 개편",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-02",
+          "category": "교통·인프라",
+          "title": "5호선 조기 착공 및 풍무2역 신설·연계 환승버스 강화",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-03",
+          "category": "교통·인프라",
+          "title": "통학버스 지원 확대",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-04",
+          "category": "주거·도시",
+          "title": "자전거도로 및 보행환경 개선",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-05",
+          "category": "주거·도시",
+          "title": "풍무·사우 계양천 및 고촌 대보천·샛돌천 개선",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-06",
+          "category": "주거·도시",
+          "title": "백마도 시민공원 조성(군 철책 단계적 제거·자전거도로·공연장·휴식공간)",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-07",
+          "category": "주거·도시",
+          "title": "역세권 주변 생활편의시설 확충",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-08",
+          "category": "교육·보육",
+          "title": "초등 돌봄 확대(방과후·온종일)",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-09",
+          "category": "교육·보육",
+          "title": "아동돌봄센터 확충",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-10",
+          "category": "교육·보육",
+          "title": "통학로 안전 개선",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-11",
+          "category": "교육·보육",
+          "title": "과밀학급 해소 지원(학교 신설·교실 확충)",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-12",
+          "category": "보건·복지",
+          "title": "어르신 일자리 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-13",
+          "category": "보건·복지",
+          "title": "공공요양시설 확충",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-14",
+          "category": "보건·복지",
+          "title": "경로당 운영비 및 급식 지원",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-15",
+          "category": "보건·복지",
+          "title": "장애인 체육·복지시설 확충",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-16",
+          "category": "보건·복지",
+          "title": "청년 교통비 지원(지자체형 패스)",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-17",
+          "category": "경제·일자리",
+          "title": "경력보유여성 취업 지원",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jin-2026-18",
+          "category": "경제·일자리",
+          "title": "청년 일자리 매칭 사업",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "김기남",
+      "office": "김포시의원",
+      "district": "김포시 나선거구",
+      "party": null,
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 김기남 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "kimkn-2026-01",
+          "category": "교통·인프라",
+          "title": "인천 2호선 연장 예타 통과 및 조기 착공 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-02",
+          "category": "교통·인프라",
+          "title": "안전한 등하교를 위한 학생 전용 통학버스 신설",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-03",
+          "category": "주거·도시",
+          "title": "김포본동 분동 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-04",
+          "category": "주거·도시",
+          "title": "걸포복합환승부지 랜드마크 광장 및 공원 조성",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-05",
+          "category": "주거·도시",
+          "title": "5만㎡ 건식 저류지 생활체육 복합테마공원 조성",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-06",
+          "category": "주거·도시",
+          "title": "걸포 호수공원 조속 조성",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-07",
+          "category": "주거·도시",
+          "title": "걸포 황토라운지 조성",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-08",
+          "category": "주거·도시",
+          "title": "계양천·나진천 산책로 공중화장실 신설",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-09",
+          "category": "주거·도시",
+          "title": "걸포마루공원 작은도서관 유치 및 도서 상호대차 확대",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-10",
+          "category": "주거·도시",
+          "title": "골목상권 경관조명 개선",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-11",
+          "category": "주거·도시",
+          "title": "걸포중앙공원 어린이스마트 안전체험관 조기개관",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-12",
+          "category": "교육·보육",
+          "title": "중·고등학교 신설 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-13",
+          "category": "교통·인프라",
+          "title": "김포경찰서역 신설 강력 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-14",
+          "category": "교통·인프라",
+          "title": "장기동 통학버스 신설",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-15",
+          "category": "교통·인프라",
+          "title": "도로 소음 및 과속 방지 후면 감시카메라 설치 확대",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-16",
+          "category": "문화·체육·관광",
+          "title": "장기동 건식저류지 테마형 도심공원 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-17",
+          "category": "문화·체육·관광",
+          "title": "고창공원 맨발 걷기 산책로 조성",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-18",
+          "category": "문화·체육·관광",
+          "title": "한강중앙공원 복합 헬스기구 확충",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-19",
+          "category": "문화·체육·관광",
+          "title": "금빛체육센터 조속 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-20",
+          "category": "문화·체육·관광",
+          "title": "라베니체 상권활성화 및 야간경관 명소화",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-21",
+          "category": "문화·체육·관광",
+          "title": "게이트볼장 신설",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-22",
+          "category": "교통·인프라",
+          "title": "GTX-A(킨텍스역)·인천1호선(신검단중앙역) 셔틀버스 도입",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-23",
+          "category": "교통·인프라",
+          "title": "광역버스 노선 신설",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-24",
+          "category": "교통·인프라",
+          "title": "출퇴근 시간대 버스 배차 간격 단축",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-25",
+          "category": "교통·인프라",
+          "title": "김포본동·장기동 안전 통학버스 도입 및 노선 확대·맞춤형 통학 거점 확보",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-26",
+          "category": "교통·인프라",
+          "title": "지하철 5호선 연장 조기 착공 및 신속 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-27",
+          "category": "교통·인프라",
+          "title": "GTX-D 노선 조기 추진 강남 30분 시대 실현",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-28",
+          "category": "환경·안전",
+          "title": "기후인지 예산제 도입",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-29",
+          "category": "환경·안전",
+          "title": "에코 카본싱크 도심 탄소 흡수원·녹지 조성",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-30",
+          "category": "환경·안전",
+          "title": "블루카본 한강하구 습지 보전",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-31",
+          "category": "환경·안전",
+          "title": "생활권 도시숲 네트워크 확대",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-32",
+          "category": "교육·보육",
+          "title": "초등 입학축하금 단계적 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-33",
+          "category": "교육·보육",
+          "title": "초등 생존수영 등 위기대처 교육 예산 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-34",
+          "category": "교육·보육",
+          "title": "생성형 AI 맞춤 교육 및 공공 연계 AI 리터러시 교육 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-35",
+          "category": "교육·보육",
+          "title": "통학환경 개선(과속방지시설·CCTV)",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-36",
+          "category": "교육·보육",
+          "title": "고등학교 설립 추진 및 도시개발 맞춤형 중장기 학교 신설",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-37",
+          "category": "교육·보육",
+          "title": "영아 급·간식비 격차 해소 및 김포 금쌀 친환경 급식 지원 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-38",
+          "category": "경제·일자리",
+          "title": "김포페이 혜택 및 지원 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-39",
+          "category": "경제·일자리",
+          "title": "골목상권 명소화(경관조명·특화 거리)",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-40",
+          "category": "경제·일자리",
+          "title": "청년 AI·디지털 캠퍼스 조성",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-41",
+          "category": "보건·복지",
+          "title": "전 생애 돌봄 인프라 확충",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-42",
+          "category": "보건·복지",
+          "title": "참전명예수당 2배 인상",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-43",
+          "category": "보건·복지",
+          "title": "고령층 맞춤형 여가복지 시설 확충",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-44",
+          "category": "환경·안전",
+          "title": "학교 운동장·체육관·주차장 지역사회 공유 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimkn-2026-45",
+          "category": "환경·안전",
+          "title": "전기차 주차 화재 예방 시스템 구축 및 안전대책 마련",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "전하준",
+      "office": "김포시의원",
+      "district": "김포시 나선거구",
+      "party": "더불어민주당",
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 전하준 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "jeon-2026-01",
+          "category": "주거·도시",
+          "title": "교육·문화·복지 인프라를 갖춘 도시개발 지원",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-02",
+          "category": "주거·도시",
+          "title": "원도심 주거환경 개선 및 휴식공간 확충",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-03",
+          "category": "교통·인프라",
+          "title": "인천2호선 김포연장 예타 조기 통과",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-04",
+          "category": "교통·인프라",
+          "title": "원도심~신도시 내부 교통 인프라 확대",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-05",
+          "category": "환경·안전",
+          "title": "스마트 드론시티 조성 및 드론보안관 도입(도시안전정보센터 연계 순찰·AI 초동대응·화재감시·재난물품 운반·인명구조)",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-06",
+          "category": "문화·체육·관광",
+          "title": "골드라인 스마트도서관 운영",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-07",
+          "category": "문화·체육·관광",
+          "title": "체육시설·산책로 신설 및 정비",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-08",
+          "category": "문화·체육·관광",
+          "title": "반려견 전용 놀이터 조성",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-09",
+          "category": "보건·복지",
+          "title": "경로당 스마트 실버 케어 혁신",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-10",
+          "category": "보건·복지",
+          "title": "공공산후조리원 설립 추진",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-11",
+          "category": "교통·인프라",
+          "title": "지능형 AI 능동 신호 시스템 구축",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-12",
+          "category": "교통·인프라",
+          "title": "시내버스 노선 정비 추진",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-13",
+          "category": "지역균형·미래전략",
+          "title": "마을 만들기 등 거버넌스 복원",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-14",
+          "category": "교육·보육",
+          "title": "아이돌봄 서비스 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jeon-2026-15",
+          "category": "환경·안전",
+          "title": "태양광·저탄소 에너지 사용 지원",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "황성석",
+      "office": "김포시의원",
+      "district": "김포시 나선거구",
+      "party": null,
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 황성석 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "hwang-2026-01",
+          "category": "주거·도시",
+          "title": "환승센터부지 멀티행정타운 조성(시립수영장·행정복지센터·유아돌봄센터·청소년문화공간·작은도서관·옥상 잔디구장)",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "hwang-2026-02",
+          "category": "교통·인프라",
+          "title": "5호선·인천2호선 감정역 더블역세권 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "hwang-2026-03",
+          "category": "교통·인프라",
+          "title": "5호선 김포경찰서역 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "hwang-2026-04",
+          "category": "교통·인프라",
+          "title": "인천2호선 예비타당성 신속 통과 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "hwang-2026-05",
+          "category": "교육·보육",
+          "title": "걸포동 중학교 신설",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "hwang-2026-06",
+          "category": "문화·체육·관광",
+          "title": "걸포동 한강 철책 제거 및 한강공원 조성",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "hwang-2026-07",
+          "category": "지역균형·미래전략",
+          "title": "장기동 제2청사 건립",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "hwang-2026-08",
+          "category": "문화·체육·관광",
+          "title": "장기금빛체육센터 조속 건립",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "hwang-2026-09",
+          "category": "교육·보육",
+          "title": "장기동 중학군 분리 추진",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "김재상",
+      "office": "김포시의원",
+      "district": "김포시 다선거구",
+      "party": "더불어민주당",
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 김재상 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "kimjs-2026-01",
+          "category": "경제·일자리",
+          "title": "대곶환경재생 RE100산업단지 건설",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-02",
+          "category": "문화·체육·관광",
+          "title": "대명항 활성화 및 관광개발(국가어항·어촌뉴딜300 연계)",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-03",
+          "category": "문화·체육·관광",
+          "title": "수안산성 복원·수안산 등산로 개선",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-04",
+          "category": "문화·체육·관광",
+          "title": "부래도 개발 및 관광자원화",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-05",
+          "category": "문화·체육·관광",
+          "title": "대곶 근린공원 신설",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-06",
+          "category": "문화·체육·관광",
+          "title": "청룡회관 주민 이용 편의 개선",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-07",
+          "category": "문화·체육·관광",
+          "title": "문수산 등산로 재정비 및 관광자원화",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-08",
+          "category": "문화·체육·관광",
+          "title": "조각공원 관광명소화 및 청소년수련원 활성화",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-09",
+          "category": "문화·체육·관광",
+          "title": "월곶 저잣거리 축제 등 지역경제 활성화",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-10",
+          "category": "문화·체육·관광",
+          "title": "통진 여울 복합문화교류센터 조기 착공",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-11",
+          "category": "교통·인프라",
+          "title": "월곶IC·고막IC 조속 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-12",
+          "category": "교통·인프라",
+          "title": "5호선 및 광역급행철도 북부권 역사 신설",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-13",
+          "category": "교통·인프라",
+          "title": "통진보건소·통진두레문화센터 접근성 강화",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-14",
+          "category": "교통·인프라",
+          "title": "원도심 정비로 보행자 이동여건 개선",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-15",
+          "category": "보건·복지",
+          "title": "김포시제2종합사회복지관·김포시북부노인복지관 프로그램 확대",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-16",
+          "category": "교통·인프라",
+          "title": "하성IC 조속 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-17",
+          "category": "교통·인프라",
+          "title": "하성입구삼거리~서김포통진IC 48번 국도 병목구간 개선",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-18",
+          "category": "교통·인프라",
+          "title": "시도12호선(전류리~원산리)·마곡~시암 도로 확포장",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-19",
+          "category": "교통·인프라",
+          "title": "마을 내 보행자 이동 안전 강화",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-20",
+          "category": "교통·인프라",
+          "title": "구래역 인근 보행여건 개선",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-21",
+          "category": "교통·인프라",
+          "title": "김포한강2신도시 계양~강화 고속도로 지하화 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-22",
+          "category": "교통·인프라",
+          "title": "시내버스 노선 보완",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-23",
+          "category": "보건·복지",
+          "title": "하성 공공목욕탕 설치 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-24",
+          "category": "환경·안전",
+          "title": "구래파출소 설치 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-25",
+          "category": "환경·안전",
+          "title": "개인형 이동장치 안전규제 강화",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-26",
+          "category": "문화·체육·관광",
+          "title": "구래 문화의 거리 활성화",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-27",
+          "category": "문화·체육·관광",
+          "title": "국유지 활용 및 문화복합시설 조성",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-28",
+          "category": "문화·체육·관광",
+          "title": "양곡 문화체육센터 프로그램 확대",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-29",
+          "category": "문화·체육·관광",
+          "title": "독립운동기념관·3.1 만세 기념탑 역사문화 콘텐츠 강화",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-30",
+          "category": "문화·체육·관광",
+          "title": "고다니 유수지 산책로 정비",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-31",
+          "category": "경제·일자리",
+          "title": "경기도 평화경제특구 유치 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-32",
+          "category": "경제·일자리",
+          "title": "김포시 제조업 경쟁력 확보",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-33",
+          "category": "경제·일자리",
+          "title": "산업단지 통근버스 지원 확대 및 주차 공간 확보",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-34",
+          "category": "교통·인프라",
+          "title": "5호선 김포 연장 사업 조속 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-35",
+          "category": "교통·인프라",
+          "title": "서부권광역급행철도 신속 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-36",
+          "category": "교통·인프라",
+          "title": "강남직결 GTX-D 5차 철도망계획 반영 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-37",
+          "category": "교통·인프라",
+          "title": "계양~강화·김포~파주 고속도로 적기 개통",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-38",
+          "category": "교통·인프라",
+          "title": "버스 배차 간격 단축 및 노선 보완",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-39",
+          "category": "교통·인프라",
+          "title": "수요응답형 버스(DRT) 북부권 확대",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-40",
+          "category": "경제·일자리",
+          "title": "농기계 임대사업소 장비 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-41",
+          "category": "경제·일자리",
+          "title": "농수로 정비",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-42",
+          "category": "경제·일자리",
+          "title": "농촌 체험 관광 콘텐츠 활성화",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-43",
+          "category": "경제·일자리",
+          "title": "청년 농업인 육성 지원",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-44",
+          "category": "경제·일자리",
+          "title": "구래동 청년 공간 창공 재운영",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-45",
+          "category": "경제·일자리",
+          "title": "청년 창업 지원 및 공간 조성",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-46",
+          "category": "문화·체육·관광",
+          "title": "청소년 수련관 확충",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-47",
+          "category": "환경·안전",
+          "title": "끊어진 인도·파손된 도로 정비",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-48",
+          "category": "환경·안전",
+          "title": "이동약자 접근성 향상 경사로 설치 지원",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-49",
+          "category": "환경·안전",
+          "title": "빙판길 도로 열선 설치 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimjs-2026-50",
+          "category": "환경·안전",
+          "title": "LED 바닥신호등 설치 확대",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "유매희",
+      "office": "김포시의원",
+      "district": "김포시 다선거구",
+      "party": "더불어민주당",
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 유매희 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인.",
+        "이미지형 원문 4~6페이지 직접 판독"
+      ],
+      "pledges": [
+        {
+          "id": "yoo-2026-01",
+          "category": "지역균형·미래전략",
+          "title": "70만 대도시 도약 기반 구축",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-02",
+          "category": "지역균형·미래전략",
+          "title": "평화경제특구·기회발전특구·농촌특화지구 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-03",
+          "category": "지역균형·미래전략",
+          "title": "김포시정연구원 설립 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-04",
+          "category": "교통·인프라",
+          "title": "광역교통망 확충과 생활교통 개선 동시 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-05",
+          "category": "환경·안전",
+          "title": "신재생에너지 확대 및 김포형 RE100 햇빛연금 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-06",
+          "category": "환경·안전",
+          "title": "ESG 기반 지속가능 경제도시 전환",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-07",
+          "category": "문화·체육·관광",
+          "title": "북부권 관광벨트 및 농어촌 체험관광 활성화",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-08",
+          "category": "문화·체육·관광",
+          "title": "문화예술교육 공간 및 프로그램 확대",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-09",
+          "category": "교육·보육",
+          "title": "통학로 안전예산·방과후 및 등하원 돌봄 강화 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-10",
+          "category": "경제·일자리",
+          "title": "청년일자리·지역경제·산업 전반 현실적 지원체계 구축",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-11",
+          "category": "보건·복지",
+          "title": "장애인과 노약자를 위한 다양한 복지 강화",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-12",
+          "category": "보건·복지",
+          "title": "월곶면 청룡회관 주민 중심 운영체계 구축",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-13",
+          "category": "보건·복지",
+          "title": "월곶면 어르신 우대마을 특화단지 조성",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-14",
+          "category": "문화·체육·관광",
+          "title": "월곶면 애기봉·문수산 일대 관광 리디자인 프로젝트 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-15",
+          "category": "문화·체육·관광",
+          "title": "대곶면 부래도·신안리·대명항 관광클러스터 조성",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-16",
+          "category": "문화·체육·관광",
+          "title": "구래동 문화복합시설(도서관) 설치 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-17",
+          "category": "문화·체육·관광",
+          "title": "구래동 문화의거리 활성화 및 주민 중심 생활문화공간 확대",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-18",
+          "category": "문화·체육·관광",
+          "title": "구래동 반려견 동반 문화 편의시설 확대",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-19",
+          "category": "경제·일자리",
+          "title": "대곶면 환경재생 혁신복합단지 적기 조성",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-20",
+          "category": "교통·인프라",
+          "title": "대곶 IC 입체화 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-21",
+          "category": "환경·안전",
+          "title": "구래파출소 설치 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-22",
+          "category": "문화·체육·관광",
+          "title": "하성면 전류리포구 내수면 국가어항 지정 및 활성화 추진",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-23",
+          "category": "문화·체육·관광",
+          "title": "태산패밀리파크·하동천 생태관광 리디자인 추진",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-24",
+          "category": "문화·체육·관광",
+          "title": "통진 구청사(여울복합문화교류센터) 조기 착공 추진",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-25",
+          "category": "문화·체육·관광",
+          "title": "양촌읍 독립운동기념관 연계 역사문화거리 조성",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-26",
+          "category": "보건·복지",
+          "title": "하성면 공공목욕탕 신설",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-27",
+          "category": "경제·일자리",
+          "title": "통진읍 마송 상권 경쟁력 강화 및 지역경제 활성화",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-28",
+          "category": "교통·인프라",
+          "title": "통진읍 출퇴근 교통망 및 문화·체육 인프라 확충",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-29",
+          "category": "교통·인프라",
+          "title": "양촌읍 산업단지 도로 및 대중교통 확충",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-30",
+          "category": "교통·인프라",
+          "title": "김포북부권(통진·대곶) 역사 추진",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "yoo-2026-31",
+          "category": "주거·도시",
+          "title": "양촌읍 한강 콤팩트시티2 조기 착공 추진",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "조한석",
+      "office": "김포시의원",
+      "district": "김포시 다선거구",
+      "party": "국민의힘",
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 조한석 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "jo-2026-01",
+          "category": "교통·인프라",
+          "title": "지하철 5호선 통진까지 연장",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-02",
+          "category": "교통·인프라",
+          "title": "접경지역 1,000원 택시 순차 도입(75세 이상 어르신 병원진료)",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-03",
+          "category": "교통·인프라",
+          "title": "5개 읍면 마을버스 공영제 추진(100원 버스)",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-04",
+          "category": "교통·인프라",
+          "title": "구래동 야간 이면도로 주차구역 활용 및 통진·양촌 주차타워 예산 확보",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-05",
+          "category": "보건·복지",
+          "title": "양촌 복지회관 신설 및 노인복지관 부지 물색",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-06",
+          "category": "보건·복지",
+          "title": "하성 공공목욕탕 건립",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-07",
+          "category": "교육·보육",
+          "title": "5개 읍면 학생 감소지역 초등학교 특성화 지원",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-08",
+          "category": "교육·보육",
+          "title": "스쿨존 교통안전물 확충 및 드롭존 재정비",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-09",
+          "category": "교육·보육",
+          "title": "다문화 전담교사 배치 예산 확보",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-10",
+          "category": "문화·체육·관광",
+          "title": "구래동 청소년 문화공간 조성",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-11",
+          "category": "문화·체육·관광",
+          "title": "가마지천 수변길 산책로 정비 및 야간 경관시설 확충",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-12",
+          "category": "교통·인프라",
+          "title": "월곶 해강안 도로(용강리~보구곶리) 조속 시공 및 마을안길 재정비",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-13",
+          "category": "교통·인프라",
+          "title": "객사터 주차장 조성",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-14",
+          "category": "교통·인프라",
+          "title": "부래도~신안유적지~대명항 연결도로 조성",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-15",
+          "category": "교통·인프라",
+          "title": "대명항 주차타워 추가 신설",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-16",
+          "category": "문화·체육·관광",
+          "title": "빈집 리모델링 및 관광펜션 활용방안 모색",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-17",
+          "category": "문화·체육·관광",
+          "title": "애기봉~조강저수지 관광자원 개발",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-18",
+          "category": "문화·체육·관광",
+          "title": "문수산 둘레길 조성",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-19",
+          "category": "문화·체육·관광",
+          "title": "해병대 문화축제 및 선상공원 축제 지원예산 확보",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-20",
+          "category": "문화·체육·관광",
+          "title": "해병대 병영 체험 연계프로그램 개발 및 안보 관광자원 발굴",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-21",
+          "category": "문화·체육·관광",
+          "title": "통진두레 무형문화재 상설 공연 개최",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-22",
+          "category": "환경·안전",
+          "title": "하천 범람 방재장치 신설(배수펌프·배수로 정비)",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-23",
+          "category": "경제·일자리",
+          "title": "농업 장비 임대사업소 신설",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-24",
+          "category": "지역균형·미래전략",
+          "title": "해병대 대민지원 활성화 봉사활동 조례 제정",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-25",
+          "category": "문화·체육·관광",
+          "title": "하성 철새 도래지 재정비 및 관광객 유치",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-26",
+          "category": "문화·체육·관광",
+          "title": "시암리 습지 관광자원화",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-27",
+          "category": "문화·체육·관광",
+          "title": "태산 배후산지 캠핑장·배드민턴장 조성",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-28",
+          "category": "문화·체육·관광",
+          "title": "양촌 한결공원 상설 공연장 및 청소년 문화공간 조성",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-29",
+          "category": "문화·체육·관광",
+          "title": "학운산단 근린공원 문화·체육시설 개선",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-30",
+          "category": "문화·체육·관광",
+          "title": "구래 문화의 거리 어린이 놀이터 조성",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-31",
+          "category": "문화·체육·관광",
+          "title": "호수공원 어린이 물놀이터 신설",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-32",
+          "category": "문화·체육·관광",
+          "title": "가마지천 꽃길·산책로·야간경관 개선",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jo-2026-33",
+          "category": "교통·인프라",
+          "title": "태산~애기봉 연결도로 사업 추진",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "김현주",
+      "office": "김포시의원",
+      "district": "김포시 라선거구",
+      "party": null,
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 김현주 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "kimhj-2026-01",
+          "category": "교통·인프라",
+          "title": "공영주차타워 건립",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimhj-2026-02",
+          "category": "교통·인프라",
+          "title": "택시 승강장 설치",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimhj-2026-03",
+          "category": "교통·인프라",
+          "title": "김포형 통학순환버스 도입",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimhj-2026-04",
+          "category": "교통·인프라",
+          "title": "5호선연장 조기 개통",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimhj-2026-05",
+          "category": "문화·체육·관광",
+          "title": "스포츠 연계 상권 활성화 및 복합문화공간 조성",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimhj-2026-06",
+          "category": "문화·체육·관광",
+          "title": "한강 시민 체육공원 조성",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimhj-2026-07",
+          "category": "문화·체육·관광",
+          "title": "모담산 상부 공원 조성",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimhj-2026-08",
+          "category": "문화·체육·관광",
+          "title": "신도시 청소년수련관 건립",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimhj-2026-09",
+          "category": "환경·안전",
+          "title": "학교앞 우회전 보행신호등 의무설치",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "kimhj-2026-10",
+          "category": "보건·복지",
+          "title": "효드림밥상 확대 운영",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "이희성",
+      "office": "김포시의원",
+      "district": "김포시 라선거구",
+      "party": null,
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 이희성 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "lee-2026-01",
+          "category": "보건·복지",
+          "title": "달빛어린이병원 지원 확대(야간·휴일 소아진료)",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-02",
+          "category": "교육·보육",
+          "title": "다함께돌봄센터·아이발달지원센터 운영 지원 확대",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-03",
+          "category": "교육·보육",
+          "title": "시설 및 방문돌봄 등 통합돌봄 지원",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-04",
+          "category": "교육·보육",
+          "title": "방학기간 체험형 프로그램 운영",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-05",
+          "category": "교육·보육",
+          "title": "긴급돌봄과 상시돌봄 연중 지원",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-06",
+          "category": "환경·안전",
+          "title": "개인형 이동장치 안전 규제 강화",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-07",
+          "category": "보건·복지",
+          "title": "신도시 내 제2통합종합사회복지관 건립",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-08",
+          "category": "보건·복지",
+          "title": "제2통합종합사회복지관 내 보건지소 설립",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-09",
+          "category": "교통·인프라",
+          "title": "수요응답형 교통(DRT) 획기적 확대",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-10",
+          "category": "교통·인프라",
+          "title": "김포~서울도심 30분대 직결 서부권 광역급행철도 신속 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-11",
+          "category": "교통·인프라",
+          "title": "김포~강남 직결 GTX-D 제5차 국가철도망계획 반영 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-12",
+          "category": "교통·인프라",
+          "title": "지하철 5호선 김포 연장 노선 조기 확정",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-13",
+          "category": "교통·인프라",
+          "title": "계양~강화·김포~파주 고속도로 적기 개통",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-14",
+          "category": "교통·인프라",
+          "title": "김포시민 일산대교 통행료 무료화 추진",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-15",
+          "category": "문화·체육·관광",
+          "title": "김포시 대표 축제 개발 및 활성화",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-16",
+          "category": "문화·체육·관광",
+          "title": "신도시 내 문화예술회관 조속 건립",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-17",
+          "category": "문화·체육·관광",
+          "title": "공원 야간 경관 조명 설치 및 찾아가는 문화·예술 공연 지원",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-18",
+          "category": "문화·체육·관광",
+          "title": "운양동 계양천 유수지 호수공원 신설",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-19",
+          "category": "문화·체육·관광",
+          "title": "마산동 은여울공원 맨발 걷기 길 조성 및 화장실 추가 설치",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-20",
+          "category": "보건·복지",
+          "title": "저상버스·특별교통수단 확대",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-21",
+          "category": "보건·복지",
+          "title": "장애인 작업장 확충",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-22",
+          "category": "보건·복지",
+          "title": "취약계층 AI 헬스케어 24시간 원격 모니터링 시스템 도입",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-23",
+          "category": "보건·복지",
+          "title": "어르신 맞춤형 일자리 지원 확대 및 사회복지 종사자 처우 개선비 증액",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-24",
+          "category": "지역균형·미래전략",
+          "title": "주민자치회 수당 조례 개정 및 주민참여예산 증액",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-25",
+          "category": "교육·보육",
+          "title": "초등학교 입학축하금 지원",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-26",
+          "category": "경제·일자리",
+          "title": "청년 희망 통장 지원(5년간 지자체+기업체+청년 매칭)",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-27",
+          "category": "경제·일자리",
+          "title": "4050 신중년 재도약·재취업 프로그램 및 관내 산업체 연계",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-28",
+          "category": "경제·일자리",
+          "title": "소상공인·자영업자 금융 및 경영 컨설팅 지원 강화",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-29",
+          "category": "지역균형·미래전략",
+          "title": "콤팩트시티 제2청사 설립 추진",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-30",
+          "category": "주거·도시",
+          "title": "무주택 다자녀 가구(2자녀 이상) 전세자금 대출 이자 지원 신설",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-31",
+          "category": "주거·도시",
+          "title": "청년 및 신혼부부 공공주택 확대 지원",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "lee-2026-32",
+          "category": "주거·도시",
+          "title": "푸른솔 초·중학교 인근 송전탑 지중화 및 철거",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "정영혜",
+      "office": "김포시의원",
+      "district": "김포시 라선거구",
+      "party": "더불어민주당",
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 정영혜 책자형 선거공보",
+        "acquisition": "사용자 제공 원문 ZIP",
+        "url": "https://drive.google.com/file/d/19-QeAb4z9j2kabAlvSfsQxz3VSRZ40hr/view"
+      },
+      "notes": [
+        "공보의 공약 부분을 세부 점검 항목으로 정리. 반복 항목 일부 통합. 당선 여부 별도 확인."
+      ],
+      "pledges": [
+        {
+          "id": "jung-2026-01",
+          "category": "문화·체육·관광",
+          "title": "학교 체육관 시민 친화형 개방 확대",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-02",
+          "category": "문화·체육·관광",
+          "title": "아동 건강체험활동비 지원",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-03",
+          "category": "환경·안전",
+          "title": "기후 안전 취약계층 안전 환경지원",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-04",
+          "category": "환경·안전",
+          "title": "에너지 전환 및 주민 참여 탄소중립 실천",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-05",
+          "category": "환경·안전",
+          "title": "기후위기 대응 에너지 바우처 지원",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-06",
+          "category": "환경·안전",
+          "title": "공유경제 활성화로 아나바다 실천",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-07",
+          "category": "환경·안전",
+          "title": "어린이 통학로·놀이터 안전 개선",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-08",
+          "category": "교통·인프라",
+          "title": "골드라인 혼잡 시간대 버스 투입 확대 및 배차간격 단축",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-09",
+          "category": "교통·인프라",
+          "title": "계양~강화 고속도로 적기 개통",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-10",
+          "category": "교통·인프라",
+          "title": "일산대교 통행료 전면 무료화 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-11",
+          "category": "교통·인프라",
+          "title": "공영주차장 확충",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-12",
+          "category": "경제·일자리",
+          "title": "지역화폐 활성화 및 소상공인 보호",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-13",
+          "category": "경제·일자리",
+          "title": "지역화폐 충전 금액 2배로 확대",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-14",
+          "category": "보건·복지",
+          "title": "달빛어린이병원 확대",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-15",
+          "category": "보건·복지",
+          "title": "공공산후조리원 설립 추진",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-16",
+          "category": "보건·복지",
+          "title": "출산지원금 확대",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-17",
+          "category": "교육·보육",
+          "title": "학군 배정·과밀학급 문제 해결 지원",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-18",
+          "category": "교육·보육",
+          "title": "원거리 배정 통학버스 및 교통비 지원",
+          "sourcePage": 3,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-19",
+          "category": "보건·복지",
+          "title": "노인·장애인 지역통합돌봄 체계 구축",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-20",
+          "category": "보건·복지",
+          "title": "경로당 맞춤형 프로그램 지원 확대",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-21",
+          "category": "보건·복지",
+          "title": "경로당 주5일 점심 및 운영지원 확대",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-22",
+          "category": "보건·복지",
+          "title": "어르신 일자리 지원 확대",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-23",
+          "category": "보건·복지",
+          "title": "가다실(HPV) 9가 백신 무료 접종",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-24",
+          "category": "교육·보육",
+          "title": "국공립 어린이집·우리아이행복돌봄센터·아이발달지원센터 운영 지원 확대",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-25",
+          "category": "교육·보육",
+          "title": "24시간 긴급 돌봄 시스템 구축",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-26",
+          "category": "교육·보육",
+          "title": "학교별 맞춤형 교육환경 개선사업 지원",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-27",
+          "category": "교육·보육",
+          "title": "초·중·고 AI 역량 강화",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-28",
+          "category": "교육·보육",
+          "title": "독서문화도시 구축",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-29",
+          "category": "환경·안전",
+          "title": "펫티켓 강화",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-30",
+          "category": "환경·안전",
+          "title": "공원 내 반려동물 배변수거함 설치",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-31",
+          "category": "환경·안전",
+          "title": "1인가구(여성) 안심 홈세트 보급",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-32",
+          "category": "환경·안전",
+          "title": "여성 안심 귀가 서비스 고도화",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-33",
+          "category": "경제·일자리",
+          "title": "청년창업 인큐베이팅·스타트업 성장 시스템 및 공간 조성",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-34",
+          "category": "경제·일자리",
+          "title": "경력보유 여성 커뮤니티 공간 확보 및 취업 지원 강화",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-35",
+          "category": "경제·일자리",
+          "title": "김포형 50+센터 설립",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-36",
+          "category": "보건·복지",
+          "title": "청년 마음건강 및 활동지원센터 운영",
+          "sourcePage": 4,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-37",
+          "category": "지역균형·미래전략",
+          "title": "김포한강신도시 내 제2청사 건립 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-38",
+          "category": "문화·체육·관광",
+          "title": "청소년 복합문화센터 조기 건립 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-39",
+          "category": "문화·체육·관광",
+          "title": "문화예술회관 건립 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-40",
+          "category": "문화·체육·관광",
+          "title": "장기본동 프리테니스장 화장실 설치",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-41",
+          "category": "문화·체육·관광",
+          "title": "마산동 은여울공원 맨발 걷기 황톳길 및 물놀이장 조성",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-42",
+          "category": "문화·체육·관광",
+          "title": "운유산·가현산 둘레길 조성",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-43",
+          "category": "문화·체육·관광",
+          "title": "가마지천·호수공원 업그레이드",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-44",
+          "category": "보건·복지",
+          "title": "신도시 내 제2종합사회복지관 건립 추진",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-45",
+          "category": "보건·복지",
+          "title": "보건지소 설립",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-46",
+          "category": "교육·보육",
+          "title": "돌봄 공동체 지원 확대 및 방과 후 돌봄 사각지대 보완",
+          "sourcePage": 5,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-47",
+          "category": "환경·안전",
+          "title": "개인형 이동장치 안전성 확보(전동킥보드·공유자전거 등)",
+          "sourcePage": "5~6",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-48",
+          "category": "문화·체육·관광",
+          "title": "모담산 둘레길·조류생태공원·금빛수로 생활문화공간 업그레이드",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-49",
+          "category": "문화·체육·관광",
+          "title": "김포 아트빌리지 한옥마을 활성화",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-50",
+          "category": "환경·안전",
+          "title": "청수초등학교 앞 무단횡단 방지 교통안전 시설 설치",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "jung-2026-51",
+          "category": "환경·안전",
+          "title": "운양동 수변 상가 일부 금연거리 지정",
+          "sourcePage": 6,
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
     }
   ],
   "sourceInventory": [
@@ -513,7 +3800,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "경기도의원",
@@ -540,7 +3827,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "김포시의원",
@@ -549,7 +3836,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "김포시의원",
@@ -558,7 +3845,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "김포시의원",
@@ -567,7 +3854,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "김포시의원",
@@ -576,7 +3863,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "김포시의원",
@@ -585,7 +3872,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "김포시의원",
@@ -594,7 +3881,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "김포시의원",
@@ -603,7 +3890,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "김포시의원",
@@ -612,7 +3899,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "김포시의원",
@@ -621,7 +3908,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "김포시의원",
@@ -630,7 +3917,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "김포시의원",
@@ -639,7 +3926,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "김포시의원",
@@ -648,7 +3935,7 @@
       "election": "2026-06-03",
       "sourceType": "선거공보",
       "acquisition": "사용자 제공 PDF",
-      "processingStatus": "원문 확보"
+      "processingStatus": "공약 등록"
     },
     {
       "office": "경기도지사",
