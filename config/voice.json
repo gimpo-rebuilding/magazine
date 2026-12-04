@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "endpoint": "https://gpjdqhphlvvlbchhpely.supabase.co/functions/v1/citizen-voice",
-  "note": "API deployed; public intake remains disabled until end-to-end testing and administrator access and privacy checks are complete."
+  "note": "Citizen intake enabled for live acceptance testing; public posts require administrator approval."
 }
