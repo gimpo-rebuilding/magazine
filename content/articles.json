@@ -2,6 +2,113 @@
   "updated": "2026-12-05",
   "articles": [
     {
+      "id": "20261205-seo-serious-accident",
+      "title": "서왕진 의원, 중대재해 경영책임자 범위 명확화 법안 발의",
+      "category": "party",
+      "priority": 116,
+      "date": "2026-12-05",
+      "updated": "2026-12-05",
+      "type": "혁신당 소식",
+      "summary": "안전보건최고책임자 선임과 별개로 실질적 경영책임자의 안전보건 의무를 명확히 하는 개정안.",
+      "body": [
+        "조국혁신당 서왕진 의원은 12월 4일 중대재해 처벌 등에 관한 법률 일부개정법률안을 대표발의했다. 의안번호는 2223549이며 서 의원을 포함한 10명이 발의했다.",
+        "개정안은 경영책임자 정의에서 사업을 대표하고 총괄하는 사람과 안전보건 업무 담당자의 관계를 명확히 하려는 것이다. 안전보건최고책임자(CSO)를 별도로 선임했다는 이유만으로 실질적인 경영책임자의 책임이 면제되지 않도록 하는 취지다.",
+        "서 의원은 실질적 경영책임자의 생명·안전 보호 의무를 명확히 해야 한다고 밝혔다. 개정안은 발의 단계이며 현행법이 변경된 것은 아니다."
+      ],
+      "sources": [
+        {
+          "label": "국제뉴스 12월 4일 보도",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772398"
+        },
+        {
+          "label": "세이프타임즈 12월 4일 보도",
+          "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248263"
+        },
+        {
+          "label": "국회ON 의안 목록",
+          "url": "https://xn--3e0b028bwsl.kr/petitions?billNo=2223314"
+        }
+      ],
+      "tags": [
+        "서왕진",
+        "중대재해처벌법",
+        "노동"
+      ],
+      "image": "assets/images/infographics/20261205-seo-serious-accident.svg",
+      "imageAlt": "책임 주체 비교 / 현행 정의 / 사업 총괄자 또는 안전보건 담당자 / 개정안 / 사업 총괄자 범위에 안전보건 담당자 포함 / 의안 2223549 · 발의 12.4",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261205-seo-electronic-monitoring",
+      "title": "서왕진 의원, 직장 내 전자감시 제한 근로기준법 개정안 발의",
+      "category": "party",
+      "priority": 115,
+      "date": "2026-12-05",
+      "updated": "2026-12-05",
+      "type": "혁신당 소식",
+      "summary": "감시 목적의 전자설비를 제한하고 불가피한 목적의 설치에도 근로자대표 사전 동의를 요구하는 법안.",
+      "body": [
+        "서왕진 조국혁신당 의원은 12월 1일 근로기준법 일부개정법률안(의안번호 2223433)을 대표발의했다. 2일 기후에너지환경노동위원회에 회부됐으며 4일 관련 세부 내용이 보도됐다.",
+        "개정안은 근로자 감시를 목적으로 한 전자설비 설치와 정보 수집을 원칙적으로 금지하고, 안전사고 예방이나 도난 방지 등 불가피한 경우에도 수집 범위 등을 사전에 알리고 근로자대표의 동의를 얻도록 하는 내용이다.",
+        "4일 한국신용신문 보도에 따르면 감시 목적 금지 위반에는 5천만원 이하, 사전 고지·동의 의무 위반에는 500만원 이하의 과태료를 제안했다.",
+        "공동발의자는 강경숙·김선민·박은정·백선희·황운하·정춘생·신장식·차규근 조국혁신당 의원과 장철민 더불어민주당 의원이다. 법안은 소관위원회에 계류 중이며 시행된 제도가 아니다."
+      ],
+      "sources": [
+        {
+          "label": "의안 2223433 상세 및 발의자",
+          "url": "https://baro.im/bill/PRC_86A2F1FC2EBA4ADFBF6F17588BCCC0/"
+        },
+        {
+          "label": "한국신용신문 12월 4일 보도",
+          "url": "https://www.creditnews.kr/news/articleView.html?idxno=33311"
+        }
+      ],
+      "tags": [
+        "서왕진",
+        "근로기준법",
+        "전자감시"
+      ],
+      "image": "assets/images/infographics/20261205-seo-electronic-monitoring.svg",
+      "imageAlt": "전자설비 설치 기준 / 감시 목적 / 원칙적 금지 · 위반 시 최대 5천만원 / 안전·도난 예방 목적 / 사전 고지 및 근로자대표 동의 / 의안 2223433 · 개정안 기준",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261205-gimpo-peace-zone",
+      "title": "김포시장, 국회 토론회서 평화경제특구 최종 지정 추진",
+      "category": "administration",
+      "priority": 117,
+      "date": "2026-12-05",
+      "updated": "2026-12-05",
+      "type": "시정·의정",
+      "summary": "경기도 후보지 선정 이후 정부 최종 지정을 위한 협력과 제도 지원 논의.",
+      "body": [
+        "이기형 김포시장은 12월 4일 국회의원회관에서 열린 평화경제특구 정책토론회에 참석했다. 윤후덕·박정 의원이 공동 주최하고 경기도가 주관했다.",
+        "김포시 발표에 따르면 이날 3개 시·도지사는 특구 지정과 후속 행정 지원, 남북교류협력사업 지정, 입주기업 투자 유인 확대 등을 요청하는 공동건의문을 발표했다.",
+        "김포시는 경기도 후보지로 선정된 상태다. 이 시장은 정부 최종 지정을 위해 관계기관과 협력하겠다고 밝혔다. 후보지 선정은 정부의 최종 지정과 구별된다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 4일 보도자료",
+          "url": "https://m1.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040023&pageIndex=1&pageUnit=10&searchCnd=all"
+        },
+        {
+          "label": "김포데일리 12월 4일 보도",
+          "url": "https://gimpodaily.com/news/articleView.html?idxno=37160"
+        }
+      ],
+      "tags": [
+        "평화경제특구",
+        "김포시",
+        "이기형"
+      ],
+      "image": "assets/images/infographics/20261205-gimpo-peace-zone.svg",
+      "imageAlt": "평화경제특구 지정 단계 / 경기도 후보지 / 선정 완료 / 정부 최종 지정 / 아직 미확정 / 김포시 2026.12.4 발표",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261205-baek-gender",
       "title": "백선희 의원, 성주류화 제도 개편 국회 토론회 공동 주최",
       "category": "party",
