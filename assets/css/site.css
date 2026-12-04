@@ -18,5 +18,5 @@
 
 .hero .thumb[src*='/infographics/'],.gallery .thumb[src*='/infographics/']{aspect-ratio:16/9;object-fit:contain;background:#f0f5f8}
 
-/* Mobile navigation: three equal columns, three rows. */
-@media(max-width:680px){#nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 4px;font-size:clamp(11px,3.35vw,14px);align-items:center}#nav>a{white-space:nowrap;text-align:center;justify-self:stretch}#nav>a:nth-child(3n+1){text-align:left}#nav>a:nth-child(3n){text-align:right}}
+/* Mobile navigation: three equally spaced labels per row. */
+@media(max-width:680px){#nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 12px;font-size:clamp(10px,3.05vw,14px);align-items:center}#nav>a{display:block;min-width:0;white-space:nowrap;text-align:justify;text-align-last:justify;text-justify:inter-character;justify-self:stretch;line-height:1.5}}
