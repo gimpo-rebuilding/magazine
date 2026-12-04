@@ -1,0 +1,208 @@
+{
+  "updated": "2026-12-04",
+  "sourceArchive": "https://library.nec.go.kr/neweps/3/1/paper.do",
+  "officials": [
+    {
+      "name": "채신덕",
+      "office": "경기도의원",
+      "district": "김포시 제2선거구",
+      "party": "더불어민주당",
+      "election": "2026-06-03",
+      "source": {
+        "title": "제9회 전국동시지방선거 채신덕 책자형 선거공보",
+        "pages": "PDF 3~4",
+        "acquisition": "사용자 제공 원문",
+        "url": null
+      },
+      "notes": [
+        "5호선 연장과 김포경찰서역 신설을 별도 점검 항목으로 분리",
+        "원거리 통학버스 중복 공약 통합",
+        "GTX-D 세부 목표: 김포-서울도심(여의도, 서울역) 30분대 직결"
+      ],
+      "pledges": [
+        {
+          "id": "chae-2026-01",
+          "category": "교통",
+          "title": "5호선 김포 연장 조기 착공",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-02",
+          "category": "교통",
+          "title": "김포경찰서역(가칭) 신설 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-03",
+          "category": "교통",
+          "title": "강남 직결 GTX-D 노선 조기 개통 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-04",
+          "category": "교통",
+          "title": "인천2호선 김포-고양 연장 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-05",
+          "category": "교통",
+          "title": "일산대교 완전 무료화 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-06",
+          "category": "교통",
+          "title": "원거리 통학버스 지원 및 시스템 완비",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-07",
+          "category": "교통",
+          "title": "화물차·관광버스 주차장 신설",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-08",
+          "category": "교통",
+          "title": "공영주차장 확충",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-09",
+          "category": "교육·돌봄",
+          "title": "걸포중학교 신설",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-10",
+          "category": "교육·돌봄",
+          "title": "학교 통학로 보행환경 개선",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-11",
+          "category": "문화·체육",
+          "title": "장기동 금빛체육센터(복합 공공체육시설) 건립",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-12",
+          "category": "문화·체육",
+          "title": "김포 대표 축제 개최(백마도 인디뮤직 페스티벌 등)",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-13",
+          "category": "문화·체육",
+          "title": "김포국제청소년영화제 육성",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-14",
+          "category": "생활·인프라",
+          "title": "걸포동 복합문화센터 건립(걸포북변역 출입구 연결)",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-15",
+          "category": "생활·인프라",
+          "title": "민속5일장 현대화 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-16",
+          "category": "경제·일자리",
+          "title": "UN 글로벌 AI 허브 유치 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-17",
+          "category": "경제·일자리",
+          "title": "어르신 일자리 발굴 및 취업 연계",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-18",
+          "category": "경제·일자리",
+          "title": "경력 보유 여성 취업 지원 강화",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-19",
+          "category": "경제·일자리",
+          "title": "평화경제특구 유치 추진",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-20",
+          "category": "복지·환경",
+          "title": "도립 어린이 종합병원 유치",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-21",
+          "category": "복지·환경",
+          "title": "경기도 ‘공공노인요양시설 신축 및 증·개축 지원’ 사업 유치",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-22",
+          "category": "복지·환경",
+          "title": "파크 골프장 등 장애인 주도형 생활체육시설 설치",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-23",
+          "category": "복지·환경",
+          "title": "기후위기 시대 대응을 위한 김포 환경 플랫폼 구축",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-24",
+          "category": "경기도 공약",
+          "title": "‘유아 체육지도자 양성 과정’ 31개 시·군 확대",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-25",
+          "category": "경기도 공약",
+          "title": "대표 종합 문화예술 행사 ‘경기예술대축제’ 개최",
+          "status": "미점검",
+          "evidence": []
+        },
+        {
+          "id": "chae-2026-26",
+          "category": "경기도 공약",
+          "title": "경기도 환경교육 활성화 및 지원 조례 개정",
+          "status": "미점검",
+          "evidence": []
+        }
+      ]
+    }
+  ]
+}
