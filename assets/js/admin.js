@@ -11,6 +11,6 @@ $('signin').onclick=async()=>{const {error}=await db.auth.signInWithOAuth({provi
 $('logout').onclick=async()=>{clear();$('dashboard').hidden=true;$('login').hidden=false;await db.auth.signOut({scope:'local'});msg('로그아웃했습니다.')};
 async function run(fn){if(working)return;working=true;try{await fn()}catch(e){msg(e.message)}finally{working=false}}
 $('refresh').onclick=()=>run(async()=>{offset=0;clear();await load()});$('more').onclick=()=>run(async()=>{offset+=50;clear();await load()});$('prev').onclick=()=>run(async()=>{offset=Math.max(0,offset-50);clear();await load()});
-$('edit').onsubmit=e=>{e.preventDefault();if(!selected)return;run(async()=>{await rpc({p_action:'update',p_id:selected.id,p_status:$('status').value,p_response:$('response').value,p_publish:$('publish').checked});clear();await load();msg('저장 완료')})};
+$('edit').onsubmit=e=>{e.preventDefault();if(!selected)return;run(async()=>{await rpc({p_action:'update',p_id:selected.id,p_status:$('response').value.trim()&&$('status').value!=='closed'?'answered':$('status').value,p_response:$('response').value,p_publish:$('publish').checked});clear();await load();msg('저장 완료')})};
 $('delete').onclick=()=>{if(!selected||!confirm('선택한 민원을 영구 삭제하시겠습니까?'))return;run(async()=>{await rpc({p_action:'delete',p_id:selected.id});clear();await load();msg('삭제 완료')})};
 init().catch(()=>msg('인증 초기화 실패. 페이지를 새로고침하세요.'));
