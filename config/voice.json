@@ -1,5 +1,5 @@
 {
   "enabled": false,
-  "endpoint": "",
-  "note": "Backend must be deployed and security acceptance tests passed before enabling. Never put a service key or private data here."
+  "endpoint": "https://gpjdqhphlvvlbchhpely.supabase.co/functions/v1/citizen-voice",
+  "note": "API deployed; public intake remains disabled until end-to-end testing and administrator access and privacy checks are complete."
 }
