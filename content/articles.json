@@ -2,6 +2,44 @@
   "updated": "2026-12-05",
   "articles": [
     {
+      "id": "20261205-cha-award",
+      "title": "차규근 의원, 제9회 의정대상 최우수 국회의원 선정",
+      "category": "party",
+      "priority": 113,
+      "date": "2026-12-05",
+      "type": "혁신당 소식",
+      "summary": "한국유권자중앙회·정명대상조직위원회, 2026년 의정활동 평가.",
+      "body": [
+        "조국혁신당 차규근 국회의원이 제9회 의정대상에서 ‘2026년 최우수 국회의원’으로 선정됐다.",
+        "이번 의정대상은 사단법인 한국유권자중앙회와 정명대상조직위원회가 국회의원들의 2026년 의정활동을 평가해 수여하는 상이다.",
+        "조국혁신당은 차규근 의원의 수상 소식을 알리며 시상식 현장과 상패 사진을 공개했다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 수상 소식 카드뉴스",
+          "url": "https://rebuildingkoreaparty.kr/"
+        }
+      ],
+      "tags": [
+        "차규근",
+        "의정대상",
+        "조국혁신당",
+        "한국유권자중앙회"
+      ],
+      "image": "assets/images/20261205-cha-award.webp",
+      "imageAlt": "조국혁신당 제9회 의정대상 차규근 의원 최우수 국회의원 선정 카드뉴스",
+      "thumbnailType": "photo",
+      "imagePlacement": "thumbnail-only",
+      "figures": [
+        {
+          "after": 2,
+          "image": "assets/images/20261205-cha-award.webp",
+          "alt": "제9회 의정대상 차규근 의원 수상 카드뉴스 원본",
+          "caption": "이미지 출처: 조국혁신당"
+        }
+      ]
+    },
+    {
       "id": "20261205-poll-headlines",
       "title": "통계는 민심을 읽는가, 민심을 만드는가?",
       "category": "column",
