@@ -3,7 +3,7 @@ import { createClient } from "npm:@supabase/supabase-js@2";
 const origin="https://gimpo-rebuilding.github.io";
 const url=Deno.env.get("SUPABASE_URL")||"";
 const key=Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")||"";
-const ready=Deno.env.get("VOICE_ENABLED")==="true" && !!url && !!key;
+const ready=Deno.env.get("VOICE_ENABLED")!=="false" && !!url && !!key;
 const db=ready?createClient(url,key,{auth:{persistSession:false,autoRefreshToken:false}}):null;
 const headers={"Access-Control-Allow-Origin":origin,"Access-Control-Allow-Headers":"content-type","Access-Control-Allow-Methods":"POST, OPTIONS","Vary":"Origin","Cache-Control":"no-store, private","Content-Type":"application/json; charset=utf-8","X-Content-Type-Options":"nosniff"};
 const reply=(status:number,data:unknown)=>new Response(JSON.stringify(data),{status,headers});
