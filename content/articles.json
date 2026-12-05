@@ -69,16 +69,31 @@
       "formatted": true,
       "figures": [
         {
-          "after": 11,
-          "image": "assets/images/infographics/20261206-gimpo-transport-series-01-cover.svg",
-          "alt": "한강과 김포 서울 연결축 개념도",
-          "caption": "한강과 김포의 광역 연결축을 설명하는 개념도. 실제 지리·노선도 아님. 김포매거진 편집부 제작."
+          "after": 9,
+          "image": "https://www.gimpo.go.kr/site/portal/images/contents/current_map_251211.jpg",
+          "alt": "김포시 수도권 위치도",
+          "caption": "김포시 위치도. 출처: 김포시청 김포현황, 공공누리 제1유형.",
+          "sourceUrl": "https://www.gimpo.go.kr/portal/contents.do?key=1219"
+        },
+        {
+          "after": 15,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Gimpo_Hangang_New_town.JPG",
+          "alt": "김포한강신도시 실제 풍경",
+          "caption": "김포한강신도시. 사진 hyolee2 / Wikimedia Commons, CC BY-SA 3.0, 원본 변경 없음.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gimpo_Hangang_New_town.JPG"
         },
         {
           "after": 16,
           "image": "assets/images/infographics/20261206-gimpo-transport-series-01-population.svg",
           "alt": "2010년 250669명 2025년 484792명",
           "caption": "김포시 도시기본계획 및 2025년 12월 말 주요통계."
+        },
+        {
+          "after": 21,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Gimpo_Gold_1213.jpg",
+          "alt": "2019년 9월 29일 김포골드라인 차량",
+          "caption": "개통 다음 날 김포골드라인 차량(2019.9.29). 사진 Wikiwater2020 / Wikimedia Commons, CC BY-SA 3.0, 원본 변경 없음.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gimpo_Gold_1213.jpg"
         },
         {
           "after": 22,
@@ -131,6 +146,22 @@
         {
           "label": "김포~파주 고속도로 한강터널 공사 (2026.11)",
           "url": "https://www.igimpo.com/news/articleView.html?idxno=94899"
+        },
+        {
+          "label": "김포시 위치도 (공공누리 제1유형)",
+          "url": "https://www.gimpo.go.kr/portal/contents.do?key=1219"
+        },
+        {
+          "label": "한강신도시 사진 원본 · hyolee2",
+          "url": "https://commons.wikimedia.org/wiki/File:Gimpo_Hangang_New_town.JPG"
+        },
+        {
+          "label": "골드라인 사진 원본 · Wikiwater2020",
+          "url": "https://commons.wikimedia.org/wiki/File:Gimpo_Gold_1213.jpg"
+        },
+        {
+          "label": "사진 이용허락 CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "tags": [
