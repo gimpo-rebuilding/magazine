@@ -23,3 +23,13 @@
 
 /* Gimpo city committee CI */
 .mast .identity img{content:url('../ci/gimpo-ci.svg');width:190px;height:auto;max-height:110px;object-fit:contain}
+
+
+/* Common public footer: publication, reader links, optional installation, administration */
+.gm-footer{padding-top:26px;padding-bottom:24px;border-top:2px solid #103a78;color:#536678}
+.gm-footer-top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px 40px}
+.gm-footer-identity{min-width:0}.gm-footer-identity strong{display:block;color:#102b46;font-size:22px;line-height:1.35;margin:0 0 8px}.gm-footer-identity p{margin:2px 0;font-size:12px;word-break:keep-all}
+.gm-footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px;align-items:start;color:#102b46}.gm-footer-links a{margin:0;font-size:13px;font-weight:600;white-space:nowrap}.gm-footer-links small{display:block;margin:0;font-size:10px;line-height:1.5;color:#627487}
+.gm-footer-install{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:10px 12px;align-items:center;padding:12px 0;margin-top:18px;border-top:1px solid #d7dfe6}.gm-footer-install img{border-radius:8px}.gm-footer-install b{font-size:13px;color:#102b46}.gm-footer-install p{margin:0;font-size:11px;color:#627487}.gm-footer-install button{font-size:12px;font-weight:600;padding:8px 12px;border-radius:5px;white-space:nowrap}.gm-footer-install button:disabled{opacity:.55;cursor:default}#gm-install-help{grid-column:2/-1;font-size:12px;line-height:1.65}
+.gm-footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;border-top:1px solid #d7dfe6;margin-top:14px}.gm-footer-bottom small{margin:0;font-size:11px;line-height:1.5}.gm-footer-bottom .gm-admin-link{margin:0;white-space:nowrap;font-size:12px;color:#536678}.gm-footer-bottom .gm-admin-link:hover{color:#103a78}
+@media(max-width:680px){.gm-footer{padding-top:18px;padding-bottom:20px}.gm-footer-top{display:grid;gap:15px}.gm-footer-links{gap:8px 14px;justify-items:start}.gm-footer-links a{white-space:normal}.gm-footer-install{grid-template-columns:36px minmax(0,1fr) auto;gap:8px}.gm-footer-install img{width:36px;height:36px}.gm-footer-install button{padding:8px;font-size:11px}.gm-footer-install p{display:none}.gm-footer-bottom small{font-size:10px;word-break:keep-all}}@media(max-width:350px){.gm-footer-install button{grid-column:2/-1;justify-self:start}.gm-footer-bottom{align-items:flex-start}.gm-footer-bottom .gm-admin-link{font-size:11px}}
