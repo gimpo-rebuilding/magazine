@@ -76,6 +76,13 @@
           "sourceUrl": "https://www.gimpo.go.kr/portal/contents.do?key=1219"
         },
         {
+          "after": 12,
+          "image": "https://t1.daumcdn.net/news/202307/20/flybemagazine/20230720144438233vbna.jpg",
+          "alt": "서울에서 김포를 지나 강화까지 이어지는 국도 48호선 노선도",
+          "caption": "서울과 강화를 잇는 국도 48호선. 현재 노선 참고도. 출처: 여행탐구(Daum).",
+          "sourceUrl": "https://v.daum.net/v/uYpPVoI9Pq"
+        },
+        {
           "after": 15,
           "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Gimpo_Hangang_New_town.JPG",
           "alt": "김포한강신도시 실제 풍경",
@@ -162,6 +169,10 @@
         {
           "label": "사진 이용허락 CC BY-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "label": "국도 48호선 노선도 | 여행탐구",
+          "url": "https://v.daum.net/v/uYpPVoI9Pq"
         }
       ],
       "tags": [
