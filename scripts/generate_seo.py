@@ -16,14 +16,14 @@ template=index.read_text(encoding='utf-8')
 def main_replace(s, body):
     return re.sub(r'(<main\b[^>]*>).*?(</main>)',lambda m:m[1]+body+m[2],s,count=1,flags=re.S)
 def meta(a):
-    return f'<meta name="description" content="{e(a.get("summary"))}"><link rel="canonical" href="{loc(a)}"><meta property="og:title" content="{e(a["title"])}"><meta property="og:description" content="{e(a.get("summary"))}"><meta property="og:url" content="{loc(a)}"><meta property="og:type" content="article">'+(f'<meta property="og:image" content="{e(url+a["image"])}">' if a.get('image') else '')+f'<link rel="alternate" type="application/rss+xml" title="김포 매거진 RSS" href="{url}rss.xml">'
+    return f'<meta name="description" content="{e(a.get("summary"))}"><link rel="canonical" href="{loc(a)}"><meta property="og:title" content="{e(a["title"])}"><meta property="og:description" content="{e(a.get("summary"))}"><meta property="og:url" content="{loc(a)}"><meta property="og:type" content="article">'+(f'<meta property="og:image" content="{e(a["image"] if a["image"].startswith(("https://","http://")) else url+a["image"])}">' if a.get('image') else '')+f'<link rel="alternate" type="application/rss+xml" title="김포 매거진 RSS" href="{url}rss.xml">'
 articles=root/'articles'
 articles.mkdir(exist_ok=True)
 for a in data['articles']:
     assert re.fullmatch('[a-z0-9-]+',a['id'])
     im=''
     if a.get('image'):
-        im=f'<figure><img src="{e(url+a["image"])}" alt="{e(a.get("imageAlt"))}" style="width:100%;height:auto">'+(f'<figcaption>{e(a["imageCaption"])}</figcaption>' if a.get('imageCaption') else '')+'</figure>'
+        im=f'<figure><img src="{e(a["image"] if a["image"].startswith(("https://","http://")) else url+a["image"])}" alt="{e(a.get("imageAlt"))}" style="width:100%;height:auto">'+(f'<figcaption>{e(a["imageCaption"])}</figcaption>' if a.get('imageCaption') else '')+'</figure>'
     body=f'<article class="article"><a href="{url}?section={e(a["category"])}">{e(cats.get(a["category"]))}</a><h1>{e(a["title"])}</h1><div class="date">{e(a["date"])} · {e(a.get("type"))}</div>'
     if a.get('imagePlacement') not in ('after-body','thumbnail-only'):
         body+=im
@@ -38,7 +38,7 @@ for a in data['articles']:
                 fallback=f'<a class="photo-fallback" href="{e(original)}">원본 사진 보기</a>' if original.startswith('https://') else ''
                 body+=f'<figure class="feature-figure"><img src="{e(image_url)}" alt="{e(f.get("alt"))}" loading="lazy" onerror="this.hidden=true"><figcaption>{e(f.get("caption"))} {fallback}</figcaption></figure>'
     if a.get('imagePlacement')=='after-body': body+=im
-    body+='<div class="sources"><h2>원문 및 자료</h2>'+''.join(f'<p><a href="{e(s["url"])}">{e(s["label"])}</a></p>' for s in a.get('sources',[]) if s['url'].startswith(('https://','http://')))+'</div>'+f'<p><a href="{url}">김포 매거진 홈</a></p></article>'
+    body+='<div class="sources"><h2>원문 및 자료</h2>'+''.join(f'<p><a href="{e(s["url"])}">{e(s["label"])}</a></p>' for s in a.get('sources',[]) if (s.get('url') or '').startswith(('https://','http://')))+'</div>'+f'<p><a href="{url}">김포 매거진 홈</a></p></article>'
     page=re.sub(r'<title>.*?</title>.*?(?=<link rel="stylesheet")',lambda _:f'<title>{e(a["title"])} | 김포 매거진</title>'+meta(a),template,count=1,flags=re.S)
     page=re.sub(r'<script defer src="[^"]+"></script>','',page)
     page=page.replace('</head>','<script async src="/magazine/assets/js/analytics.js?v=1"></script></head>') if '/magazine/assets/js/analytics.js' not in page else page
