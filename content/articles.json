@@ -101,7 +101,11 @@
       "tags": [
         "여성경력",
         "일자리"
-      ]
+      ],
+      "image": "assets/images/infographics/20261205-gimpo-women-career.svg",
+      "imageAlt": "재취업 중심에서 생애 단계별 경력개발 지원으로 확대",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261205-gimpo-volunteers",
@@ -125,7 +129,11 @@
       "tags": [
         "자원봉사",
         "김포아트홀"
-      ]
+      ],
+      "image": "assets/images/infographics/20261205-gimpo-volunteers.svg",
+      "imageAlt": "참여 약 400명을 기호 40개로 표현",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
     },
     {
       "id": "20261205-kim-junhyung-impeachment",
