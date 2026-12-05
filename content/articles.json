@@ -2,6 +2,132 @@
   "updated": "2026-12-05",
   "articles": [
     {
+      "id": "20261205-gimpo-alley-shops",
+      "title": "김포 골목형상점가 3곳 추가 지정, 구래동 첫 지정",
+      "category": "news",
+      "priority": 119,
+      "date": "2026-12-05",
+      "updated": "2026-12-05",
+      "type": "뉴스",
+      "summary": "구래동 2곳과 북변동 1곳이 골목상권 지원 대상에 추가됐다.",
+      "body": [
+        "김포시는 11월 26일 골목형상점가 세 곳을 추가 지정했다고 12월 4일 발표했다.",
+        "새로 지정된 상권은 구래동 두 곳과 북변동 한 곳이다. 구래동에서 골목형상점가가 지정된 것은 이번이 처음이다.",
+        "시는 이번 지정으로 해당 상권의 온누리상품권 활용과 소상공인 지원 기반이 확대될 것으로 설명했다. 개별 점포의 상품권 사용 가능 여부는 가맹 여부를 확인해야 한다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 4일 보도자료",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040022&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "골목상권",
+        "온누리상품권",
+        "구래동",
+        "북변동"
+      ],
+      "image": "assets/images/infographics/20261205-gimpo-alley-shops.svg",
+      "imageAlt": "구래동 2곳 북변동 1곳 신규 지정 비교",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261205-cha-balanced-growth-bills",
+      "title": "차규근·김영배 의원, 공공기관 이전 부지 활용 관련 법안 3건 공동 대표발의",
+      "category": "party",
+      "priority": 118,
+      "date": "2026-12-05",
+      "updated": "2026-12-05",
+      "type": "뉴스",
+      "summary": "이전 기관의 기존 부지 매입과 공공 활용, 재원 마련을 연계한 입법안.",
+      "body": [
+        "차규근 조국혁신당 의원과 김영배 더불어민주당 의원은 12월 3일 공공기관 이전과 관련된 법률 개정안 세 건을 공동 대표발의했다.",
+        "혁신도시법 개정안(2223525)은 이전 기관의 기존 부지 매입을 한국토지주택공사로 일원화하고 공공 활용 계획을 마련하도록 하는 내용이다. 12월 4일 국토교통위원회에 회부됐다.",
+        "주택도시기금법 개정안(2223527)은 한국토지주택공사의 해당 부지 매입·비축 사업에 기금 출자 또는 융자를 할 수 있도록 제안한다. 지방자치분권 및 균형성장 특별법 개정안(2223524)과 연계되며 두 법안은 확인 자료상 접수 단계다.",
+        "세 법안은 두 대표발의자와 강경숙·김재원·김준형·김형연·박은정·서왕진·신장식·황운하·윤종오 의원 등 총 11명이 발의했다. 아직 본회의 의결이나 시행이 확정된 것은 아니다."
+      ],
+      "sources": [
+        {
+          "label": "혁신도시법 의안 및 처리 경과",
+          "url": "https://assembly.roomi.my/bills/PRC_FAF86CBDA3B240EBB74687571C85BC"
+        },
+        {
+          "label": "주택도시기금법 의안 전문",
+          "url": "https://headnote.kr/bills/22-2223527"
+        },
+        {
+          "label": "균형성장 특별법 의안 및 발의자",
+          "url": "https://narabaro.fingr.io/bills/124104"
+        }
+      ],
+      "tags": [
+        "차규근",
+        "균형성장",
+        "공공기관 이전"
+      ],
+      "image": "assets/images/infographics/20261205-cha-balanced-growth-bills.svg",
+      "imageAlt": "연계 법안 3건과 처리 단계",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only",
+      "figures": [
+        {
+          "after": 2,
+          "image": "assets/images/infographics/20261205-cha-balanced-growth-bills.svg",
+          "alt": "연계 법안 3건과 처리 단계",
+          "caption": "국회 의안 공개자료 기준, 김포매거진 편집부 제작."
+        }
+      ]
+    },
+    {
+      "id": "20261205-gimpo-women-career",
+      "title": "김포여성새로일하기센터, 여성경력온센터로 명칭 변경",
+      "category": "news",
+      "priority": 108,
+      "date": "2026-12-05",
+      "updated": "2026-12-05",
+      "type": "뉴스",
+      "summary": "12월 1일부터 여성 생애 단계별 경력개발 지원을 강화하는 명칭으로 변경.",
+      "body": [
+        "김포시는 12월 4일 김포여성새로일하기센터가 이달 1일부터 김포여성경력온센터로 명칭을 변경했다고 밝혔다.",
+        "시는 경력보유여성의 재취업 중심 지원에서 청년과 중장년을 포함한 여성의 생애 단계별 경력개발과 경제활동 지원으로 범위를 넓히려는 취지라고 설명했다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 4일 보도자료",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1039997&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "여성경력",
+        "일자리"
+      ]
+    },
+    {
+      "id": "20261205-gimpo-volunteers",
+      "title": "김포 자원봉사자의 날 기념식에 400여 명 참여",
+      "category": "news",
+      "priority": 107,
+      "date": "2026-12-05",
+      "updated": "2026-12-05",
+      "type": "뉴스",
+      "summary": "12월 3일 김포아트홀에서 제29회 기념식 개최.",
+      "body": [
+        "김포시자원봉사센터는 12월 3일 김포아트홀에서 제29회 김포시자원봉사자의 날 기념식을 개최했다.",
+        "김포시가 4일 공개한 자료에 따르면 행사에는 약 400명이 참여했다. 센터는 한 해 동안 지역사회에서 활동한 자원봉사자들에게 감사의 뜻을 전했다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 4일 보도자료",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1039998&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "자원봉사",
+        "김포아트홀"
+      ]
+    },
+    {
       "id": "20261205-kim-junhyung-impeachment",
       "title": "김준형 원내대표, 민주당에 조희대 대법원장 탄핵 절차 신속 추진 촉구",
       "summary": "12월 3일 공개회의에서 탄핵 지연이 절차의 실효성을 떨어뜨릴 수 있다고 지적했다.",
