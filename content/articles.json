@@ -84,10 +84,9 @@
         },
         {
           "after": 15,
-          "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Gimpo_Hangang_New_town.JPG",
-          "alt": "김포한강신도시 실제 풍경",
-          "caption": "김포한강신도시. 사진 hyolee2 / Wikimedia Commons, CC BY-SA 3.0, 원본 변경 없음.",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gimpo_Hangang_New_town.JPG"
+          "image": "assets/images/20261206-hangang-newtown.webp",
+          "alt": "김포한강신도시 항공 전경과 수변공원",
+          "caption": "김포한강신도시 전경. 사진: 발행인 제공."
         },
         {
           "after": 16,
@@ -157,10 +156,6 @@
         {
           "label": "김포시 위치도 (공공누리 제1유형)",
           "url": "https://www.gimpo.go.kr/portal/contents.do?key=1219"
-        },
-        {
-          "label": "한강신도시 사진 원본 · hyolee2",
-          "url": "https://commons.wikimedia.org/wiki/File:Gimpo_Hangang_New_town.JPG"
         },
         {
           "label": "골드라인 사진 원본 · Wikiwater2020",
