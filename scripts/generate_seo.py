@@ -15,8 +15,10 @@ template=index.read_text(encoding='utf-8')
 # The installation script registers the network-only service worker.
 def main_replace(s, body):
     return re.sub(r'(<main\b[^>]*>).*?(</main>)',lambda m:m[1]+body+m[2],s,count=1,flags=re.S)
+def lead(a):
+    return next((re.sub(r'\*\*|__', '', str(p)).strip() for p in a.get('body', []) if str(p).strip()), a.get('summary',''))
 def meta(a):
-    return f'<meta name="description" content="{e(a.get("summary"))}"><link rel="canonical" href="{loc(a)}"><meta property="og:title" content="{e(a["title"])}"><meta property="og:description" content="{e(a.get("summary"))}"><meta property="og:url" content="{loc(a)}"><meta property="og:type" content="article">'+(f'<meta property="og:image" content="{e(a["image"] if a["image"].startswith(("https://","http://")) else url+a["image"])}">' if a.get('image') else '')+f'<link rel="alternate" type="application/rss+xml" title="김포 매거진 RSS" href="{url}rss.xml">'
+    return f'<meta name="description" content="{e(lead(a))}"><link rel="canonical" href="{loc(a)}"><meta property="og:title" content="{e(a["title"])}"><meta property="og:description" content="{e(lead(a))}"><meta property="og:url" content="{loc(a)}"><meta property="og:type" content="article">'+(f'<meta property="og:image" content="{e(a["image"] if a["image"].startswith(("https://","http://")) else url+a["image"])}">' if a.get('image') else '')+f'<link rel="alternate" type="application/rss+xml" title="김포 매거진 RSS" href="{url}rss.xml">'
 articles=root/'articles'
 articles.mkdir(exist_ok=True)
 for a in data['articles']:
