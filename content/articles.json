@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "articles": [
+    {
+      "id": "20261206-dokdo-visit-postponed",
+      "title": "조국혁신당, 기상 악화로 7~9일 독도 방문 연기",
+      "category": "party",
+      "date": "2026-12-06",
+      "type": "뉴스",
+      "priority": 85,
+      "summary": "조국혁신당은 동해상 풍랑주의보에 따라 조국 혁신정책연구원장과 당원·시민 약 150명이 참여할 예정이던 독도 방문을 연기한다고 밝혔다.",
+      "body": [
+        "조국혁신당은 6일 보도자료를 통해 7일부터 9일까지 예정됐던 독도 방문 프로그램을 안전상의 이유로 연기한다고 발표했다.",
+        "당은 포항에서 울릉도로 향하는 선박과 독도행 선박 예약을 준비했으나 6일 새벽부터 발효된 풍랑주의보와 해상 안전 문제를 고려해 일정을 미루기로 했다고 설명했다.",
+        "당은 기상과 현지 여건, 선박 운항 조건을 다시 확인한 뒤 새 일정을 공지할 방침이다. 변경된 방문 날짜는 아직 발표되지 않았다."
+      ],
+      "sources": [
+        {
+          "label": "뉴시스 12월 6일 보도",
+          "url": "https://mobile.newsis.com/view/NISX20261206_0003897510"
+        },
+        {
+          "label": "뉴스1 12월 6일 보도",
+          "url": "https://www.news1.kr/politics/assembly/6377516"
+        }
+      ],
+      "image": "assets/images/infographics/20261206-dokdo-visit-postponed.svg",
+      "imageAlt": "독도 방문 일정 변경 경과",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261207-gimpo-council-committee-schedule",
+      "title": "김포시의회, 7일 행정복지·도시환경위원회 회의 예정",
+      "category": "administration",
+      "date": "2026-12-07",
+      "type": "뉴스",
+      "priority": 80,
+      "summary": "김포시의회 제272회 정례회 중 두 상임위원회가 7일 오전 10시 각각 회의를 열 예정이다.",
+      "body": [
+        "김포시의회가 공개한 7일 의사일정에 따르면 제272회 정례회 제7차 행정복지위원회와 제7차 도시환경위원회가 이날 오전 10시에 각각 열릴 예정이다.",
+        "시의회는 지난 11월 23일 제272회 정례회를 개회했다. 시민은 시의회 홈페이지의 인터넷 생방송과 의사일정을 통해 회의 진행을 확인할 수 있다."
+      ],
+      "sources": [
+        {
+          "label": "김포시의회 의사일정",
+          "url": "https://www.gimpocouncil.go.kr/"
+        },
+        {
+          "label": "김포시의회 12월 7일 생방송 일정",
+          "url": "https://gipress.com/ad_link.php?banner_uid=1781"
+        }
+      ],
+      "image": "assets/images/infographics/20261207-gimpo-council-schedule.svg",
+      "imageAlt": "오전 10시 두 상임위원회 동시 회의 일정",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
     {
       "id": "20261206-eight-reform-livelihood-bills",
       "title": "조국혁신당, 8대 개혁·민생 입법 연내 처리 공식 제안",
