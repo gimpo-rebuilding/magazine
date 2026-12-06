@@ -20,12 +20,36 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python scripts/generate_seo.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add articles index.html sitemap.xml rss.xml
-          if ! git diff --cached --quiet; then
+          set -euo pipefail
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/generate_seo.py
+            python - <<'PY'
+          import json
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+          rows=json.loads(Path('content/articles.json').read_text())['articles']
+          ids=[a['id'] for a in rows]
+          assert len(ids)==len(set(ids)), 'Duplicate article IDs'
+          for a in rows:
+              assert Path('articles',a['id']+'.html').is_file()
+              for image in [a.get('image','')]+[f.get('image','') for f in a.get('figures',[])]:
+                  if image.startswith('assets/'):
+                      assert Path(image).is_file(), image
+          for file in ('sitemap.xml','rss.xml'):
+              ET.parse(file)
+              content=Path(file).read_text()
+              assert all('/articles/'+i+'.html' in content for i in ids), file
+          print('Validated',len(ids),'articles')
+          PY
+            git add articles index.html sitemap.xml rss.xml
+            if git diff --cached --quiet; then exit 0; fi
             git commit -m "Refresh search index files"
-            git push
-          fi
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 5))
+          done
+          exit 1
