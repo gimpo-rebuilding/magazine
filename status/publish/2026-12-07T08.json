@@ -1,0 +1,13 @@
+{
+  "slot": "2026-12-07T08",
+  "status": "success",
+  "package_sha256": "718bb9729ad7aa4e7c96b3d0d19f773bb5b8689d8ba381c0d451b22b4556befc",
+  "commit_sha": "69aa4e364af6a434455b2edf6fa2ad488f3b5824",
+  "published_ids": [
+    "20261207-gimpo-council-committee-schedule",
+    "20261206-dokdo-visit-postponed"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-07T08:02:56+09:00"
+}
