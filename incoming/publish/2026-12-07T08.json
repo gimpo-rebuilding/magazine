@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "slot": "2026-12-07T08",
+  "status": "publish",
+  "scope_checks": {
+    "gimpo_local": {
+      "result": "ok",
+      "checked_count": 9,
+      "note": "시청 보도자료·시장 일정·시의회·도의회·김포갑을 의원 검색·지역언론·문화재단 확인. 기존 철도·특구 보도 중복 제외. 신규 확인 의제 1건."
+    },
+    "rebuilding_party_national": {
+      "result": "ok",
+      "checked_count": 8,
+      "note": "중앙당 공식 홈페이지·지도부·의원·시도당 검색 및 전국언론 대조. 8대 입법·민생연합 중복 제외. 독도 일정 변경 신규 확인."
+    }
+  },
+  "articles": [
+    {
+      "action": "create",
+      "data": {
+        "id": "20261207-gimpo-council-committee-schedule",
+        "title": "김포시의회, 7일 행정복지·도시환경위원회 회의 예정",
+        "category": "administration",
+        "date": "2026-12-07",
+        "type": "뉴스",
+        "priority": 80,
+        "summary": "김포시의회 제272회 정례회 중 두 상임위원회가 7일 오전 10시 각각 회의를 열 예정이다.",
+        "body": [
+          "김포시의회가 공개한 7일 의사일정에 따르면 제272회 정례회 제7차 행정복지위원회와 제7차 도시환경위원회가 이날 오전 10시에 각각 열릴 예정이다.",
+          "시의회는 지난 11월 23일 제272회 정례회를 개회했다. 시민은 시의회 홈페이지의 인터넷 생방송과 의사일정을 통해 회의 진행을 확인할 수 있다."
+        ],
+        "sources": [
+          {
+            "label": "김포시의회 의사일정",
+            "url": "https://www.gimpocouncil.go.kr/"
+          },
+          {
+            "label": "김포시의회 12월 7일 생방송 일정",
+            "url": "https://gipress.com/ad_link.php?banner_uid=1781"
+          }
+        ],
+        "image": "assets/images/infographics/20261207-gimpo-council-schedule.svg",
+        "imageAlt": "오전 10시 두 상임위원회 동시 회의 일정",
+        "thumbnailType": "infographic",
+        "imagePlacement": "thumbnail-only"
+      },
+      "inline_assets": [
+        {
+          "path": "assets/images/infographics/20261207-gimpo-council-schedule.svg",
+          "role": "thumbnail",
+          "content": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"450\" viewBox=\"0 0 800 450\"><rect width=\"800\" height=\"450\" fill=\"#f3f6fa\"/><g font-family=\"sans-serif\" fill=\"#18334c\" text-anchor=\"middle\"><text x=\"400\" y=\"70\" font-size=\"25\">12월 7일 · 제272회 정례회</text><text x=\"400\" y=\"145\" font-size=\"56\" font-weight=\"bold\">10:00</text><path d=\"M400 165 V205 H210 V240 M400 205 H590 V240\" fill=\"none\" stroke=\"#526d86\" stroke-width=\"4\"/><rect x=\"45\" y=\"240\" width=\"330\" height=\"100\" rx=\"12\" fill=\"#dbe7f1\"/><rect x=\"425\" y=\"240\" width=\"330\" height=\"100\" rx=\"12\" fill=\"#dbe7f1\"/><text x=\"210\" y=\"300\" font-size=\"29\">행정복지위원회</text><text x=\"590\" y=\"300\" font-size=\"29\">도시환경위원회</text><text x=\"400\" y=\"400\" font-size=\"20\">예정 일정 · 출처 김포시의회</text></g></svg>"
+        }
+      ]
+    },
+    {
+      "action": "create",
+      "data": {
+        "id": "20261206-dokdo-visit-postponed",
+        "title": "조국혁신당, 기상 악화로 7~9일 독도 방문 연기",
+        "category": "party",
+        "date": "2026-12-06",
+        "type": "뉴스",
+        "priority": 85,
+        "summary": "조국혁신당은 동해상 풍랑주의보에 따라 조국 혁신정책연구원장과 당원·시민 약 150명이 참여할 예정이던 독도 방문을 연기한다고 밝혔다.",
+        "body": [
+          "조국혁신당은 6일 보도자료를 통해 7일부터 9일까지 예정됐던 독도 방문 프로그램을 안전상의 이유로 연기한다고 발표했다.",
+          "당은 포항에서 울릉도로 향하는 선박과 독도행 선박 예약을 준비했으나 6일 새벽부터 발효된 풍랑주의보와 해상 안전 문제를 고려해 일정을 미루기로 했다고 설명했다.",
+          "당은 기상과 현지 여건, 선박 운항 조건을 다시 확인한 뒤 새 일정을 공지할 방침이다. 변경된 방문 날짜는 아직 발표되지 않았다."
+        ],
+        "sources": [
+          {
+            "label": "뉴시스 12월 6일 보도",
+            "url": "https://mobile.newsis.com/view/NISX20261206_0003897510"
+          },
+          {
+            "label": "뉴스1 12월 6일 보도",
+            "url": "https://www.news1.kr/politics/assembly/6377516"
+          }
+        ],
+        "image": "assets/images/infographics/20261206-dokdo-visit-postponed.svg",
+        "imageAlt": "독도 방문 일정 변경 경과",
+        "thumbnailType": "infographic",
+        "imagePlacement": "thumbnail-only"
+      },
+      "inline_assets": [
+        {
+          "path": "assets/images/infographics/20261206-dokdo-visit-postponed.svg",
+          "role": "thumbnail",
+          "content": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"450\" viewBox=\"0 0 800 450\"><rect width=\"800\" height=\"450\" fill=\"#eef4f8\"/><g font-family=\"sans-serif\" fill=\"#17354e\" text-anchor=\"middle\"><text x=\"400\" y=\"65\" font-size=\"26\">독도 방문 일정 변경 경과</text><path d=\"M135 200 H665\" stroke=\"#7895aa\" stroke-width=\"4\"/><circle cx=\"135\" cy=\"200\" r=\"12\" fill=\"#315e80\"/><circle cx=\"400\" cy=\"200\" r=\"12\" fill=\"#315e80\"/><circle cx=\"665\" cy=\"200\" r=\"12\" fill=\"#315e80\"/><text x=\"135\" y=\"150\" font-size=\"30\">12.6</text><text x=\"400\" y=\"150\" font-size=\"30\">12.7~9</text><text x=\"665\" y=\"150\" font-size=\"30\">추후</text><text x=\"135\" y=\"255\" font-size=\"22\">풍랑주의보</text><text x=\"400\" y=\"255\" font-size=\"22\">예정 방문 연기</text><text x=\"665\" y=\"255\" font-size=\"22\">여건 재점검</text><text x=\"665\" y=\"290\" font-size=\"20\">새 일정 공지</text><text x=\"400\" y=\"390\" font-size=\"19\">출처: 조국혁신당 12월 6일 발표(언론 보도)</text></g></svg>"
+        }
+      ]
+    }
+  ]
+}
