@@ -67,4 +67,5 @@ for a in data['articles']:
     for k,v in [('title',a['title']),('link',loc(a)),('guid',loc(a)),('description',a.get('summary','')),('pubDate',format_datetime(datetime.fromisoformat(a['date']+'T00:00:00+09:00')))]:
         ET.SubElement(item,k).text=v
 ET.ElementTree(rss).write(root/'rss.xml',encoding='utf-8',xml_declaration=True)
+# Regenerate article previews from the current main branch.
 print(f'Generated {len(data["articles"])} search pages, sitemap and RSS')
