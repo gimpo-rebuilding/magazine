@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GIMPO MAGAZINE Publish Package",
+  "type": "object",
+  "required": ["schema_version", "slot", "status", "scope_checks", "articles"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "slot": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T(08|18)$"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["publish", "unchanged", "failed"]
+    },
+    "scope_checks": {
+      "type": "object",
+      "required": ["gimpo_local", "rebuilding_party_national"],
+      "additionalProperties": false,
+      "properties": {
+        "gimpo_local": { "$ref": "#/$defs/scopeCheck" },
+        "rebuilding_party_national": { "$ref": "#/$defs/scopeCheck" }
+      }
+    },
+    "unchanged_reason": { "type": "string", "maxLength": 500 },
+    "failure_code": { "type": "string", "maxLength": 64 },
+    "articles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["action", "data"],
+        "additionalProperties": false,
+        "properties": {
+          "action": { "type": "string", "enum": ["create", "update"] },
+          "data": {
+            "type": "object",
+            "required": ["id", "title", "category", "date", "type", "priority", "summary", "body", "sources"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+              "title": { "type": "string", "minLength": 1, "maxLength": 150 },
+              "category": { "type": "string", "enum": ["news", "administration", "culture", "party", "column"] },
+              "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+              "updated": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+              "type": { "type": "string", "minLength": 1 },
+              "priority": { "type": "integer", "minimum": 1, "maximum": 200 },
+              "summary": { "type": "string", "minLength": 1 },
+              "body": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+              "sources": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": ["label", "url"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "label": { "type": "string", "minLength": 1 },
+                    "url": { "type": "string", "pattern": "^https?://" }
+                  }
+                }
+              },
+              "tags": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+              "image": { "type": "string" },
+              "imageAlt": { "type": "string" },
+              "imageCaption": { "type": "string" },
+              "thumbnailType": { "type": "string" },
+              "imagePlacement": { "type": "string" },
+              "headings": { "type": "object" },
+              "figures": { "type": "array" }
+            }
+          },
+          "inline_assets": {
+            "type": "array",
+            "maxItems": 6,
+            "items": {
+              "type": "object",
+              "required": ["path", "role", "content"],
+              "additionalProperties": false,
+              "properties": {
+                "path": { "type": "string", "pattern": "^assets/images/(infographics|figures)/[a-z0-9-]+\\.svg$" },
+                "role": { "type": "string", "enum": ["thumbnail", "figure"] },
+                "content": { "type": "string", "minLength": 20 }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "scopeCheck": {
+      "type": "object",
+      "required": ["result", "checked_count"],
+      "additionalProperties": false,
+      "properties": {
+        "result": { "type": "string", "enum": ["ok", "error", "incomplete"] },
+        "checked_count": { "type": "integer", "minimum": 0 },
+        "note": { "type": "string", "maxLength": 200 }
+      }
+    }
+  }
+}

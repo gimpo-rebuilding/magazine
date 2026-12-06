@@ -1,0 +1,161 @@
+name: Site Publish & Deploy (Unified)
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "status/**"
+      - "README.md"
+      - "docs/**"
+  schedule:
+    - cron: "5 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "사전 시험 모드 (운영 파일/배포 변경 없음)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: magazine-main-deploy
+  cancel-in-progress: false
+
+jobs:
+  publish-and-deploy:
+    if: vars.AUTO_PUBLISH_ENABLED == 'true' || (github.event_name == 'workflow_dispatch' && inputs.dry_run == true)
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dry-run validation only
+        if: inputs.dry_run == true
+        run: |
+          python3 scripts/process_publish_package.py apply --dry-run --manifest /tmp/publish_manifest.json
+          cat /tmp/publish_manifest.json
+          HAS_FAIL=$(python3 -c 'import json; d=json.load(open("/tmp/publish_manifest.json")); print("true" if d.get("has_failures") else "false")')
+          if [ "$HAS_FAIL" = "true" ]; then
+            echo "ERROR: Dry-run validation detected failures." >&2
+            exit 1
+          fi
+
+      - name: Sync packages, refresh SEO, validate, and push
+        id: sync_push
+        if: inputs.dry_run != true
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          python3 scripts/process_publish_package.py sync-and-push \
+            --event-name "${{ github.event_name }}" \
+            --manifest /tmp/publish_manifest.json \
+            --max-attempts 5
+
+          NEEDS_DEPLOY=$(python3 -c 'import json; d=json.load(open("/tmp/publish_manifest.json")); print("true" if d.get("needs_deploy") else "false")')
+          SHOULD_DEPLOY=$(python3 -c 'import json; d=json.load(open("/tmp/publish_manifest.json")); print("true" if d.get("should_deploy") else "false")')
+          if [ "${{ github.event_name }}" = "push" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            SHOULD_DEPLOY="true"
+          fi
+
+          echo "needs_deploy=$NEEDS_DEPLOY" >> "$GITHUB_OUTPUT"
+          echo "should_deploy=$SHOULD_DEPLOY" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      # F30: 실제 배포 대상 _site 빌드 시점의 사이트 지문을 /tmp/deployed_site_fp.txt에 고정
+      - name: Build public _site directory and capture fingerprint
+        id: build_site
+        if: steps.sync_push.outputs.should_deploy == 'true' && inputs.dry_run != true
+        run: |
+          python3 scripts/process_publish_package.py build-site \
+            --output _site \
+            --fingerprint-out /tmp/deployed_site_fp.txt
+          echo "site_fp=$(cat /tmp/deployed_site_fp.txt)" >> "$GITHUB_OUTPUT"
+
+      - name: Setup Pages
+        if: steps.sync_push.outputs.should_deploy == 'true' && inputs.dry_run != true
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        if: steps.sync_push.outputs.should_deploy == 'true' && inputs.dry_run != true
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        if: steps.sync_push.outputs.should_deploy == 'true' && inputs.dry_run != true
+        uses: actions/deploy-pages@v4
+
+      # 수동 변경 포함 모든 배포에 대해 공개 핵심 파일 SHA-256 일치 검증
+      - name: Verify live public site (manual & auto)
+        id: verify_site
+        if: steps.sync_push.outputs.should_deploy == 'true' && inputs.dry_run != true
+        run: |
+          python3 scripts/process_publish_package.py verify-site \
+            --base-url "https://gimpo-rebuilding.github.io/magazine" \
+            --retries 6 \
+            --delay 15
+
+      - name: Verify live published articles
+        if: steps.sync_push.outputs.needs_deploy == 'true' && inputs.dry_run != true
+        run: |
+          python3 scripts/process_publish_package.py verify-live \
+            --base-url "https://gimpo-rebuilding.github.io/magazine" \
+            --manifest /tmp/publish_manifest.json \
+            --retries 6 \
+            --delay 15
+
+      # F30: 배포와 공개 사이트 검증 모두 성공한 경우에만 실제 배포 지문(site_fp) 기록
+      - name: Record publish status and deployed site fingerprint
+        if: always() && inputs.dry_run != true
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          COMMIT_SHA="${{ steps.sync_push.outputs.sha }}"
+          if [ -z "$COMMIT_SHA" ]; then
+            COMMIT_SHA="$(git rev-parse HEAD)"
+          fi
+
+          DEPLOYED_FP=""
+          if [ "${{ steps.deployment.outcome }}" = "success" ] && [ "${{ steps.verify_site.outcome }}" = "success" ]; then
+            DEPLOYED_FP="${{ steps.build_site.outputs.site_fp }}"
+          fi
+
+          python3 scripts/process_publish_package.py push-status \
+            --manifest /tmp/publish_manifest.json \
+            --commit-sha "$COMMIT_SHA" \
+            --deployed-site-sha256 "$DEPLOYED_FP" \
+            --max-attempts 5
+
+      - name: Fail workflow if any slot or site verification failed
+        if: always() && inputs.dry_run != true
+        run: |
+          if [ "${{ steps.verify_site.outcome }}" = "failure" ]; then
+            echo "ERROR: Public site live verification failed." >&2
+            exit 1
+          fi
+          if [ -f /tmp/publish_manifest.json ]; then
+            HAS_FAIL=$(python3 -c 'import json; d=json.load(open("/tmp/publish_manifest.json")); print("true" if d.get("has_failures") or any(r.get("result") == "failed" for r in d.get("processed", [])) else "false")')
+            if [ "$HAS_FAIL" = "true" ]; then
+              echo "ERROR: One or more publish slots failed." >&2
+              exit 1
+            fi
+          fi
