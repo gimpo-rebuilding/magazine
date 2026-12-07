@@ -1,0 +1,14 @@
+{
+  "slot": "2026-12-07T18",
+  "status": "success",
+  "package_sha256": "16a1773bc2a502fa8293c82c83dd7ad2144ebad9205c2a2507fb0618e484d71e",
+  "commit_sha": "19d528d87268b4fb7434007704a82fe25bb9bebd",
+  "published_ids": [
+    "20261207-gimpo-welfare-network",
+    "20261204-chief-justice-impeachment-progress",
+    "20261207-park-mydata-forum"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-07T17:58:50+09:00"
+}
