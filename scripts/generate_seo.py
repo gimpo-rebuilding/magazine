@@ -21,6 +21,21 @@ def meta(a):
     return f'<meta name="description" content="{e(lead(a))}"><link rel="canonical" href="{loc(a)}"><meta property="og:title" content="{e(a["title"])}"><meta property="og:description" content="{e(lead(a))}"><meta property="og:url" content="{loc(a)}"><meta property="og:type" content="article">'+(f'<meta property="og:image" content="{e(a["image"] if a["image"].startswith(("https://","http://")) else url+a["image"])}">' if a.get('image') else '')+f'<link rel="alternate" type="application/rss+xml" title="김포 매거진 RSS" href="{url}rss.xml">'
 articles=root/'articles'
 articles.mkdir(exist_ok=True)
+chart_path=root/'content/series02-charts.json'
+chart_data=json.loads(chart_path.read_text(encoding='utf-8')) if chart_path.is_file() else {}
+series=[a for a in data['articles'] if a['id'] in ('20261206-gimpo-transport-series-01','20261207-gimpo-transport-series-02')]
+series_titles=['도시의 성장, 교통망의 역사','골드라인, 무엇이 잘못되었는가','목련꽃은 피었지만','서울 5호선, 김포까지의 험난한 여정','김부선에서 GTX-D까지','김포의 새로운 광역도로망','김포의 미래 교통지도','약속에서 개통까지']
+intent_style='font-size:0.875em;line-height:1.65;color:#526071;margin:20px 0 24px;padding:0 0 20px;border-bottom:1px solid #a9b8ca;'
+def series_index(a):
+    parts={int(x['id'][-2:]):x for x in series}
+    out='<h2 class="feature-heading">특별기획 전체 연재 목차</h2>'
+    for n,t in enumerate(series_titles,1):
+        label=e(f'제{n}편. {t}')
+        if n in parts and parts[n]['id']==a['id']: label=f'<strong>{label} (현재 편)</strong>'
+        elif n in parts: label=f'<a href="{loc(parts[n])}">{label}</a>'
+        else: label+=' (발행 예정)'
+        out+=f'<p>{label}</p>'
+    return out
 for a in data['articles']:
     assert re.fullmatch('[a-z0-9-]+',a['id'])
     im=''
@@ -29,16 +44,32 @@ for a in data['articles']:
     body=f'<article class="article"><a href="{url}?section={e(a["category"])}">{e(cats.get(a["category"]))}</a><h1>{e(a["title"])}</h1><div class="date">{e(a["date"])} · {e(a.get("type"))}</div>'
     if a.get('imagePlacement') not in ('after-body','thumbnail-only'):
         body+=im
+    is_series=a in series
+    charts=chart_data if a['id']=='20261207-gimpo-transport-series-02' else {}
+    in_intent=False
     for i,p in enumerate(a['body']):
         heading=a.get('headings',{}).get(str(i))
-        if heading: body+=f'<h2 class="feature-heading">{e(heading)}</h2>'
-        body+=f'<p>{e(p)}</p>'
+        if is_series and heading=='특별기획 전체 연재 목차': break
+        if is_series and heading=='기획의도':
+            body+=f'<section class="series-intent" aria-label="기획의도" style="{intent_style}"><h2 class="feature-heading" style="font-size:1.05rem;margin:0 0 12px;">기획의도</h2>'
+            in_intent=True
+        elif heading: body+=f'<h2 class="feature-heading">{e(heading)}</h2>'
+        paragraph=e(p)
+        if in_intent and p.startswith('**') and p.endswith('**'): paragraph=f'<strong>{e(p[2:-2])}</strong>'
+        if in_intent: body+=f'<p style="font-size:inherit;line-height:inherit;margin:0 0 10px;">{paragraph}</p>'
+        else: body+=f'<p>{paragraph}</p>'
+        if in_intent and i==8:
+            body+='</section>'
+            in_intent=False
+        for block in charts.get('blocks',{}).get(str(i),[]): body+=block
         for f in a.get('figures',[]):
             if f.get('after')==i and f.get('image','').startswith(('assets/','https://')):
                 image_url=url+f['image'] if f['image'].startswith('assets/') else f['image']
                 original=f.get('sourceUrl','')
                 fallback=f'<a class="photo-fallback" href="{e(original)}">원본 사진 보기</a>' if original.startswith('https://') else ''
                 body+=f'<figure class="feature-figure"><img src="{e(image_url)}" alt="{e(f.get("alt"))}" loading="lazy" onerror="this.hidden=true"><figcaption>{e(f.get("caption"))} {fallback}</figcaption></figure>'
+    if in_intent: body+='</section>'
+    if is_series: body+=series_index(a)
     if a.get('imagePlacement')=='after-body': body+=im
     body+='<div class="sources"><h2>원문 및 자료</h2>'+''.join(f'<p><a href="{e(s["url"])}">{e(s["label"])}</a></p>' for s in a.get('sources',[]) if (s.get('url') or '').startswith(('https://','http://')))+'</div>'+f'<p><a href="{url}">김포 매거진 홈</a></p></article>'
     page=re.sub(r'<title>.*?</title>.*?(?=<link rel="stylesheet")',lambda _:f'<title>{e(a["title"])} | 김포 매거진</title>'+meta(a),template,count=1,flags=re.S)
@@ -47,6 +78,8 @@ for a in data['articles']:
     page=page.replace('href="assets/css/','href="../assets/css/').replace('href="./"','href="../"').replace('src="assets/ci/','src="../assets/ci/').replace('href="greeting.html"','href="../greeting.html"')
     page=page.replace('<nav id="nav" aria-label="섹션"></nav>','<nav id="nav" aria-label="섹션">'+''.join(f'<a href="{url}?section={k}">{e(v)}</a>' for k,v in cats.items())+f'<a href="{url}citizen.html">김포 시민안내</a><a href="{url}voice.html">김포시민의 목소리</a><a href="{url}greeting.html">위원장 인사말</a><a href="{url}?search=">검색</a></nav>')
     page=page.replace('<div class="edition" id="edition"></div>',f'<div class="edition">{e(a["date"])}</div>')
+    if charts:
+        page=page.replace('</head>',charts['style']+'</head>').replace('</body>',charts['script']+'</body>')
     (articles/(a['id']+'.html')).write_text(main_replace(page,body),encoding='utf-8')
 listing='<h1>김포 매거진</h1><p><a href="citizen.html">김포 시민안내</a> · <a href="voice.html">김포시민의 목소리</a></p><p>김포 지역뉴스와 생활정책, 혁신당 소식, 위원장 칼럼</p><ul>'+''.join(f'<li><a href="{loc(a)}">{e(a["title"])}</a> <span>{e(a["date"])}</span></li>' for a in data['articles'])+'</ul>'
 index.write_text(main_replace(template,listing),encoding='utf-8')
