@@ -1,0 +1,13 @@
+{
+  "slot": "2026-12-08T08",
+  "status": "success",
+  "package_sha256": "8a7488566e0e299c53626bb018dbb5147acaa001eb0a4bc81ec8fbb32d8ba951",
+  "commit_sha": "9af0f638cfcafa2b6e86805a15e85ea95d5d59d6",
+  "published_ids": [
+    "20261208-gimpo24-award",
+    "20261204-chief-justice-impeachment-progress"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-08T07:59:57+09:00"
+}
