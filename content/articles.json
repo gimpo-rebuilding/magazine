@@ -181,7 +181,7 @@
         "김포골드라인",
         "교통정책"
       ],
-      "image": "assets/images/20261207-gimpo-transport-cover.png",
+      "image": "assets/images/20261207-gimpo-transport-cover.webp",
       "imageAlt": "AI 생성 설명용 표지 삽화",
       "thumbnailType": "infographic",
       "imagePlacement": "thumbnail-only",
@@ -190,39 +190,87 @@
       "figures": [
         {
           "after": 0,
-          "image": "assets/images/20261207-series02-v01-1-goldline-platform.png",
+          "image": "assets/images/20261207-series02-v01-1.webp",
           "alt": "골드라인 승강장",
           "caption": "골드라인 승강장. AI 생성 설명용 삽화."
         },
         {
           "after": 1,
-          "image": "assets/images/20261207-series02-v01-2-rush-hour.png",
+          "image": "assets/images/20261207-series02-v01-2.webp",
           "alt": "출근시간대 혼잡",
           "caption": "출근시간대 혼잡. AI 생성 설명용 삽화."
         },
         {
           "after": 12,
-          "image": "assets/images/20261207-series02-v02-1-seoul-line9.png",
+          "image": "assets/images/20261207-series02-v02-1.webp",
           "alt": "서울 지하철 9호선",
           "caption": "서울 지하철 9호선. AI 생성 설명용 삽화."
         },
         {
           "after": 20,
-          "image": "assets/images/20261207-series02-v02-2-goldline-2car.png",
+          "image": "assets/images/20261207-series02-v02-2.webp",
           "alt": "골드라인 2량 편성",
           "caption": "골드라인 2량 편성. AI 생성 설명용 삽화."
         },
         {
+          "after": 45,
+          "image": "assets/images/20261207-series02-v09-2.webp",
+          "alt": "검단신도시 아파트",
+          "caption": "검단신도시 아파트. AI 생성 설명용 삽화."
+        },
+        {
+          "after": 46,
+          "image": "assets/images/20261207-series02-v09-1.webp",
+          "alt": "김포와 검단의 경계",
+          "caption": "김포와 검단의 경계. AI 생성 설명용 삽화."
+        },
+        {
+          "after": 52,
+          "image": "assets/images/20261207-series02-v11-1.webp",
+          "alt": "아라역",
+          "caption": "아라역. AI 생성 설명용 삽화."
+        },
+        {
+          "after": 53,
+          "image": "assets/images/20261207-series02-v11-2.webp",
+          "alt": "계양역 승강장",
+          "caption": "계양역 승강장. AI 생성 설명용 삽화."
+        },
+        {
+          "after": 72,
+          "image": "assets/images/20261207-series02-v16-1.webp",
+          "alt": "셔틀버스와 똑버스",
+          "caption": "셔틀버스와 똑버스. AI 생성 설명용 삽화."
+        },
+        {
           "after": 74,
-          "image": "assets/images/20261207-series02-v07-1-crowded-cabin.png",
+          "image": "assets/images/20261207-series02-v07-1.webp",
           "alt": "혼잡한 객실",
           "caption": "혼잡한 객실. AI 생성 설명용 삽화."
         },
         {
           "after": 76,
-          "image": "assets/images/20261207-series02-v07-2-gimpo-airport-transfer.png",
+          "image": "assets/images/20261207-series02-v07-2.webp",
           "alt": "김포공항 환승",
           "caption": "김포공항 환승. AI 생성 설명용 삽화."
+        },
+        {
+          "after": 77,
+          "image": "assets/images/20261207-series02-v16-2.webp",
+          "alt": "똑버스",
+          "caption": "똑버스. AI 생성 설명용 삽화."
+        },
+        {
+          "after": 96,
+          "image": "assets/images/20261207-series02-v18.webp",
+          "alt": "한강신도시",
+          "caption": "한강신도시. AI 생성 설명용 삽화."
+        },
+        {
+          "after": 97,
+          "image": "assets/images/20261207-series02-v19.webp",
+          "alt": "목련꽃과 김포",
+          "caption": "목련꽃과 김포. AI 생성 설명용 삽화."
         }
       ]
     },
