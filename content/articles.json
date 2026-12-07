@@ -186,7 +186,45 @@
       "thumbnailType": "infographic",
       "imagePlacement": "thumbnail-only",
       "formatted": true,
-      "imageCaption": "AI 생성 설명용 삽화. 실제 현장 사진 아님."
+      "imageCaption": "AI 생성 설명용 삽화. 실제 현장 사진 아님.",
+      "figures": [
+        {
+          "after": 0,
+          "image": "assets/images/20261207-series02-v01-1-goldline-platform.png",
+          "alt": "골드라인 승강장",
+          "caption": "골드라인 승강장. AI 생성 설명용 삽화."
+        },
+        {
+          "after": 1,
+          "image": "assets/images/20261207-series02-v01-2-rush-hour.png",
+          "alt": "출근시간대 혼잡",
+          "caption": "출근시간대 혼잡. AI 생성 설명용 삽화."
+        },
+        {
+          "after": 12,
+          "image": "assets/images/20261207-series02-v02-1-seoul-line9.png",
+          "alt": "서울 지하철 9호선",
+          "caption": "서울 지하철 9호선. AI 생성 설명용 삽화."
+        },
+        {
+          "after": 20,
+          "image": "assets/images/20261207-series02-v02-2-goldline-2car.png",
+          "alt": "골드라인 2량 편성",
+          "caption": "골드라인 2량 편성. AI 생성 설명용 삽화."
+        },
+        {
+          "after": 74,
+          "image": "assets/images/20261207-series02-v07-1-crowded-cabin.png",
+          "alt": "혼잡한 객실",
+          "caption": "혼잡한 객실. AI 생성 설명용 삽화."
+        },
+        {
+          "after": 76,
+          "image": "assets/images/20261207-series02-v07-2-gimpo-airport-transfer.png",
+          "alt": "김포공항 환승",
+          "caption": "김포공항 환승. AI 생성 설명용 삽화."
+        }
+      ]
     },
     {
       "id": "20261206-dokdo-visit-postponed",
