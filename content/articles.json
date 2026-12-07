@@ -9,7 +9,7 @@
       "date": "2026-12-07",
       "updated": "2026-12-07",
       "type": "특별기획",
-      "summary": "2량 경전철의 선택과 잃어버린 확장 가능성",
+      "summary": "2량 경전철의 선택과 잃어버린 확장 가능성. 김포골드라인 건설 결정 과정과 승강장 축소 논란, 수도권 서부 광역교통수요 집중 구조를 짚어본다.",
       "body": [
         "2019년 9월 28일, 김포 최초의 도시철도인 골드라인이 개통됐다. 철도가 없었던 김포에 지하철이 들어선 역사적인 날이었다.",
         "그러나 김포시민들의 오랜 숙원을 해결할 것으로 기대했던 골드라인은 얼마 지나지 않아 극심한 혼잡으로 전국적인 주목을 받았다. 골드라인이라는 이름 대신 '골병라인', '지옥철'이라는 별칭이 등장했다.",
@@ -181,11 +181,12 @@
         "김포골드라인",
         "교통정책"
       ],
-      "image": "assets/images/infographics/20261207-gimpo-transport-series-02-cover.svg",
-      "imageAlt": "승강장 규모 60m·47m·33m 비교",
+      "image": "assets/images/20261207-gimpo-transport-cover.png",
+      "imageAlt": "AI 생성 설명용 표지 삽화",
       "thumbnailType": "infographic",
       "imagePlacement": "thumbnail-only",
-      "formatted": true
+      "formatted": true,
+      "imageCaption": "AI 생성 설명용 삽화. 실제 현장 사진 아님."
     },
     {
       "id": "20261206-dokdo-visit-postponed",
