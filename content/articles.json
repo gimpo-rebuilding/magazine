@@ -1,7 +1,53 @@
 {
   "updated": "2026-12-08",
   "articles": [
-      {
+    {
+      "id": "20261209-wildlife-business-permit",
+      "title": "김포시, 야생동물 영업허가 계도기간 12월 13일 종료 안내",
+      "category": "news",
+      "date": "2026-12-09",
+      "type": "뉴스",
+      "priority": 110,
+      "summary": "판매·수입·생산·위탁관리업 가운데 대상 동물을 일정 규모 이상 취급하는 영업자는 허가 요건을 확인해야 한다.",
+      "body": [
+        "김포시는 야생동물 영업허가제 계도기간이 12월 13일 종료된다며 대상 사업자의 허가 신청을 안내했다. 관련 안내는 7일 보도됐다.",
+        "대상은 국제적 멸종위기종 등 법령상 관리 대상 포유류·조류·파충류·양서류를 일정 규모 이상 취급하는 판매업, 수입업, 생산업, 위탁관리업이다.",
+        "판매·수입·생산업은 20마리 이상 보유하면서 연간 30마리 이상 판매하거나 월평균 10마리 이상 판매하는 경우 허가 대상이다. 파충류와 양서류만 취급하면 각각 50마리, 100마리, 20마리 기준이 적용된다. 위탁관리는 10마리 이상이며 파충류·양서류만 취급하면 20마리 이상이다.",
+        "대상 사업자는 법정교육과 시설 기준을 충족하고 신청 서류를 김포시 환경정책과에 제출해야 한다. 구체적인 대상 여부는 야생동물종합관리시스템 또는 환경정책과(031-980-2833)에 확인할 수 있다."
+      ],
+      "sources": [
+        {
+          "label": "경남포스트, 12월 7일 김포시 안내 보도",
+          "url": "https://gyeongnampost.com/post/M7SgPqzn"
+        },
+        {
+          "label": "김포시 뉴스포털 보도자료 검색",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttList.do?bbsNo=466&integrDeptCode=&key=9377&pageIndex=1&pageUnit=10&searchCnd=all&searchCtgry=&searchKrwd=%ED%99%98%EA%B2%BD"
+        },
+        {
+          "label": "야생동물종합관리시스템",
+          "url": "https://wims.mcee.go.kr"
+        }
+      ],
+      "image": "assets/images/infographics/20261209-wildlife-business-permit.svg",
+      "imageAlt": "야생동물 영업 종류별 허가 대상 규모 비교",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only",
+      "figures": [
+        {
+          "after": 2,
+          "image": "assets/images/infographics/20261209-wildlife-business-permit.svg",
+          "alt": "영업허가 대상 규모",
+          "caption": "김포시 안내 기준. 2026년 12월 7일 보도."
+        }
+      ],
+      "tags": [
+        "김포시",
+        "야생동물",
+        "영업허가"
+      ]
+    },
+    {
       "id": "20261208-party-poll",
       "title": "조국혁신당, 8월 2.5%에서 12월 8.6%… 달라진 정당 지지율",
       "category": "party",
@@ -94,7 +140,7 @@
         "미디어토마토"
       ]
     },
-  {
+    {
       "id": "20261208-gimpo24-award",
       "title": "김포 당직민원 시스템 Gimpo24, 경기도 최우수상…평균 응대 5분에서 2분",
       "category": "administration",
