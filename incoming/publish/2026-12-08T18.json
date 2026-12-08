@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "slot": "2026-12-08T18",
+  "status": "failed",
+  "failure_code": "SCOPE_INCOMPLETE",
+  "scope_checks": {
+    "gimpo_local": {
+      "result": "incomplete",
+      "checked_count": 12,
+      "note": "후보 12건 검토, 발행 0건. 갑·을 의원/도의회 최신 원문 및 아라지구·시민위원·교육경비·보훈회관·농업용수·김포FC 검증 미완료. 시청 목록 https://www.gimpo.go.kr/news/ 재취재."
+    },
+    "rebuilding_party_national": {
+      "result": "incomplete",
+      "checked_count": 4,
+      "note": "의제 4건 검토, 발행 0건. 최고위 상세 https://rebuildingkoreaparty.kr/news/press-release/10005 접근 실패; 황현선·차규근 원문 및 시도당·황운하 의안번호 검증 미완료."
+    }
+  },
+  "articles": []
+}
