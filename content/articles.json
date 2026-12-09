@@ -2,6 +2,34 @@
   "updated": "2026-12-08",
   "articles": [
     {
+      "id": "20261210-mental-health-report",
+      "title": "김포 정신건강복지센터, 올해 사업성과 공유",
+      "category": "news",
+      "priority": 100,
+      "summary": "12월 3일 회원·가족·유관기관 관계자 약 100명이 참여한 성과보고회에서 올해 사업과 내년 추진계획을 공유했다.",
+      "date": "2026-12-10",
+      "type": "뉴스",
+      "body": [
+        "김포시정신건강복지센터는 12월 3일 센터 회원과 가족, 유관기관 관계자 등 약 100명이 참석한 가운데 연간 사업성과보고회를 열었다.",
+        "이번 행사는 함께 더 빛나는 우리를 주제로 올해 주요 사업을 돌아보고 2027년 중점 추진계획을 공유하는 자리였다.",
+        "박병양 센터장은 시민이 필요한 정신건강 지원을 적시에 받을 수 있도록 지역사회 안전망 강화에 힘쓰겠다는 뜻을 밝혔다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 보도자료",
+          "url": "https://m1.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040205"
+        },
+        {
+          "label": "김포뉴스",
+          "url": "https://gimponews.com/news/gimpo-mental-health-center-2026-results/"
+        },
+        {
+          "label": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3775790"
+        }
+      ]
+    },
+    {
       "id": "20261210-apartment-worker-rest-facility",
       "title": "아파트 경비·청소 노동자 쉼터 설치 문턱 낮아져…김포시 행안부 최우수상",
       "category": "news",
