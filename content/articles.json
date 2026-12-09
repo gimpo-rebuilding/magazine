@@ -2,6 +2,30 @@
   "updated": "2026-12-08",
   "articles": [
     {
+      "id": "20261209-literary-award",
+      "title": "제25회 김포문학상 대상에 한창현 소설 ‘그의 최근 활동’",
+      "category": "culture",
+      "priority": 105,
+      "date": "2026-12-09",
+      "type": "뉴스",
+      "summary": "전국 760명의 문인이 3,600편을 응모한 문학상 시상식이 5일 열렸다.",
+      "body": [
+        "한국문인협회 김포지부는 5일 김포우리병원 임상의학연구소에서 제25회 김포문학상 시상식과 김포문학 제43호 출판기념회를 개최했다. 김포시는 7일 행사 결과를 발표했다.",
+        "대상은 한창현의 소설에 돌아갔으며 우수상은 김미자, 김덕임, 염기원에게 수여됐다.",
+        "시 집계에 따르면 전국에서 작가 760명이 작품 3,600편을 응모했다. 참여 작가 수는 전년보다 51% 늘었다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 보도자료 (2026-12-07)",
+          "url": "https://m1.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040148"
+        }
+      ],
+      "image": "assets/images/infographics/20261209-literary-award.svg",
+      "imageAlt": "760명 참여, 3,600편 응모, 작가 수 전년 대비 51% 증가",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261209-hometown-donation-wegive",
       "title": "김포 고향사랑기부 행사, 11일까지 진행",
       "category": "news",
