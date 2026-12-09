@@ -2,6 +2,25 @@
   "updated": "2026-12-08",
   "articles": [
     {
+      "id": "20261209-accessible-transport",
+      "title": "김포시, 교통약자 이동편의 증진위원회 개최",
+      "category": "administration",
+      "priority": 118,
+      "date": "2026-12-09",
+      "type": "뉴스",
+      "summary": "2026년 이동지원센터 운영성과와 내년도 교통복지 개선방안을 논의했다.",
+      "body": [
+        "김포시는 7일 교통약자 이동편의 증진위원회를 열었다고 9일 밝혔다.",
+        "교통약자 관련 단체와 민간 전문가, 시 관계자 등이 참여해 이동지원센터의 올해 실적과 2027년 운영계획을 논의했다. 구체적인 개선안은 확정된 시행계획과 구분해 확인할 필요가 있다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 보도자료 (2026-12-09)",
+          "url": "https://m1.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040263"
+        }
+      ]
+    },
+    {
       "id": "20261209-ai-data-platform",
       "title": "김포시 AI 데이터 플랫폼 구축 완료",
       "category": "administration",
