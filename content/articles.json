@@ -2,6 +2,30 @@
   "updated": "2026-12-08",
   "articles": [
     {
+      "id": "20261210-migrant-youth-showcase",
+      "title": "김포 이주배경청소년 성장지원사업, 한 해 활동 마무리",
+      "category": "news",
+      "priority": 100,
+      "summary": "12월 6일 김포시제2종합사회복지관에서 이주배경청소년 성장지원사업 종강식과 성과보고회가 열렸다.",
+      "date": "2026-12-10",
+      "type": "뉴스",
+      "body": [
+        "김포시외국인주민지원센터는 12월 6일 김포시제2종합사회복지관 다누리홀에서 올해 이주배경청소년 성장지원사업을 마무리하는 행사를 열었다.",
+        "우리들의 성장축제라는 이름으로 진행된 행사에는 청소년과 학부모, 강사 등 약 150명이 참석했다.",
+        "이번 행사는 한 해 동안 진행한 성장지원사업의 성과를 공유하는 자리로 마련됐다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 보도자료",
+          "url": "https://m1.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040189"
+        },
+        {
+          "label": "김포뉴스",
+          "url": "https://gimponews.com/news/gimpo-migrant-youth-growth-program-showcase/"
+        }
+      ]
+    },
+    {
       "id": "20261210-janggi-youth-library",
       "title": "장기도서관, 청소년운영위원 20명 모집…30일까지",
       "category": "news",
