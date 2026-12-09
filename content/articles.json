@@ -2,6 +2,53 @@
   "updated": "2026-12-08",
   "articles": [
     {
+      "id": "20261210-apartment-worker-rest-facility",
+      "title": "아파트 경비·청소 노동자 쉼터 설치 문턱 낮아져…김포시 행안부 최우수상",
+      "category": "news",
+      "priority": 103,
+      "summary": "김포시가 공동주택 가설 휴게시설 설치에 필요한 소유자 동의 기준을 전원에서 3분의 2 이상으로 완화한 사례로 행정안전부 장관상을 받았다.",
+      "date": "2026-12-10",
+      "type": "뉴스",
+      "body": [
+        "김포시는 12월 8일 대전 호텔ICC에서 열린 행정안전부 주관 2026년 지방규제합리화 우수사례 경진대회 왕중왕전에서 최우수상인 행정안전부 장관상을 받았다고 9일 밝혔다.",
+        "아파트 단지 안에 가설건축물 형태의 경비·청소 노동자 휴게시설을 설치하려면 종전에는 공동주택 소유자 전원의 동의가 필요했다. 한 명이라도 동의하지 않으면 설치가 어려운 구조였다.",
+        "김포시는 국토교통부에 건축법 시행규칙 개정을 건의했고, 시 발표에 따르면 동의 기준이 소유자의 3분의 2 이상으로 낮아졌다. 이번 개선은 해당 유형의 휴게시설 설치 절차에 관한 것으로, 모든 건축 요건이 면제된다는 뜻은 아니다.",
+        "김포시가 추진한 규제 개선의 의미는 휴게시설을 마련할 수 있는 제도적 여건을 넓혔다는 데 있다. 실제 노동자의 휴게환경 개선으로 이어지려면 각 공동주택의 시설 설치와 운영이 뒤따라야 한다."
+      ],
+      "image": "assets/images/infographics/20261210-apartment-worker-rest-facility.svg",
+      "imageAlt": "가설 휴게시설 설치 소유자 동의 기준 100%에서 3분의 2 이상으로 완화",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only",
+      "figures": [
+        {
+          "after": 2,
+          "image": "assets/images/infographics/20261210-apartment-worker-rest-facility.svg",
+          "alt": "동의 기준 비교",
+          "caption": "공동주택 가설 휴게시설 설치 동의 기준 변화 | 자료: 김포시"
+        }
+      ],
+      "sources": [
+        {
+          "label": "김포시 보도자료",
+          "url": "https://m1.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040267"
+        },
+        {
+          "label": "국민일보 | 김포시, 아파트 경비·청소 노동자 쉼터 설치 문턱 낮췄다",
+          "url": "https://www.kmib.co.kr/article/20261209501899"
+        },
+        {
+          "label": "더팩트 | 휴게시설 규제 개선",
+          "url": "https://news.tf.co.kr/read/releasecopy/2398590.htm"
+        }
+      ],
+      "tags": [
+        "김포시",
+        "노동",
+        "휴게시설",
+        "규제개선"
+      ]
+    },
+    {
       "id": "20261209-chief-justice-impeachment-filed",
       "title": "조희대 대법원장 탄핵소추안 공동발의…의원 180명 참여",
       "category": "party",
