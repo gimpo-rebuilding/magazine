@@ -2,6 +2,25 @@
   "updated": "2026-12-08",
   "articles": [
     {
+      "id": "20261210-gangneung-nomination",
+      "title": "조국혁신당, 강릉 국회의원 보궐선거 후보 공천 논의",
+      "summary": "강릉 국회의원 보궐선거와 관련해 조국혁신당의 후보 공천 논의가 보도됐다.",
+      "body": [
+        "뉴스1은 강릉 국회의원 보궐선거와 관련해 조국혁신당의 후보 공천 논의를 보도했다.",
+        "공천 논의는 후보 확정이나 공식 공천 발표와 구분된다. 구체적인 후보와 일정은 정당의 공식 발표를 통해 확인할 필요가 있다."
+      ],
+      "sources": [
+        {
+          "label": "뉴스1 | 강릉 보궐선거 관련 보도",
+          "url": "https://www.news1.kr/local/kangwon/6380067"
+        }
+      ],
+      "category": "party",
+      "priority": 100,
+      "date": "2026-12-10",
+      "type": "뉴스"
+    },
+    {
       "id": "20261210-migrant-youth-showcase",
       "title": "김포 이주배경청소년 성장지원사업, 한 해 활동 마무리",
       "category": "news",
