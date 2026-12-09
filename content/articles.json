@@ -2755,6 +2755,18 @@
       },
       "figures": [
         {
+          "after": 0,
+          "image": "assets/images/20261210-munsusan-01.webp",
+          "alt": "문수산 능선에서 바라본 주변 평야와 산줄기",
+          "caption": "문수산 능선에서 바라본 주변 평야와 산줄기 | 사진: 김포매거진 발행인 직접 촬영"
+        },
+        {
+          "after": 0,
+          "image": "assets/images/20261210-munsusan-02.webp",
+          "alt": "문수산 정상부에서 바라본 염하 일대",
+          "caption": "문수산 정상부에서 바라본 염하 일대 | 사진: 김포매거진 발행인 직접 촬영"
+        },
+        {
           "after": 1,
           "image": "https://tong.visitkorea.or.kr/cms/resource/65/2736565_image2_1.jpg",
           "sourceUrl": "https://ontrip.kr/travel-guides/details/2736417",
@@ -2762,10 +2774,34 @@
           "caption": "문수산성 성문과 주변 경관. 사진: 한국관광공사 관광정보 이미지."
         },
         {
+          "after": 1,
+          "image": "assets/images/20261210-munsusan-05.webp",
+          "alt": "능선을 따라 정상으로 이어지는 문수산성 성곽길",
+          "caption": "능선을 따라 정상으로 이어지는 문수산성 성곽길 | 사진: 김포매거진 발행인 직접 촬영"
+        },
+        {
           "after": 4,
           "image": "assets/images/munsusanseong-history-timeline.svg",
           "alt": "1694년 축성, 1812년 정비, 1866년 병인양요, 1964년 사적 지정, 2011년 외규장각 의궤 국내 귀환",
           "caption": "문수산성과 병인양요 주요 역사 연표 | 국가유산청·한국민족문화대백과사전"
+        },
+        {
+          "after": 5,
+          "image": "assets/images/20261210-munsusan-03.webp",
+          "alt": "해발 376m 문수산 정상석",
+          "caption": "해발 376m 문수산 정상석 | 사진: 김포매거진 발행인 직접 촬영"
+        },
+        {
+          "after": 5,
+          "image": "assets/images/20261210-munsusan-04.webp",
+          "alt": "문수산 정상부의 장대와 성곽",
+          "caption": "문수산 정상부의 장대와 성곽 | 사진: 김포매거진 발행인 직접 촬영"
+        },
+        {
+          "after": 6,
+          "image": "assets/images/20261210-munsusan-06.webp",
+          "alt": "문수산에서 내려다본 김포 일대의 풍경",
+          "caption": "문수산에서 내려다본 김포 일대의 풍경 | 사진: 김포매거진 발행인 직접 촬영"
         }
       ],
       "image": "https://tong.visitkorea.or.kr/cms/resource/65/2736565_image2_1.jpg",
