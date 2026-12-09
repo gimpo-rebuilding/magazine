@@ -2,6 +2,30 @@
   "updated": "2026-12-08",
   "articles": [
     {
+      "id": "20261210-janggi-youth-library",
+      "title": "장기도서관, 청소년운영위원 20명 모집…30일까지",
+      "category": "news",
+      "priority": 100,
+      "summary": "김포 거주 13~18세 청소년을 대상으로 2027년 도서관 자치활동에 참여할 위원 20명을 모집한다.",
+      "date": "2026-12-10",
+      "type": "뉴스",
+      "body": [
+        "김포시 장기도서관이 2027년 제9기 청소년운영위원을 모집한다. 대상은 김포에 거주하는 13~18세 청소년이며 모집 인원은 20명이다.",
+        "신청 기간은 12월 2일부터 30일까지다. 위원들은 내년 정기회의에 참여하고 청소년자료실 운영 지원, 도서 추천과 소식지 제작, 독서문화 행사 기획 등을 맡는다.",
+        "신청 방법과 세부 활동 조건은 장기도서관 공식 모집 공고에서 확인할 수 있다."
+      ],
+      "sources": [
+        {
+          "label": "장기도서관 공식 모집 공고",
+          "url": "https://www.gimpo.go.kr/janggi/selectBbsNttView.do?bbsNo=32&key=2801&nttNo=1039822"
+        },
+        {
+          "label": "김포데일리",
+          "url": "https://www.gimpodaily.com/news/articleView.html?idxno=37176"
+        }
+      ]
+    },
+    {
       "id": "20261210-mental-health-report",
       "title": "김포 정신건강복지센터, 올해 사업성과 공유",
       "category": "news",
