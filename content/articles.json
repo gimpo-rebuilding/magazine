@@ -142,7 +142,20 @@
         "4": "예비후보 등록 현황",
         "5": "보궐선거 배경과 일정",
         "6": "본선 구도의 변수"
-      }
+      },
+      "image": "assets/images/20261210-lim-myeonghui-facebook.webp",
+      "imageAlt": "국회 브리핑 사진",
+      "imageCaption": "사진 제공: 임명희 대변인 페이스북",
+      "thumbnailType": "photo",
+      "imagePlacement": "thumbnail-only",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/20261210-lim-myeonghui-facebook.webp",
+          "alt": "국회 브리핑 사진",
+          "caption": "사진 제공: 임명희 대변인 페이스북"
+        }
+      ]
     },
     {
       "id": "20261210-migrant-youth-showcase",
