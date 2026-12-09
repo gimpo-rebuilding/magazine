@@ -2,6 +2,39 @@
   "updated": "2026-12-08",
   "articles": [
     {
+      "id": "20261209-gimpo-samseon-donation",
+      "title": "삼선CSA, 김포 취약계층에 성금 1,000만원…누적 5,500만원",
+      "category": "news",
+      "date": "2026-12-09",
+      "type": "뉴스",
+      "priority": 110,
+      "summary": "12월 7일 김포 나눔 데이에서 전달된 성금은 김포복지재단을 통해 지역 취약계층 지원에 사용될 예정이다.",
+      "body": [
+        "김포시는 8일 보도자료를 통해 방화문 제조기업 삼선CSA가 전날 열린 김포 나눔 데이에서 성금 1,000만원을 전달했다고 밝혔다.",
+        "시 발표에 따르면 이번 기탁을 포함한 기업의 누적 기부금은 5,500만원이다. 이번 성금은 누적액의 약 18.2%에 해당한다.",
+        "김포시는 기탁금을 김포복지재단을 통해 관내 취약계층 지원에 활용할 예정이라고 밝혔다. 나눔 데이는 기탁자와 시가 직접 만나 소통하는 월례 행사다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 보도자료(12월 8일)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040207"
+        },
+        {
+          "label": "뉴스미터(12월 8일)",
+          "url": "https://newsmeter.co.kr/article/1002838"
+        }
+      ],
+      "image": "assets/images/infographics/20261209-gimpo-samseon-donation.svg",
+      "imageAlt": "삼선CSA 누적 기부금 5500만원 중 이번 기탁 1000만원 비율",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only",
+      "tags": [
+        "김포",
+        "기부",
+        "복지"
+      ]
+    },
+    {
       "id": "20261209-wildlife-business-permit",
       "title": "김포시, 야생동물 영업허가 계도기간 12월 13일 종료 안내",
       "category": "news",
