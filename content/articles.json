@@ -179,6 +179,19 @@
           "label": "김포뉴스",
           "url": "https://gimponews.com/news/gimpo-migrant-youth-growth-program-showcase/"
         }
+      ],
+      "image": "assets/images/20261210-migrant-youth-illustration.png",
+      "imageAlt": "다양한 배경의 청소년들이 함께 학습하는 모습을 표현한 삽화",
+      "imageCaption": "김포매거진 AI 제작 삽화 (실제 현장 사진 아님)",
+      "thumbnailType": "photo",
+      "imagePlacement": "thumbnail-only",
+      "figures": [
+        {
+          "after": 0,
+          "image": "assets/images/20261210-migrant-youth-illustration.png",
+          "alt": "다양한 배경의 청소년들이 함께 학습하는 모습을 표현한 삽화",
+          "caption": "김포매거진 AI 제작 삽화 (실제 현장 사진 아님)"
+        }
       ]
     },
     {
@@ -202,6 +215,19 @@
         {
           "label": "김포데일리",
           "url": "https://www.gimpodaily.com/news/articleView.html?idxno=37176"
+        }
+      ],
+      "image": "assets/images/20261210-janggi-library-illustration.png",
+      "imageAlt": "도서관에서 청소년들이 함께 회의하는 모습을 표현한 삽화",
+      "imageCaption": "김포매거진 AI 제작 삽화 (실제 현장 사진 아님)",
+      "thumbnailType": "photo",
+      "imagePlacement": "thumbnail-only",
+      "figures": [
+        {
+          "after": 0,
+          "image": "assets/images/20261210-janggi-library-illustration.png",
+          "alt": "도서관에서 청소년들이 함께 회의하는 모습을 표현한 삽화",
+          "caption": "김포매거진 AI 제작 삽화 (실제 현장 사진 아님)"
         }
       ]
     },
@@ -231,6 +257,19 @@
           "label": "국제뉴스",
           "url": "https://www.gukjenews.com/news/articleView.html?idxno=3775790"
         }
+      ],
+      "image": "assets/images/20261210-mental-health-illustration.png",
+      "imageAlt": "정신건강 상담 장면을 표현한 삽화",
+      "imageCaption": "김포매거진 AI 제작 삽화 (실제 현장 사진 아님)",
+      "thumbnailType": "photo",
+      "imagePlacement": "thumbnail-only",
+      "figures": [
+        {
+          "after": 0,
+          "image": "assets/images/20261210-mental-health-illustration.png",
+          "alt": "정신건강 상담 장면을 표현한 삽화",
+          "caption": "김포매거진 AI 제작 삽화 (실제 현장 사진 아님)"
+        }
       ]
     },
     {
@@ -247,11 +286,17 @@
         "김포시는 국토교통부에 건축법 시행규칙 개정을 건의했고, 시 발표에 따르면 동의 기준이 소유자의 3분의 2 이상으로 낮아졌다. 이번 개선은 해당 유형의 휴게시설 설치 절차에 관한 것으로, 모든 건축 요건이 면제된다는 뜻은 아니다.",
         "김포시가 추진한 규제 개선의 의미는 휴게시설을 마련할 수 있는 제도적 여건을 넓혔다는 데 있다. 실제 노동자의 휴게환경 개선으로 이어지려면 각 공동주택의 시설 설치와 운영이 뒤따라야 한다."
       ],
-      "image": "assets/images/infographics/20261210-apartment-worker-rest-facility.svg",
-      "imageAlt": "가설 휴게시설 설치 소유자 동의 기준 100%에서 3분의 2 이상으로 완화",
-      "thumbnailType": "infographic",
+      "image": "assets/images/20261210-apartment-worker-rest-illustration.png",
+      "imageAlt": "아파트 경비·청소 노동자가 휴게실에서 쉬는 모습을 표현한 삽화",
+      "thumbnailType": "photo",
       "imagePlacement": "thumbnail-only",
       "figures": [
+        {
+          "after": 0,
+          "image": "assets/images/20261210-apartment-worker-rest-illustration.png",
+          "alt": "아파트 경비·청소 노동자가 휴게실에서 쉬는 모습을 표현한 삽화",
+          "caption": "김포매거진 AI 제작 삽화 (실제 현장 사진 아님)"
+        },
         {
           "after": 2,
           "image": "assets/images/infographics/20261210-apartment-worker-rest-facility.svg",
@@ -278,7 +323,8 @@
         "노동",
         "휴게시설",
         "규제개선"
-      ]
+      ],
+      "imageCaption": "김포매거진 AI 제작 삽화 (실제 현장 사진 아님)"
     },
     {
       "id": "20261209-chief-justice-impeachment-filed",
