@@ -2,6 +2,34 @@
   "updated": "2026-12-08",
   "articles": [
     {
+      "id": "20261209-hometown-donation-wegive",
+      "title": "김포 고향사랑기부 행사, 11일까지 진행",
+      "category": "news",
+      "priority": 108,
+      "date": "2026-12-09",
+      "type": "뉴스",
+      "summary": "김포 외 거주자가 위기브 전용 링크를 통해 참여하는 연말 기부 행사다.",
+      "body": [
+        "김포시는 8일 민간 기부 플랫폼 위기브와 함께 7일부터 11일까지 행사를 진행한다고 밝혔다.",
+        "김포에 주소를 두지 않은 개인이 전용 링크에서 답례품을 선택하고 10만원 이상 기부하면 참여할 수 있다. 시는 10만원 기부 기준 세액공제 10만원과 답례품 3만원 상당을 안내했다.",
+        "참여 조건을 충족한 선착순 300명에게는 네이버페이 2만원을 추가 제공한다. 세액공제 적용 및 행사 조건은 개인별 상황과 공식 안내를 확인해야 한다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 보도자료 (2026-12-08)",
+          "url": "https://m1.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040187"
+        },
+        {
+          "label": "위기브 행사 안내",
+          "url": "https://www.wegive.co.kr/event/eventDetail/792?c=fyns57"
+        }
+      ],
+      "image": "assets/images/infographics/20261209-hometown-donation-wegive.svg",
+      "imageAlt": "10만원 기부, 3만원 답례품, 2만원 추가 / 선착순 300명",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261209-food-waste-disposer",
       "title": "김포시, 불법 주방용 오물분쇄기 사용 금지 홍보",
       "category": "news",
