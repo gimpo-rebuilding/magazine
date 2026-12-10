@@ -1,0 +1,10 @@
+{
+  "slot": "2026-12-10T18",
+  "status": "failed",
+  "package_sha256": "a69d72e16ef70fc27600b884603c98691cb01bc4aae7e689fedbb55b32dfdefe",
+  "commit_sha": "b90e32b633686ff32841992a8b732060b9f2acf8",
+  "published_ids": [],
+  "error_code": "RESEARCH_INCOMPLETE",
+  "error_kind": "permanent",
+  "recorded_at": "2026-12-10T17:58:53+09:00"
+}
