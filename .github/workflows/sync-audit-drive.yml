@@ -31,8 +31,13 @@ jobs:
           python-version: '3.12'
       - name: Build snapshot locally
         run: python scripts/sync_audit_drive.py --dry-run
+      - name: Authentication activation status
+        if: vars.AUDIT_DRIVE_SYNC_ENABLED != 'true'
+        run: |
+          echo "::warning::Drive sync is NOT ACTIVE. Set AUDIT_GOOGLE_CREDENTIALS and AUDIT_DRIVE_SYNC_ENABLED=true after granting access to the dedicated reference."
+          echo "Dry run only; Google Docs write not attempted." >> "$GITHUB_STEP_SUMMARY"
       - name: Sync verified deployment to Google Docs
-        if: github.event_name != 'workflow_dispatch' || inputs.dry_run != true
+        if: vars.AUDIT_DRIVE_SYNC_ENABLED == 'true' && (github.event_name != 'workflow_dispatch' || inputs.dry_run != true)
         env:
           AUDIT_GOOGLE_CREDENTIALS: ${{ secrets.AUDIT_GOOGLE_CREDENTIALS }}
           AUDIT_DOC_ID: '1X7jBt0AR0oskF5zsztY9fm1rsTHfufmCNo7h4EtBX8I'
@@ -41,7 +46,7 @@ jobs:
           python -m pip install google-api-python-client google-auth
           python scripts/sync_audit_drive.py
       - name: Report isolated sync failure
-        if: failure()
+        if: failure() && vars.AUDIT_DRIVE_SYNC_ENABLED == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
