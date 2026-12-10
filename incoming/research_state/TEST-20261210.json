@@ -6,11 +6,11 @@
   "shards": [
     {
       "shard_id": "L1",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "shard_id": "L2",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "shard_id": "L3",
@@ -37,5 +37,16 @@
       "status": "PENDING"
     }
   ],
-  "candidates": []
+  "candidates": [
+    {
+      "candidate_id": "fixture-l1",
+      "shard_id": "L1",
+      "test_only": true
+    },
+    {
+      "candidate_id": "fixture-l2",
+      "shard_id": "L2",
+      "test_only": true
+    }
+  ]
 }
