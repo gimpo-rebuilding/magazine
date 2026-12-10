@@ -2388,7 +2388,12 @@
       ],
       "sources": [
         {
-          "label": "조국혁신당 대변인실 공식 입장문 (2026.12.4.)"
+          "label": "조국혁신당 대변인실 공식 입장문 (2026.12.4.) (첨부 이미지 원자료; 외부 원문 URL 미확인)",
+          "url": "https://gimpo-rebuilding.github.io/magazine/assets/images/20261204-party-statement.webp"
+        },
+        {
+          "label": "뉴스1, 불송치 관련 보도 (2026.12.4., 검색 결과 확인; 원문 재열람 제한)",
+          "url": "https://www.news1.kr/politics/assembly/6376491"
         }
       ],
       "tags": [
@@ -2408,7 +2413,8 @@
           "alt": "공식 입장문 원본",
           "caption": "조국혁신당 대변인실 공식 입장문 (2026.12.4.)"
         }
-      ]
+      ],
+      "updated": "2026-12-10"
     },
     {
       "id": "20261204-aegibong-history-jogang",
@@ -4332,11 +4338,15 @@
       "thumbnailType": "portrait-card",
       "sources": [
         {
-          "label": "신장식 대표 연석회의 공개발언 카드뉴스",
+          "label": "신장식 대표 연석회의 공개발언 카드뉴스 (첨부 이미지 원자료; 외부 원문 URL 미확인)",
           "url": "https://gimpo-rebuilding.github.io/magazine/assets/images/20261203-shin-jangsik-judicial-reform.webp"
+        },
+        {
+          "label": "연합뉴스, 빛의 혁명 2주년 연석회의 관련 보도 (2026.12.3., 검색 결과 확인)",
+          "url": "https://www.yna.co.kr/view/AKR20261203073400001"
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-10"
     },
     {
       "id": "20261203-cha-gyugeun-public-statement",
@@ -4364,11 +4374,15 @@
       "thumbnailType": "portrait-card",
       "sources": [
         {
-          "label": "차규근 의원실 최고위원회 공개발언 카드뉴스",
+          "label": "차규근 의원실 최고위원회 공개발언 카드뉴스 (첨부 이미지 원자료; 외부 원문 URL 미확인)",
           "url": "https://gimpo-rebuilding.github.io/magazine/assets/images/20261203-cha-gyugeun-public-statement.webp"
+        },
+        {
+          "label": "연합뉴스, 차규근 최고위원 연석회의 발언 관련 보도 (2026.12.3., 검색 결과 확인)",
+          "url": "https://www.yna.co.kr/view/AKR20261203073400001"
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-10"
     }
   ]
 }
