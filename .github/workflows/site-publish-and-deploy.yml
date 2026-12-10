@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths-ignore:
       - "status/**"
+      - "incoming/research_state/**"
       - "README.md"
       - "docs/**"
   schedule:
