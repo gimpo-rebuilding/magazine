@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "slot": "2026-12-10T18",
+  "status": "failed",
+  "scope_checks": {
+    "gimpo_local": {
+      "result": "incomplete",
+      "checked_count": 2,
+      "note": "본회의 예산안 신규 후보 확인(https://www.gimpodaily.com/news/articleView.html?idxno=37199), 행동강령 중복 1. 도의회·양 의원 및 나머지 후보 검증 미완료. QA-00 미통과."
+    },
+    "rebuilding_party_national": {
+      "result": "incomplete",
+      "checked_count": 1,
+      "note": "행정수도특별법 검색 결과 11월 보도 제외 1. 최고위원회·시도당·개별 의원 원문 검증 미완료. QA-00 미통과, QA-01~08 미완료."
+    }
+  },
+  "failure_code": "RESEARCH_INCOMPLETE",
+  "articles": []
+}
