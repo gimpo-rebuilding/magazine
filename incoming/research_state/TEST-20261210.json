@@ -1,0 +1,41 @@
+{
+  "schema_version": "test-1",
+  "test_only": true,
+  "slot": "TEST-20261210",
+  "state_status": "COLLECTING",
+  "shards": [
+    {
+      "shard_id": "L1",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "L2",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "L3",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "L4",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "P1",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "P2",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "P3",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "P4",
+      "status": "PENDING"
+    }
+  ],
+  "candidates": []
+}
