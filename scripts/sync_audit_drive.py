@@ -1,22 +1,26 @@
 """Publish a single Google Docs audit snapshot using the verified deployed Git SHA."""
 import argparse, datetime, hashlib, json, os, subprocess
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+from audit_gate import probe
 def git(*args):
     return subprocess.check_output(["git",*args],text=True,encoding="utf-8")
 def manifest(rows):
     return {a["id"]:hashlib.sha256(json.dumps(a,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest() for a in rows}
 def changes(old,new):
     return {"new":sorted(new.keys()-old.keys()),"modified":sorted(k for k in new.keys()&old.keys() if new[k]!=old[k]),"deleted":sorted(old.keys()-new.keys())}
-def snapshot(sha,rows,old):
+def snapshot(sha,rows,old,source_warnings=None):
     hashes=manifest(rows)
-    meta={"sha":sha,"synced_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"previous_sha":old.get("sha"),"changes":changes(old.get("hashes",{}),hashes),"hashes":hashes}
-    lines=["AUDIT_STATE "+json.dumps(meta,ensure_ascii=False,separators=(",",":")),"김포매거진 독립 감사용 참조본",f"배포 SHA: {sha}",f"동기화: {meta['synced_at']}",f"기사 수: {len(rows)}","변경분: "+json.dumps(meta["changes"],ensure_ascii=False),"※ 시각자료는 텍스트 메타데이터 감사 대상이며 이미지 자체의 품질 검증은 별도입니다."]
+    meta={"sha":sha,"synced_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"previous_sha":old.get("sha"),"changes":changes(old.get("hashes",{}),hashes),"hashes":hashes,"source_access_warnings":source_warnings or {}}
+    lines=["김포매거진 독립 감사용 참조본",f"배포 SHA: {sha}",f"동기화: {meta['synced_at']}",f"기사 수: {len(rows)}","변경분: "+json.dumps(meta["changes"],ensure_ascii=False),"※ 시각자료는 텍스트 메타데이터 감사 대상이며 이미지 자체의 품질 검증은 별도입니다."]
+    lines.append("출처 접근 경고: "+json.dumps(source_warnings if source_warnings is not None else {"status":"not_probed"},ensure_ascii=False))
     for a in rows:
         lines.extend(["","="*40,a["id"]+" | "+a["title"],"기사 전문 및 전체 메타데이터",json.dumps(a,ensure_ascii=False,indent=2)])
+    lines.extend(["","AUDIT_STATE "+json.dumps(meta,ensure_ascii=False,separators=(",",":"))])
     return "\n".join(lines)+"\n"
 def main():
     p=argparse.ArgumentParser(); p.add_argument("--dry-run",action="store_true"); args=p.parse_args()
-    git("fetch","origin","main")
+    git("fetch","origin","+refs/heads/main:refs/remotes/origin/main")
     state=json.loads(git("show","origin/main:status/deploy-state.json"))
     sha=state["commit_sha"]
     rows=json.loads(git("show",sha+":content/articles.json"))["articles"]
@@ -24,6 +28,7 @@ def main():
         out=snapshot(sha,rows,{})
         Path("audit-snapshot.txt").write_text(out,encoding="utf-8")
         print(f"Dry run: {sha} / {len(rows)} articles / {len(out)} characters")
+        print(out.splitlines()[-1])
         return
     from google.oauth2 import service_account
     from googleapiclient.discovery import build
@@ -32,12 +37,22 @@ def main():
     api=build("docs","v1",credentials=creds,cache_discovery=False)
     doc=api.documents().get(documentId=doc_id).execute()
     old_text="".join(e.get("textRun",{}).get("content","") for p in doc["body"]["content"] for e in p.get("paragraph",{}).get("elements",[]))
-    first=old_text.splitlines()[0] if old_text.strip() else ""
-    if first and not first.startswith("AUDIT_STATE "): raise RuntimeError("Unrecognized previous document: refusing overwrite")
-    old=json.loads(first[len("AUDIT_STATE "):]) if first else {}
-    if old.get("sha")==sha: print("Already synchronized"); return
+    state_lines=[line for line in old_text.splitlines() if line.startswith("AUDIT_STATE ")]
+    if old_text.strip() and len(state_lines)!=1: raise RuntimeError("Unrecognized previous document: refusing overwrite")
+    old=json.loads(state_lines[0][len("AUDIT_STATE "):]) if state_lines else {}
+    if old.get("sha")==sha and not old.get("manual_seed"): print("Already synchronized"); return
     if old.get("sha") and subprocess.run(["git","merge-base","--is-ancestor",old["sha"],sha]).returncode!=0: raise RuntimeError("Non-forward deployment: refusing overwrite")
-    content=snapshot(sha,rows,old)
+    delta=changes(old.get("hashes",{}),manifest(rows))
+    changed=set(delta["new"]+delta["modified"])
+    if old.get("manual_seed"): changed.update(a["id"] for a in rows)
+    warning_map={k:v for k,v in old.get("source_access_warnings",{}).items() if k not in changed and k not in delta["deleted"]}
+    candidates={a["id"]:[s["url"] for s in a.get("sources",[]) if isinstance(s,dict) and isinstance(s.get("url"),str) and s["url"].startswith(("http://","https://"))] for a in rows if a["id"] in changed}
+    urls=sorted({u for v in candidates.values() for u in v})
+    with ThreadPoolExecutor(max_workers=12) as pool: outcomes=dict(zip(urls,pool.map(probe,urls)))
+    for i,links in candidates.items():
+        findings=[outcomes[u] for u in links if outcomes[u]]
+        if findings: warning_map[i]=findings
+    content=snapshot(sha,rows,old,warning_map)
     if len(content.encode("utf-16-le"))//2>900000: raise RuntimeError("Snapshot exceeds document size safety margin")
     git("fetch","origin","main")
     if json.loads(git("show","origin/main:status/deploy-state.json"))["commit_sha"]!=sha: raise RuntimeError("Deployment changed during sync; retry on next run")
