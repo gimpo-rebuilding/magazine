@@ -32,7 +32,11 @@
         "노동보호",
         "입법"
       ],
-      "priority": 80
+      "priority": 80,
+      "image": "assets/images/infographics/20261211-kim-juyeong-ai-labor-bill.svg",
+      "imageAlt": "AI 전환 근로자 보호 법안의 고용조정 신고, 전환지원기금, 과도한 감시 금지 개념도",
+      "imageCaption": "김포매거진 제작 | 의안 2223676 주요 내용",
+      "thumbnailType": "infographic"
     },
     {
       "id": "20261210-chief-justice-impeachment-passed",
