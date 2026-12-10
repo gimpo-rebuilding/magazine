@@ -2,6 +2,35 @@
   "updated": "2026-12-11",
   "articles": [
     {
+      "id": "20261211-gimpo-flag-ordinance",
+      "title": "김포시 국기 게양일 지정 및 국기 선양 조례안 가결",
+      "category": "administration",
+      "date": "2026-12-11",
+      "type": "뉴스",
+      "priority": 72,
+      "summary": "박세진 의원 발의 조례안이 가결돼 국기 게양일 지정과 국기 관리·교육 사업의 근거가 마련됐다.",
+      "body": [
+        "김포시의회는 12월 10일 박세진 의원이 발의한 김포시 국기 게양일 지정 및 국기 선양에 관한 조례안을 가결했다.",
+        "조례안은 시민의 날 등을 국기 게양일로 지정할 근거와 국기 지급·관리, 관련 교육과 홍보 사업에 관한 기준을 마련한다. 국기 게양은 자율을 원칙으로 한다.",
+        "마을회관과 경로당 등에서 훼손된 국기를 관리하는 문제도 조례 발의의 배경이다."
+      ],
+      "sources": [
+        {
+          "label": "김포시의회 | 박세진 의원 발의 조례안 가결",
+          "url": "https://www.gimpocouncil.go.kr/cnts/bbs/boardView.php?bbsCd=cns&bbsSn=749208&bbsSubCd=cns02"
+        }
+      ],
+      "tags": [
+        "국기",
+        "조례",
+        "박세진"
+      ],
+      "image": "assets/images/infographics/20261211-gimpo-flag-ordinance.svg",
+      "imageAlt": "박세진 의원 발의 조례안이 가결돼 국기 게양일 지정과 국기 관리·교육 사업의 근거가 마련됐다.",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261211-gimpo-slow-learners-ordinance",
       "title": "김포시 느린학습자 평생교육 지원 조례안 가결",
       "category": "administration",
