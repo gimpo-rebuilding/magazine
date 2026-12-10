@@ -2,6 +2,35 @@
   "updated": "2026-12-11",
   "articles": [
     {
+      "id": "20261211-gimpo-fourth-supplementary-budget",
+      "title": "김포시 제4회 추경안 123억 원 증액…도시철도·복지 등 반영",
+      "category": "administration",
+      "priority": 84,
+      "summary": "김포시가 2조 428억 3,895만 8천 원 규모의 제4회 추경안을 제출했다. 시의회 심사를 거쳐 처리될 예정이다.",
+      "body": [
+        "김포시는 12월 10일 시의회 본회의에서 2026년도 제4회 추가경정예산안을 설명했다. 총예산 규모는 기정예산보다 123억 1,786만 7천 원 늘어난 2조 428억 3,895만 8천 원이다.",
+        "일반회계는 141억 3,437만 8천 원 증액하고 특별회계는 18억 1,651만 1천 원 감액하는 내용이다. 도시철도 증차와 복지사업, 재해 예방 사업 등 시민 생활 관련 사업에 재원을 반영했다.",
+        "도시철도 증차 재원 확보를 위해 내부 유보금과 일반·재해재난목적예비비 등 26억 2,948만 원을 감액하는 방안도 담겼다. 11일 상임위원회 심사를 시작해 15일 예산결산특별위원회, 16일 본회의 처리가 예정돼 있으며 아직 확정된 예산은 아니다."
+      ],
+      "sources": [
+        {
+          "label": "김포시의회 | 제272회 제2차 본회의 회의록",
+          "url": "https://www.gimpocouncil.go.kr/cnts/mnt/mntsViewer.php?schSn=3632"
+        }
+      ],
+      "tags": [
+        "김포시",
+        "추경",
+        "도시철도"
+      ],
+      "date": "2026-12-11",
+      "type": "뉴스",
+      "image": "assets/images/infographics/20261211-gimpo-fourth-supplementary-budget.svg",
+      "imageAlt": "김포시가 2조 428억 3,895만 8천 원 규모의 제4회 추경안을 제출했다. 시의회 심사를 거쳐 처리될 예정이다.",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261211-gimpo-main-budget",
       "title": "김포시의회, 2027년도 본예산 수정 가결",
       "category": "administration",
