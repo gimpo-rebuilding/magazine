@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
   pages: write
   id-token: write
 
@@ -103,11 +104,38 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: "_site"
+          name: github-pages-${{ github.run_attempt }}
+
+      - name: Confirm uploaded artifact is visible to Actions API
+        if: steps.sync_push.outputs.should_deploy == 'true' && inputs.dry_run != true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 12); do
+            if DATA=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100"); then
+              COUNT=$(jq --arg name "$ARTIFACT_NAME" '[.artifacts[] | select(.name == $name and .expired == false)] | length' <<< "$DATA")
+              if [ "$COUNT" = 1 ]; then
+                echo "Exactly one current-attempt Pages artifact visible."
+                exit 0
+              fi
+              if [ "$COUNT" -gt 1 ]; then
+                echo "::error::Duplicate current-attempt Pages artifacts"
+                exit 1
+              fi
+            fi
+            sleep 5
+          done
+          echo "::error::Pages artifact was not visible within bounded verification window"
+          exit 1
 
       - name: Deploy to GitHub Pages
         id: deployment
         if: steps.sync_push.outputs.should_deploy == 'true' && inputs.dry_run != true
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
 
       # 수동 변경 포함 모든 배포에 대해 공개 핵심 파일 SHA-256 일치 검증
       - name: Verify live public site (manual & auto)
