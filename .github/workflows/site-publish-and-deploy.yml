@@ -77,6 +77,13 @@ jobs:
           echo "should_deploy=$SHOULD_DEPLOY" >> "$GITHUB_OUTPUT"
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
+      - name: Deterministic audit gate before Pages deployment
+        if: steps.sync_push.outputs.should_deploy == 'true' && inputs.dry_run != true
+        run: |
+          python3 scripts/test_audit_gate.py
+          git show 326d62ad1da1e39d48edf234bce3f6eaf95af23e:content/articles.json > /tmp/audit-baseline.json
+          python3 scripts/audit_gate.py --root . --baseline /tmp/audit-baseline.json --probe-urls --report /tmp/audit-gate.json
+
       # F30: 실제 배포 대상 _site 빌드 시점의 사이트 지문을 /tmp/deployed_site_fp.txt에 고정
       - name: Build public _site directory and capture fingerprint
         id: build_site
