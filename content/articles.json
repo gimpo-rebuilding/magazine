@@ -2,6 +2,35 @@
   "updated": "2026-12-11",
   "articles": [
     {
+      "id": "20261211-modam-library-winter-reading",
+      "title": "모담도서관 겨울 독서교실, 15일부터 접수",
+      "category": "culture",
+      "date": "2026-12-11",
+      "type": "뉴스",
+      "priority": 70,
+      "summary": "2027년 1월 12~15일 초등학교 4~6학년 24명을 대상으로 그림책 독서교실을 운영한다.",
+      "body": [
+        "김포시 모담도서관은 2027년 1월 12일부터 15일까지 초등학교 4~6학년을 대상으로 겨울 독서교실을 운영한다. 모집 인원은 24명이며 수업은 오전 10시부터 11시 30분까지 진행된다.",
+        "참가 어린이들은 미야자와 겐지의 그림책을 읽고 이야기를 나누는 독서 활동에 참여한다.",
+        "신청은 12월 15일 오전 10시부터 도서관 누리집 문화행사 신청 메뉴에서 가능하다. 문의는 모담도서관 031-5186-3954로 하면 된다."
+      ],
+      "sources": [
+        {
+          "label": "김포뉴스 | 모담도서관 겨울 독서교실",
+          "url": "https://gimponews.com/news/gimpo-modam-library-winter-reading-class/"
+        }
+      ],
+      "tags": [
+        "모담도서관",
+        "독서교실",
+        "겨울방학"
+      ],
+      "image": "assets/images/infographics/20261211-modam-library-winter-reading.svg",
+      "imageAlt": "2027년 1월 12~15일 초등학교 4~6학년 24명을 대상으로 그림책 독서교실을 운영한다.",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261211-gimpo-flag-ordinance",
       "title": "김포시 국기 게양일 지정 및 국기 선양 조례안 가결",
       "category": "administration",
