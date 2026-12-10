@@ -22,8 +22,8 @@ def snapshot(sha,rows,old,source_warnings=None,structural_warnings=None):
     changed_ids=set(meta["changes"]["new"]+meta["changes"]["modified"])
     ordered=[a for a in rows if a["id"] in changed_ids]+[a for a in rows if a["id"] not in changed_ids]
     lines.append("신규·수정 기사 전문 우선 배치 (각 기사 한 번만 수록)")
-    for a in ordered:
-        if a["id"] not in changed_ids and (a is ordered[0] or ordered[ordered.index(a)-1]["id"] in changed_ids):
+    for i,a in enumerate(ordered):
+        if a["id"] not in changed_ids and (i==0 or ordered[i-1]["id"] in changed_ids):
             lines.append("기존 미변경 기사 전문")
         lines.extend(["","="*40,a["id"]+" | "+a["title"],"기사 전문 및 전체 메타데이터",json.dumps(a,ensure_ascii=False,indent=2)])
     lines.extend(["","AUDIT_STATE "+json.dumps(meta,ensure_ascii=False,separators=(",",":"))])
@@ -78,8 +78,8 @@ def main():
     if end>1: req.append({"deleteContentRange":{"range":{"startIndex":1,"endIndex":end}}})
     req.append({"insertText":{"location":{"index":1},"text":content.rstrip("\n")}})
     api.documents().batchUpdate(documentId=doc_id,body={"writeControl":{"requiredRevisionId":doc["revisionId"]},"requests":req}).execute()
-    check=api.documents().get(documentId=doc_id).execute()
-    check_text="".join(e.get("textRun",{}).get("content","") for p in check["body"]["content"] for e in p.get("paragraph",{}).get("elements",[]))
+    readback=api.documents().get(documentId=doc_id).execute()
+    check_text="".join(e.get("textRun",{}).get("content","") for p in readback["body"]["content"] for e in p.get("paragraph",{}).get("elements",[]))
     if check_text.rstrip("\n")!=content.rstrip("\n"): raise RuntimeError("Audit snapshot readback mismatch")
     print(f"Synchronized and verified {sha}, {len(rows)} articles")
 if __name__=="__main__": main()
