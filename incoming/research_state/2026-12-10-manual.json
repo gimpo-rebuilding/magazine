@@ -1,0 +1,61 @@
+{
+  "schema_version": "pilot-1",
+  "manual": true,
+  "state_status": "COLLECTING",
+  "shards": [
+    {
+      "shard_id": "L1",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "L2",
+      "status": "IN_PROGRESS"
+    },
+    {
+      "shard_id": "L3",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "L4",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "P1",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "P2",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "P3",
+      "status": "PENDING"
+    },
+    {
+      "shard_id": "P4",
+      "status": "PENDING"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "20261210-gimpo-budget",
+      "shard_id": "L2",
+      "title": "2027년도 본예산 수정 가결",
+      "source_urls": [
+        "https://www.gimpodaily.com/news/articleView.html?idxno=37199",
+        "https://www.gimpocouncil.go.kr/cnts/mnt/mntsViewer.php?schSn=3630"
+      ],
+      "dedup_result": "PENDING"
+    },
+    {
+      "candidate_id": "20261210-slow-learners",
+      "shard_id": "L2",
+      "title": "느린학습자 평생교육 지원 조례 가결",
+      "source_urls": [
+        "https://www.asn24.com/news/articleView.html?idxno=600272",
+        "https://www.viva100.com/article/20261210500789"
+      ],
+      "dedup_result": "PENDING"
+    }
+  ]
+}
