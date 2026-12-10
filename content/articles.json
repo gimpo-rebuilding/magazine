@@ -2,6 +2,39 @@
   "updated": "2026-12-11",
   "articles": [
     {
+      "id": "20261211-gimpo-main-budget",
+      "title": "김포시의회, 2027년도 본예산 수정 가결",
+      "category": "administration",
+      "priority": 85,
+      "summary": "시의회가 1조 8,482억 원 규모로 제출된 내년도 본예산안에서 일반회계 세출 1억 113만 3천 원을 감액해 수정 가결했다.",
+      "body": [
+        "김포시의회는 12월 10일 제272회 정례회 제2차 본회의에서 2027년도 본예산안을 수정 가결했다. 시가 제출한 예산안은 약 1조 8,482억 원으로 전년도 본예산보다 747억 원(4.21%) 증가한 규모다.",
+        "시의회는 사업별 필요성과 시급성, 재정 운용의 효율성을 검토해 일반회계 세출예산에서 1억 113만 3천 원을 감액했다. 2027년도 기금운용계획안은 원안 가결했다.",
+        "예산결산특별위원회는 장기 지연 사업의 투자계획 정비와 산하기관 회계 내부통제 강화를 주문했다. 제출 예산 규모와 수정 의결 내역은 구분해 볼 필요가 있다."
+      ],
+      "sources": [
+        {
+          "label": "김포시의회 | 제272회 정례회 제2차 본회의 보도자료",
+          "url": "https://www.gimpocouncil.go.kr/cnts/bbs/boardView.php?bbsCd=cns&bbsSn=749207&bbsSubCd=cns02"
+        },
+        {
+          "label": "김포시의회 | 본회의 회의록",
+          "url": "https://www.gimpocouncil.go.kr/cnts/mnt/mntsViewer.php?schSn=3632"
+        }
+      ],
+      "tags": [
+        "김포시의회",
+        "본예산",
+        "2027년"
+      ],
+      "date": "2026-12-11",
+      "type": "뉴스",
+      "image": "assets/images/infographics/20261211-gimpo-main-budget.svg",
+      "imageAlt": "시의회가 1조 8,482억 원 규모로 제출된 내년도 본예산안에서 일반회계 세출 1억 113만 3천 원을 감액해 수정 가결했다.",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261211-chungnam-baek-jinsuk-interview",
       "title": "백진숙 조국혁신당 충남도당위원장 \"불평등 해소·사회권 강화로 수권 지역정당 만들 것\"",
       "category": "party",
