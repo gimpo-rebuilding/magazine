@@ -1,0 +1,73 @@
+name: Audit Sheets integration test
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/audit-sheets-integration.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: magazine-audit-sheets-test
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install google-api-python-client google-auth
+      - name: Live Sheets API integration (test rows only)
+        env:
+          AUDIT_GOOGLE_CREDENTIALS: ${{ secrets.AUDIT_GOOGLE_CREDENTIALS }}
+          AUDIT_SHEET_ID: '1havFkA756Y9_p9qdjElTU93B-sX3EWjKPno2kewi4W8'
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import os,json
+          from datetime import datetime,timezone,timedelta
+          from google.oauth2 import service_account
+          from googleapiclient.discovery import build
+          from audit_findings import apply_transition
+          creds=service_account.Credentials.from_service_account_info(json.loads(os.environ["AUDIT_GOOGLE_CREDENTIALS"]),scopes=["https://www.googleapis.com/auth/spreadsheets"])
+          api=build("sheets","v4",credentials=creds,cache_discovery=False).spreadsheets()
+          sid=os.environ["AUDIT_SHEET_ID"]
+          fid="TEST-API-"+os.environ["GITHUB_RUN_ID"]+"-"+os.environ["GITHUB_RUN_ATTEMPT"]
+          sha="7535cabb12b189e48f6863ac399f04d4eb48026c"
+          def read(r):
+              return api.values().get(spreadsheetId=sid,range=r).execute().get("values",[])
+          def append(tab,row):
+              api.values().append(spreadsheetId=sid,range=tab+"!A1",valueInputOption="RAW",insertDataOption="INSERT_ROWS",body={"values":[row]}).execute()
+          def row():
+              matches=[r for r in read("Findings!A2:J") if r and r[0]==fid]
+              assert len(matches)==1
+              return matches[0]
+          def logs():
+              return [r for r in read("Change_Log!A2:I") if len(r)>1 and r[1]==fid]
+          assert not any(r and r[0]==fid for r in read("Findings!A2:J"))
+          append("Findings",[fid,"20261210-line5-extra-stations",sha,"MEDIUM","TEST ONLY: live API integration; not an audit finding","ChatGPT test fixture","State and log readback","OPEN","",""])
+          assert row()[7]=="OPEN" and not logs()
+          print("PASS live fixture OPEN",fid,flush=True)
+          for actor,status,err in [("ChatGPT","INVALID",ValueError),("ChatGPT","CLOSED",PermissionError)]:
+              before=row(); history=logs()
+              try: apply_transition(api,sid,fid,actor,status,"TEST rejected transition",test=True)
+              except err as e: print("PASS rejected before write",status,type(e).__name__,str(e),flush=True)
+              else: raise AssertionError("Invalid transition accepted")
+              assert row()==before and logs()==history
+          for status in ["IN_PROGRESS","RESOLVED"]:
+              cid=apply_transition(api,sid,fid,"ChatGPT",status,"TEST ONLY: live API integration",corrected_sha=sha if status=="RESOLVED" else "",test=True)
+              assert row()[7]==status and any(r[0]==cid for r in logs())
+              print("PASS live status and log readback",status,cid,flush=True)
+          before=row(); history=logs()
+          try: apply_transition(api,sid,fid,"ChatGPT","CLOSED","TEST reject self-close",test=True)
+          except PermissionError as e: print("PASS self-close blocked",str(e),flush=True)
+          else: raise AssertionError("Self-close accepted")
+          assert row()==before and logs()==history and len(history)==2
+          stamp=datetime.now(timezone(timedelta(hours=9))).isoformat()
+          rid="SELF-"+fid
+          url="https://github.com/"+os.environ["GITHUB_REPOSITORY"]+"/actions/runs/"+os.environ["GITHUB_RUN_ID"]
+          append("Audit_Runs",[rid,"ChatGPT self-test",stamp,sha,"0","0","SELF_TEST_PASS",url,"Live Sheets API test only; independent closure pending"])
+          assert len([r for r in read("Audit_Runs!A2:I") if r and r[0]==rid])==1
+          print("PASS Audit_Runs readback",rid,flush=True)
+          print("LIVE_SHEETS_INTEGRATION_PASS; fixture remains RESOLVED for Gemini independent closure",fid,flush=True)
+          PY
