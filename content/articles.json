@@ -2,6 +2,35 @@
   "updated": "2026-12-11",
   "articles": [
     {
+      "id": "20261211-gimpo-slow-learners-ordinance",
+      "title": "김포시 느린학습자 평생교육 지원 조례안 가결",
+      "category": "administration",
+      "date": "2026-12-11",
+      "type": "뉴스",
+      "priority": 75,
+      "summary": "정영혜 의원이 발의한 조례안이 가결돼 느린학습자 평생교육 지원의 제도적 근거가 마련됐다.",
+      "body": [
+        "김포시의회는 12월 10일 제272회 정례회 제2차 본회의에서 정영혜 의원이 발의한 김포시 느린학습자 평생교육 지원 조례안을 가결했다.",
+        "조례안은 학령기 이후 교육 지원을 받기 어려운 느린학습자의 자립과 사회참여를 돕기 위한 제도적 기반을 마련하는 데 목적이 있다. 평생교육 지원계획과 재정지원, 관련 기관 간 협력에 관한 근거를 담았다.",
+        "구체적인 교육 프로그램과 사업 예산은 향후 집행 과정에서 정해질 사항이다."
+      ],
+      "sources": [
+        {
+          "label": "김포시의회 | 정영혜 의원 발의 조례안 가결",
+          "url": "https://www.gimpocouncil.go.kr/cnts/bbs/boardView.php?bbsCd=cns&bbsSn=749209&bbsSubCd=cns02"
+        }
+      ],
+      "tags": [
+        "느린학습자",
+        "평생교육",
+        "정영혜"
+      ],
+      "image": "assets/images/infographics/20261211-gimpo-slow-learners-ordinance.svg",
+      "imageAlt": "정영혜 의원이 발의한 조례안이 가결돼 느린학습자 평생교육 지원의 제도적 근거가 마련됐다.",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261211-gimpo-ara-council-questions",
       "title": "김포아라 공공주택지구 교통대책·개발 대응 시정질문",
       "category": "administration",
