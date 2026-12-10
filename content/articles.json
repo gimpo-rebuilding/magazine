@@ -2,6 +2,39 @@
   "updated": "2026-12-11",
   "articles": [
     {
+      "id": "20261211-gimpo-ara-council-questions",
+      "title": "김포아라 공공주택지구 교통대책·개발 대응 시정질문",
+      "category": "administration",
+      "priority": 83,
+      "summary": "김현주·김재상 의원이 김포아라지구 추진 경위와 교통대책, 김포시 대응을 질의했다.",
+      "body": [
+        "김포시의회 김현주·김재상 의원은 12월 10일 본회의에서 김포아라 공공주택지구 개발과 관련한 시의 대응을 점검했다. 김현주 의원은 광역교통대책, 자족시설과 기반시설 확보, 기존 주민의 재산권 및 관내 택지개발사업의 종합적인 조율 문제를 질의했다.",
+        "김재상 의원은 공공주택지구 조성에 대한 김포시의 입장과 대응 현황을 물었다. 건설폐기물 처리시설 이전 경위, 평화경제특구 선정 전략과 김포FC 쇄신 방안도 함께 점검했다.",
+        "이기형 시장은 교통대책 없는 개발에 반대한다는 입장을 밝히고 5호선 입주 전 완공과 추가 역사 검토, 양촌·향산대교 등 도로망 개선을 정부에 요구하고 있다고 설명했다. 골드라인은 2027년 3월까지 차량 5편성을 추가해 배차 간격을 2분 10초로 단축할 계획이라고 밝혔다. 이는 시의 요구 및 추진 계획이다."
+      ],
+      "sources": [
+        {
+          "label": "김포시의회 | 제2차 본회의 회의록",
+          "url": "https://www.gimpocouncil.go.kr/cnts/mnt/mntsViewer.php?schSn=3632"
+        },
+        {
+          "label": "김포시의회 | 본회의 보도자료",
+          "url": "https://www.gimpocouncil.go.kr/cnts/bbs/boardView.php?bbsCd=cns&bbsSn=749207&bbsSubCd=cns02"
+        }
+      ],
+      "tags": [
+        "김포아라지구",
+        "시정질문",
+        "광역교통"
+      ],
+      "date": "2026-12-11",
+      "type": "뉴스",
+      "image": "assets/images/infographics/20261211-gimpo-ara-council-questions.svg",
+      "imageAlt": "김현주·김재상 의원이 김포아라지구 추진 경위와 교통대책, 김포시 대응을 질의했다.",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261211-gimpo-fourth-supplementary-budget",
       "title": "김포시 제4회 추경안 123억 원 증액…도시철도·복지 등 반영",
       "category": "administration",
