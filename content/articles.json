@@ -1,6 +1,175 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "articles": [
+    {
+      "id": "20261210-line5-extra-stations",
+      "title": "김포, 5호선 연장 4개 추가역 건의…기본계획 단계서 검토",
+      "category": "news",
+      "priority": 106,
+      "date": "2026-12-10",
+      "type": "뉴스",
+      "summary": "12월 3일 이기형 김포시장과 김주영·박상혁 국회의원이 홍지선 국토교통부 장관에게 서울지하철 5호선 김포·검단 연장 구간의 추가역 설치를 건의했다고 10일 기호일보가 보도했다.",
+      "body": [
+        "12월 3일 이기형 김포시장과 김주영·박상혁 국회의원이 홍지선 국토교통부 장관에게 서울지하철 5호선 김포·검단 연장 구간의 추가역 설치를 건의했다고 10일 기호일보가 보도했다.",
+        "건의 대상은 풍무2역, 김포경찰서역, 통진역, 김포아라지구 신규역 등 네 곳이다. 추가역 요구를 둘러싼 김포와 인천의 협의가 기본계획 단계에서 다시 쟁점이 되고 있다.",
+        "대도시권광역교통위원회는 추가역 및 세부 노선을 기본계획 수립 과정에서 검토한다는 입장이다. 네 역은 확정된 정거장이 아니라 김포시의 건의 사항이다."
+      ],
+      "sources": [
+        {
+          "label": "기호일보 12월 10일자 1면",
+          "url": "https://www.kihoilbo.co.kr/pdf/php/check.php?category=&d=10&m=12&page=01&y=2026#page=1"
+        }
+      ],
+      "image": "assets/images/infographics/20261210-line5-extra-stations.svg",
+      "imageAlt": "추가역 건의 4곳 · 확정 아님",
+      "imageCaption": "김포매거진 제작 인포그래픽",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261210-gimpo-council-ethics-advisory",
+      "title": "김포시의회, 의원 행동강령 자문위원 7명 위촉",
+      "category": "administration",
+      "priority": 103,
+      "date": "2026-12-10",
+      "type": "뉴스",
+      "summary": "김포시의회는 9일 브리핑룸에서 민간 전문가 일곱 명을 의원 행동강령운영 자문위원으로 위촉했다. 기존 위원 임기 만료에 따른 재구성이다.",
+      "body": [
+        "김포시의회는 9일 브리핑룸에서 민간 전문가 일곱 명을 의원 행동강령운영 자문위원으로 위촉했다. 기존 위원 임기 만료에 따른 재구성이다.",
+        "새 위원들의 임기는 2029년 12월 8일까지다. 행동강령 위반 신고의 접수·조사·처리 및 의원의 국내외 활동 승인 등에 관해 자문한다.",
+        "시의회는 의회사무국의 행동강령 준수 자체점검 결과도 위원회가 검토할 예정이라고 밝혔다. 김계순 의장은 청렴하고 책임 있는 의회 운영을 강조했다."
+      ],
+      "sources": [
+        {
+          "label": "김포시의회",
+          "url": "https://www.gimpocouncil.go.kr/cnts/bbs/boardView.php?bbsCd=cns&bbsSn=749201&bbsSubCd=cns02"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://nwww.newsis.com/view/NISX20261209_0003902533"
+        }
+      ],
+      "image": "assets/images/infographics/20261210-gimpo-council-ethics-advisory.svg",
+      "imageAlt": "민간 전문가 7명 · 임기 3년",
+      "imageCaption": "김포매거진 제작 인포그래픽",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261210-disabled-parents-congress",
+      "title": "김포 장애인부모회, 제4회 부모대회…가족지원사업 성과 공유",
+      "category": "news",
+      "priority": 102,
+      "date": "2026-12-10",
+      "type": "뉴스",
+      "summary": "한국장애인부모회 김포시지부가 9일 김포아트홀 전시실에서 제4회 부모대회를 열었다. 장애인 가족과 단체 관계자, 자원봉사자 등 약 200명이 참여했다.",
+      "body": [
+        "한국장애인부모회 김포시지부가 9일 김포아트홀 전시실에서 제4회 부모대회를 열었다. 장애인 가족과 단체 관계자, 자원봉사자 등 약 200명이 참여했다.",
+        "발달장애인 자조모임 태권도팀 공연과 기념식, 부모자조모임 작품 관람이 진행됐다. 올해 지부는 태권도, 수영, 부모 집단심리치료, 자조모임 등 아홉 가지 가족지원 프로그램을 운영했다.",
+        "전시에는 보석십자수, 그림, 뜨개 작품 등 부모들이 직접 제작한 공예·미술 작품이 소개됐다. 강소영 지부장은 장애인 자녀의 존엄한 삶과 부모가 안심할 수 있는 사회적 지원의 필요성을 강조했다.",
+        "이기형 시장은 장애인 가족의 의견을 듣고 복지정책 발전에 힘쓰겠다고 밝혔다. 시는 가족지원사업과 가족휴식지원사업을 지원하고 있다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 보도자료",
+          "url": "https://m1.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040295"
+        },
+        {
+          "label": "중부데일리",
+          "url": "https://www.joongboodaily.com/news/articleView.html?idxno=33207"
+        }
+      ],
+      "image": "assets/images/infographics/20261210-disabled-parents-congress.svg",
+      "imageAlt": "가족지원 프로그램 9개 · 참석 약 200명",
+      "imageCaption": "김포매거진 제작 인포그래픽",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261210-care-package-bill",
+      "title": "혁신당, 돌봄기본법·돌봄청·돌봄기금 추진",
+      "category": "party",
+      "priority": 104,
+      "date": "2026-12-10",
+      "type": "뉴스",
+      "summary": "조국혁신당 김준형 원내대표는 8일 제169차 의원총회에서 돌봄의 국가 책임을 강화하는 입법 구상을 밝혔다.",
+      "body": [
+        "조국혁신당 김준형 원내대표는 8일 제169차 의원총회에서 돌봄의 국가 책임을 강화하는 입법 구상을 밝혔다.",
+        "김 원내대표는 2025년 인구주택총조사를 인용해 건강상 돌봄이 필요한 국민 약 173만 명 가운데 18만 명이 필요한 돌봄을 받지 못하며, 무급으로 가족을 돌보는 국민은 277만 명이라고 설명했다.",
+        "그는 연간 사적 간병비가 10조 원을 넘는다는 추정도 제시하며 돌봄기본법과 돌봄청 신설, 돌봄기금 설치를 포함한 입법을 추진하겠다고 밝혔다. 이는 입법 추진 발표이며 법안 통과나 시행을 뜻하지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "KSW뉴스",
+          "url": "https://www.ksw-news.com/news/articleView.html?idxno=3073803"
+        }
+      ],
+      "image": "assets/images/infographics/20261210-care-package-bill.svg",
+      "imageAlt": "김준형 원내대표가 제시한 돌봄 필요·미충족·무급 가족돌봄 인원",
+      "imageCaption": "김포매거진 제작 인포그래픽",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261210-jeju-hail-support",
+      "title": "혁신당, 제주 우박 피해 특별재난지역 선포 촉구",
+      "category": "party",
+      "priority": 103,
+      "date": "2026-12-10",
+      "type": "뉴스",
+      "summary": "신장식 조국혁신당 대표는 9일 서귀포시 우박 피해 농가를 방문한 뒤 제주도의회 도민카페에서 특별재난지역 선포를 요구했다.",
+      "body": [
+        "신장식 조국혁신당 대표는 9일 서귀포시 우박 피해 농가를 방문한 뒤 제주도의회 도민카페에서 특별재난지역 선포를 요구했다.",
+        "신 대표는 제주도의 신속한 피해조사와 정부의 선포 절차 추진을 요구하면서, 선포 여부와 별개로 가능한 지원부터 집행해야 한다고 밝혔다. 농가 소득 손실과 보험 미가입·보장 제외 피해, 차량과 주택 피해도 지원 대상에 포함할 것을 촉구했다.",
+        "같은 날 행정안전부는 제주·경남·전남광주 지역의 응급 복구를 위해 특별교부세 총 10억 원을 지원한다고 밝혔다. 농림축산식품부의 7일까지 집계에서 제주 농작물 피해 면적은 5,740헥타르였다.",
+        "신 대표는 농업재해보상법 제정 필요성도 제기했다. 특별재난지역 선포 요구는 정부의 지정 확정과 구별된다."
+      ],
+      "sources": [
+        {
+          "label": "연합뉴스 | 기자회견",
+          "url": "https://www.yna.co.kr/view/AKR20261209108400056"
+        },
+        {
+          "label": "연합뉴스 | 긴급 지원",
+          "url": "https://www.yna.co.kr/view/AKR20261209114900530"
+        }
+      ],
+      "image": "assets/images/infographics/20261210-jeju-hail-support.svg",
+      "imageAlt": "제주 농작물 피해 면적 / 3개 지역 긴급지원 총액",
+      "imageCaption": "김포매거진 제작 인포그래픽",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261210-hwang-unha-report-meeting",
+      "title": "황운하 의원, 10일 대전서 의정보고회…조국 원장 특별강연 예정",
+      "category": "party",
+      "priority": 101,
+      "date": "2026-12-10",
+      "type": "뉴스",
+      "summary": "황운하 조국혁신당 의원은 10일 오후 7시 대전 중구 BMK웨딩홀 3층에서 의정보고회를 개최할 예정이다.",
+      "body": [
+        "황운하 조국혁신당 의원은 10일 오후 7시 대전 중구 BMK웨딩홀 3층에서 의정보고회를 개최할 예정이다.",
+        "의원실 안내에 따르면 지난 6년간의 입법 및 지역사업 추진 경과와 중구 발전 구상을 설명한다. 서대전역 KTX 증편, 충청권 광역철도와 복합환승센터 등이 보고 대상이다.",
+        "의원실은 충청권 광역철도 1단계 사업 예산이 10억 원에서 110억 원으로 늘었으며 2027년도 중구 주요 사업 일곱 건에 약 2,400억 원의 국비가 반영됐다고 밝혔다.",
+        "의정보고회에 이어 조국 혁신정책연구원장이 민생·복지 정책을 주제로 특별강연을 할 예정이다. 행사는 개최 전 공개 일정에 따른 것이다."
+      ],
+      "sources": [
+        {
+          "label": "뉴스홈",
+          "url": "https://www.news-home.co.kr/news/articleView.html?idxno=81728"
+        },
+        {
+          "label": "KMS뉴스",
+          "url": "https://www.kmsnews.co.kr/news/articleView.html?idxno=31044"
+        }
+      ],
+      "image": "assets/images/infographics/20261210-hwang-unha-report-meeting.svg",
+      "imageAlt": "충청권 광역철도 1단계 예산 · 의원실 발표",
+      "imageCaption": "김포매거진 제작 인포그래픽",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
     {
       "id": "20261210-kim-han-impeachment-debate",
       "title": "김형연 vs 한동훈, 조희대 탄핵 놓고 11일 TV 공개토론",
