@@ -1,5 +1,5 @@
 """Deterministic pre-deployment checks. Network failures are warnings only."""
-import argparse, json, re, sys, urllib.request, urllib.parse
+import argparse, datetime, json, re, sys, urllib.request, urllib.parse
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from xml.etree import ElementTree
@@ -17,8 +17,11 @@ def check(root, baseline=None):
         if a.get("category") not in cats: errors.append(f"{i}: invalid category")
         for k in ("title","summary","type"):
             if not isinstance(a.get(k),str) or not a[k].strip(): errors.append(f"{i}: invalid {k}")
-        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",str(a.get("date",""))): errors.append(f"{i}: invalid date")
-        if type(a.get("priority")) is not int: errors.append(f"{i}: invalid priority")
+        try:
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",str(a.get("date",""))): raise ValueError()
+            datetime.date.fromisoformat(a["date"])
+        except (ValueError,TypeError,KeyError): errors.append(f"{i}: invalid date")
+        if type(a.get("priority")) is not int or not 1<=a["priority"]<=200: errors.append(f"{i}: invalid priority")
         body=a.get("body")
         if not isinstance(body,list) or not body or any(not isinstance(p,str) or not p.strip() for p in body): errors.append(f"{i}: invalid body")
         sources=a.get("sources")
@@ -34,13 +37,17 @@ def check(root, baseline=None):
         if not images[0]:
             if baseline is not None and i not in baseline: errors.append(f"{i}: new article missing image")
             else: warnings.append(f"{i}: existing article missing image")
-        if isinstance(a.get("summary"),str) and len(a["summary"])>500: warnings.append(f"{i}: summary exceeds 500 characters")
+        if isinstance(a.get("summary"),str) and len(a["summary"])>500: errors.append(f"{i}: summary exceeds 500 characters")
         for image in filter(None,images):
             if not isinstance(image,str): errors.append(f"{i}: invalid image path"); continue
             if image.startswith(("http://","https://")): warnings.append(f"{i}: external image cannot be validated locally"); continue
             p=(root/image.lstrip("/")).resolve()
             if not p.is_relative_to(root.resolve()) or not p.is_file() or p.stat().st_size==0: errors.append(f"{i}: missing/empty image {image}"); continue
-            if p.suffix.lower()==".svg":
+            head=p.open("rb").read(16)
+            ext=p.suffix.lower()
+            if (ext==".png" and not head.startswith(b"\x89PNG\r\n\x1a\n")) or (ext in (".jpg",".jpeg") and not head.startswith(b"\xff\xd8\xff")) or (ext==".webp" and not (head.startswith(b"RIFF") and head[8:12]==b"WEBP")):
+                errors.append(f"{i}: image format mismatch {image}")
+            if ext==".svg":
                 try: ElementTree.parse(p)
                 except ElementTree.ParseError: errors.append(f"{i}: invalid SVG {image}")
     return errors,warnings,urls
