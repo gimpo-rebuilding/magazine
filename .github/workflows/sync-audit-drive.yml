@@ -1,0 +1,48 @@
+name: Sync audit reference to Drive
+on:
+  workflow_run:
+    workflows: ["Site Publish & Deploy (Unified)"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        type: boolean
+        default: true
+  schedule:
+    - cron: '25 * * * *'
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: magazine-audit-drive
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build snapshot locally
+        run: python scripts/sync_audit_drive.py --dry-run
+      - name: Sync verified deployment to Google Docs
+        if: github.event_name != 'workflow_dispatch' || inputs.dry_run != true
+        env:
+          AUDIT_GOOGLE_CREDENTIALS: ${{ secrets.AUDIT_GOOGLE_CREDENTIALS }}
+          AUDIT_DOC_ID: '1X7jBt0AR0oskF5zsztY9fm1rsTHfufmCNo7h4EtBX8I'
+        run: |
+          test -n "$AUDIT_GOOGLE_CREDENTIALS" || { echo "::error::Audit service account secret missing"; exit 1; }
+          python -m pip install google-api-python-client google-auth
+          python scripts/sync_audit_drive.py
+      - name: Report isolated sync failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment 10 --body "Audit Drive sync failed: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }} (publication is independent)." 
