@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "slot": "2026-12-11T18",
+  "status": "failed",
+  "failure_code": "SCOPE_INCOMPLETE",
+  "scope_checks": {
+    "gimpo_local": {
+      "result": "incomplete",
+      "checked_count": 8,
+      "note": "신규 후보 5(신협 협약 https://newsmeter.co.kr/article/1003627 등), 기존 의제 3(본예산·아라·애기봉). 채택 0. 도의회·갑을 의원 원문 및 이월 후보 검증 미완료. QA-00 미통과."
+    },
+    "rebuilding_party_national": {
+      "result": "incomplete",
+      "checked_count": 2,
+      "note": "토론 예정·탄핵 발의 기존 2의제 확인. 토론 결과 미해결 https://www.yna.co.kr/view/AKR20261209182800001 ; 중앙당·개별 의원·시도당 원문 전수 미완료. 채택 0. QA-00 미통과."
+    }
+  },
+  "articles": []
+}
