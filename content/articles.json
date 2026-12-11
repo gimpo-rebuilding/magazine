@@ -2,6 +2,37 @@
   "updated": "2026-12-11",
   "articles": [
     {
+      "id": "20261211-han-junho-party-statement",
+      "title": "조국혁신당, 한준호 행정안전부 장관 후보자에 대한 입장문",
+      "category": "party",
+      "date": "2026-12-11",
+      "type": "입장문",
+      "priority": 120,
+      "summary": "조국혁신당은 11일 한준호 행정안전부 장관 후보자의 정직성·신뢰성·전문성에 관한 의문이 해소되지 않았다며 자진 사퇴를 요구하는 입장문을 발표했다.",
+      "body": [
+        "국민들은 한준호 후보자의 정직성과 신뢰성에 대해 큰 의문을 갖게 되었습니다.\n그 의문은 인사청문회를 비롯한 검증 과정에서 여전히 해소되지 않았습니다. 전문성 역시 확인할 수 없었습니다.",
+        "국민의 신뢰를 얻지 못한 후보자가 국무위원이자 행정안전부 수장으로서 그 직무를 제대로 수행하기는 어렵다고 판단합니다.\n이는 정무적 판단 혹은 돌파 여부 문제가 아니라, 원칙의 문제입니다.",
+        "한준호 후보자는 이재명 정부에 더 이상 부담 주지 말고 자진 사퇴하십시오.",
+        "2026년 12월 11일 조국혁신당"
+      ],
+      "image": "assets/images/20261211-han-junho-party-statement.webp",
+      "imageAlt": "조국혁신당 2026년 12월 11일 한준호 행정안전부 장관 후보자에 대한 입장문 전문 카드뉴스",
+      "imageCaption": "이미지 제공: 조국혁신당",
+      "thumbnailType": "cardnews",
+      "sources": [
+        {
+          "label": "조국혁신당 | 2026년 12월 11일 입장문 원본 카드뉴스",
+          "url": "https://gimpo-rebuilding.github.io/magazine/assets/images/20261211-han-junho-party-statement.webp"
+        }
+      ],
+      "tags": [
+        "조국혁신당",
+        "한준호",
+        "행정안전부",
+        "입장문"
+      ]
+    },
+    {
       "id": "20261211-modam-library-winter-reading",
       "title": "모담도서관 겨울 독서교실, 15일부터 접수",
       "category": "culture",
