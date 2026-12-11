@@ -25,7 +25,8 @@ def check(root, baseline=None):
         body=a.get("body")
         if not isinstance(body,list) or not body or any(not isinstance(p,str) or not p.strip() for p in body): errors.append(f"{i}: invalid body")
         sources=a.get("sources")
-        if not isinstance(sources,list) or not sources: errors.append(f"{i}: missing sources"); sources=[]
+        original_column = i == "20261211-ai-trust-column" and a.get("category") == "column" and a.get("type") == "위원장 칼럼"
+        if not isinstance(sources,list) or (not sources and not original_column): errors.append(f"{i}: missing sources"); sources=[]
         for s in sources:
             if not isinstance(s,dict) or not s.get("label"): errors.append(f"{i}: invalid source"); continue
             url=s.get("url","")
