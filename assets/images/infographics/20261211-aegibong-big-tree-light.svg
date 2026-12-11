@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f233c"/>
+      <stop offset="100%" stop-color="#1b3a5c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5c542"/>
+      <stop offset="100%" stop-color="#e89b3c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="48" y="42" width="1104" height="591" rx="20" fill="#132b47" stroke="#2d527c" stroke-width="2"/>
+  <rect x="84" y="76" width="210" height="36" rx="18" fill="#234872"/>
+  <text x="189" y="100" text-anchor="middle" fill="#f5c542" font-family="sans-serif" font-size="18" font-weight="700">애기봉평화생태공원</text>
+  <text x="84" y="168" fill="#ffffff" font-family="sans-serif" font-size="44" font-weight="800">빅트리 앤 라이트(Big Tree &amp; Light)</text>
+  <text x="84" y="210" fill="#b8d0e8" font-family="sans-serif" font-size="24" font-weight="500">500년 보호수 회화 × AI 미디어 트리 · 2026 연말 특별문화행사 일정</text>
+  <line x1="84" y1="242" x2="1116" y2="242" stroke="url(#accent)" stroke-width="3"/>
+  <g>
+    <rect x="84" y="274" width="324" height="252" rx="16" fill="#1b3a5c" stroke="#366291" stroke-width="2"/>
+    <rect x="108" y="298" width="118" height="32" rx="16" fill="#2b5a8a"/>
+    <text x="167" y="320" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">12.15 ~ 1.30</text>
+    <text x="108" y="370" fill="#f5c542" font-family="sans-serif" font-size="24" font-weight="800">특별기획전</text>
+    <text x="108" y="408" fill="#ffffff" font-family="sans-serif" font-size="22" font-weight="700">‘그 자리에, 오래토록’</text>
+    <text x="108" y="446" fill="#cfe0f2" font-family="sans-serif" font-size="19">김포 지역작가 10명 참여</text>
+    <text x="108" y="476" fill="#cfe0f2" font-family="sans-serif" font-size="19">500년 보호수 주제 회화 전시</text>
+    <text x="108" y="506" fill="#90b4d8" font-family="sans-serif" font-size="17">장소: 1층 전시관</text>
+  </g>
+  <g>
+    <rect x="438" y="274" width="324" height="252" rx="16" fill="#1b3a5c" stroke="#366291" stroke-width="2"/>
+    <rect x="462" y="298" width="118" height="32" rx="16" fill="#2b5a8a"/>
+    <text x="521" y="320" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">12.18 ~ 12.27</text>
+    <text x="462" y="370" fill="#f5c542" font-family="sans-serif" font-size="24" font-weight="800">크리스마스 빌리지</text>
+    <text x="462" y="408" fill="#ffffff" font-family="sans-serif" font-size="22" font-weight="700">10일간 상설 체험</text>
+    <text x="462" y="446" fill="#cfe0f2" font-family="sans-serif" font-size="19">소원 트리 · 리스 · 스노볼 제작</text>
+    <text x="462" y="476" fill="#cfe0f2" font-family="sans-serif" font-size="19">미디어아트 컬러링 엽서 체험</text>
+    <text x="462" y="506" fill="#90b4d8" font-family="sans-serif" font-size="17">장소: 전망대 오픈갤러리</text>
+  </g>
+  <g>
+    <rect x="792" y="274" width="324" height="252" rx="16" fill="#22456b" stroke="#f5c542" stroke-width="2.5"/>
+    <rect x="816" y="298" width="128" height="32" rx="16" fill="#f5c542"/>
+    <text x="880" y="320" text-anchor="middle" fill="#0f233c" font-family="sans-serif" font-size="16" font-weight="800">12.19 (본 행사)</text>
+    <text x="816" y="370" fill="#f5c542" font-family="sans-serif" font-size="24" font-weight="800">AI 미디어 트리 점등</text>
+    <text x="816" y="408" fill="#ffffff" font-family="sans-serif" font-size="22" font-weight="700">16:00 점등식 · 트리로드</text>
+    <text x="816" y="446" fill="#cfe0f2" font-family="sans-serif" font-size="19">14:00~15:30 재즈 · 마술 공연</text>
+    <text x="816" y="476" fill="#cfe0f2" font-family="sans-serif" font-size="19">16:40 영화 OST · 캐럴 공연</text>
+    <text x="816" y="506" fill="#90b4d8" font-family="sans-serif" font-size="17">장소: 전망대 평화교육관 일원</text>
+  </g>
+  <rect x="84" y="550" width="1032" height="52" rx="10" fill="#0d1d33"/>
+  <text x="108" y="582" fill="#f5c542" font-family="sans-serif" font-size="19" font-weight="700">방문 안내</text>
+  <text x="204" y="582" fill="#e2eef9" font-family="sans-serif" font-size="19">민통선 인접 지역 신분증 지참 필수 · 예약 www.aegibong.or.kr · 문의 031-999-3944</text>
+  <text x="1096" y="582" text-anchor="end" fill="#89a8c9" font-family="sans-serif" font-size="16">김포매거진</text>
+</svg>
