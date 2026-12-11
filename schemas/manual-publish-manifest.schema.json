@@ -1,0 +1,20 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"DEV-02 manual publication manifest",
+  "type":"object","additionalProperties":false,
+  "required":["schema_version","package_id","action","article","assets"],
+  "properties":{
+    "schema_version":{"const":"1.0"},
+    "package_id":{"type":"string","pattern":"^[a-z0-9][a-z0-9-]{0,79}$"},
+    "action":{"enum":["create","update"]},
+    "expected_article_sha256":{"$ref":"#/$defs/hash"},
+    "approval_ref":{"type":"string","pattern":"^[A-Za-z0-9_-]{1,100}$"},
+    "article":{"allOf":[{"$ref":"#/$defs/file"},{"properties":{"path":{"const":"article.json"},"role":{"const":"article"}}}]},
+    "assets":{"type":"array","minItems":1,"maxItems":12,"items":{"allOf":[{"$ref":"#/$defs/file"},{"properties":{"path":{"pattern":"^assets/images/(?:[a-z0-9-]+/)*[a-z0-9-]+\\.(?:png|jpg|jpeg|webp|svg)$"},"role":{"enum":["thumbnail","figure"]}}}]}}
+  },
+  "allOf":[{"if":{"properties":{"action":{"const":"update"}}},"then":{"required":["expected_article_sha256"]},"else":{"not":{"required":["expected_article_sha256"]}}}],
+  "$defs":{
+    "hash":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "file":{"type":"object","additionalProperties":false,"required":["file_id","path","role","size","sha256"],"properties":{"file_id":{"type":"string","pattern":"^[A-Za-z0-9_-]{1,150}$"},"path":{"type":"string","minLength":1,"maxLength":240},"role":{"enum":["article","thumbnail","figure"]},"size":{"type":"integer","minimum":1,"maximum":10485760},"sha256":{"$ref":"#/$defs/hash"}}}
+  }
+}

@@ -1,0 +1,142 @@
+# DEV-02B candidate; not installed. Enable only after DEV-03/04 approval.
+name: Manual Drive Publish
+on:
+  workflow_dispatch:
+    inputs:
+      preflight_only:
+        description: 'Dedicated Drive probe only; no Git write or Pages deployment'
+        type: boolean
+        default: true
+      approved_manifest_sha256:
+        description: 'Exact manifest SHA-256 for explicitly approved protected article (optional)'
+        type: string
+        default: ''
+  schedule:
+    - cron: '35 * * * *'
+permissions: {}
+concurrency:
+  group: magazine-main-deploy
+  cancel-in-progress: false
+jobs:
+  preflight:
+    if: github.repository == 'gimpo-rebuilding/magazine' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.preflight_only == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    environment: manual-drive-preflight
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-manual-publish.txt
+      - name: Dedicated probe list, download, move and readback
+        env:
+          MANUAL_GOOGLE_CREDENTIALS: ${{ secrets.MANUAL_GOOGLE_CREDENTIALS }}
+          MANUAL_INBOX_ID: ${{ vars.MANUAL_INBOX_ID }}
+          MANUAL_DONE_ID: ${{ vars.MANUAL_DONE_ID }}
+          MANUAL_HOLD_ID: ${{ vars.MANUAL_HOLD_ID }}
+          MANUAL_PROBE_ID: ${{ vars.MANUAL_PROBE_ID }}
+        run: python scripts/manual_runtime.py preflight
+  publish:
+    if: >-
+      github.repository == 'gimpo-rebuilding/magazine' && github.ref == 'refs/heads/main' &&
+      vars.MANUAL_PUBLISH_ENABLED == 'true' &&
+      ((github.event_name == 'workflow_dispatch' && inputs.preflight_only == false) ||
+       (github.event_name == 'schedule' && vars.MANUAL_PUBLISH_POLL_ENABLED == 'true'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: write
+      actions: read
+      pages: write
+      id-token: write
+    env:
+      MANUAL_PUBLISH_ENABLED: ${{ vars.MANUAL_PUBLISH_ENABLED }}
+      MANUAL_INBOX_ID: ${{ vars.MANUAL_INBOX_ID }}
+      MANUAL_DONE_ID: ${{ vars.MANUAL_DONE_ID }}
+      MANUAL_HOLD_ID: ${{ vars.MANUAL_HOLD_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-manual-publish.txt
+      - name: Tests before any write
+        run: python -m unittest discover -s scripts -p 'test_*.py' -v
+      - name: Pull, validate, commit or resume durable transaction
+        id: prepare
+        env:
+          MANUAL_GOOGLE_CREDENTIALS: ${{ secrets.MANUAL_GOOGLE_CREDENTIALS }}
+          APPROVED_MANIFEST_SHA256: ${{ inputs.approved_manifest_sha256 }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python scripts/manual_runtime.py prepare
+          echo "pending_deploy=$(jq -r 'if . == null then false else .status == "PENDING_DEPLOY" end' /tmp/manual-plan.json)" >> "$GITHUB_OUTPUT"
+      - name: Build exact staged snapshot
+        if: steps.prepare.outputs.pending_deploy == 'true'
+        run: |
+          set -euo pipefail
+          python scripts/manual_runtime.py check-snapshot
+          python scripts/process_publish_package.py build-site --output _site --fingerprint-out /tmp/manual-fp.txt
+          test "$(cat /tmp/manual-fp.txt)" = "$(jq -r .fingerprint /tmp/manual-plan.json)"
+      - name: Configure Pages
+        if: steps.prepare.outputs.pending_deploy == 'true'
+        uses: actions/configure-pages@v5
+      - name: Upload exact site artifact
+        if: steps.prepare.outputs.pending_deploy == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+          name: manual-pages-${{ github.run_attempt }}
+      - name: Confirm single current-attempt artifact
+        if: steps.prepare.outputs.pending_deploy == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: manual-pages-${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 12); do
+            if DATA=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100"); then
+              COUNT=$(jq --arg name "$ARTIFACT_NAME" '[.artifacts[] | select(.name == $name and .expired == false)] | length' <<< "$DATA")
+              if [ "$COUNT" = 1 ]; then exit 0; fi
+              if [ "$COUNT" -gt 1 ]; then exit 1; fi
+            fi
+            sleep 5
+          done
+          exit 1
+      - name: Recheck latest public snapshot before deployment
+        if: steps.prepare.outputs.pending_deploy == 'true'
+        run: python scripts/manual_runtime.py check-snapshot
+      - name: Deploy approved staged snapshot
+        if: steps.prepare.outputs.pending_deploy == 'true'
+        id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: manual-pages-${{ github.run_attempt }}
+      - name: Verify live bytes and persist exact deployment receipt
+        if: steps.deployment.outcome == 'success' && steps.prepare.outputs.pending_deploy == 'true'
+        env:
+          MANUAL_GOOGLE_CREDENTIALS: ${{ secrets.MANUAL_GOOGLE_CREDENTIALS }}
+        run: python scripts/manual_runtime.py verify
+      - name: Synchronize existing audit reference and verify readback
+        env:
+          MANUAL_GOOGLE_CREDENTIALS: ${{ secrets.MANUAL_GOOGLE_CREDENTIALS }}
+          AUDIT_GOOGLE_CREDENTIALS: ${{ secrets.AUDIT_GOOGLE_CREDENTIALS }}
+          AUDIT_DOC_ID: '1X7jBt0AR0oskF5zsztY9fm1rsTHfufmCNo7h4EtBX8I'
+          AUDIT_DRIVE_SYNC_ENABLED: ${{ vars.AUDIT_DRIVE_SYNC_ENABLED }}
+        run: python scripts/manual_runtime.py audit
+      - name: Acknowledge only after verified deployment and audit sync
+        env:
+          MANUAL_GOOGLE_CREDENTIALS: ${{ secrets.MANUAL_GOOGLE_CREDENTIALS }}
+        run: python scripts/manual_runtime.py ack

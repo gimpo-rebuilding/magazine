@@ -45,6 +45,13 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Block unified writes and deployment while manual transaction pending
+        if: inputs.dry_run != true
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          python scripts/check_manual_fence.py
+
       - name: Dry-run validation only
         if: inputs.dry_run == true
         run: |
