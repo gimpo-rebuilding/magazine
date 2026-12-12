@@ -1,0 +1,9 @@
+{
+  "style": "<style>.gm-housing{margin:2em 0;max-width:100%;font-variant-numeric:tabular-nums}.gm-housing table{border-collapse:collapse;width:100%;font-size:clamp(12px,3.5vw,16px);line-height:1.45;color:#193450;background:white}.gm-housing caption{text-align:left;font-size:1.2em;font-weight:800;padding-bottom:12px;color:#153c63}.gm-housing caption span,.gm-housing small{display:block;font-size:.8em;font-weight:400;color:#51677d}.gm-housing caption span{margin-top:5px}.gm-housing :is(th,td){padding:12px clamp(3px,1.5vw,14px);text-align:right;border-bottom:1px solid #cfdde8;white-space:nowrap}.gm-housing th:first-child{text-align:left}.gm-housing thead th{color:white;background:#143d64}.gm-housing tbody tr:first-child{background:#e9f4ff}.gm-housing td:nth-child(3){color:#075798;font-weight:800}.gm-housing figcaption{font-size:.8em;color:#506174;line-height:1.6;margin-top:10px;text-align:left}</style>",
+  "script": "",
+  "blocks": {
+    "32": [
+      "<figure id=\"housing-prices\" class=\"gm-housing\"><table><caption>풍무동·신월동·목동 아파트 매매가격 비교<span>2026년 10월 신고 기준 · 금액 단위 만 원</span></caption><thead><tr><th scope=\"col\">지역</th><th scope=\"col\">거래 건수</th><th scope=\"col\">중위가격</th><th scope=\"col\">3.3㎡당</th></tr></thead><tbody><tr><th scope=\"row\">풍무동<small>김포시</small></th><td>90건</td><td>43,900</td><td>1,796</td></tr><tr><th scope=\"row\">신월동<small>서울 양천구</small></th><td>51건</td><td>70,000</td><td>3,336</td></tr><tr><th scope=\"row\">목동<small>서울 양천구</small></th><td>28건</td><td>156,500</td><td>7,034</td></tr></tbody></table><figcaption>자료 · 두루계산 <a href=\"https://durucalc.com/realestate/41570/\">김포시</a> · <a href=\"https://durucalc.com/realestate/11470/\">서울 양천구</a> 실거래 집계<br>가격은 전용 40㎡ 이상 기준이며 해제 거래는 제외했다. 지역별로 거래된 주택의 면적과 연식이 다르다.</figcaption></figure>"
+    ]
+  }
+}

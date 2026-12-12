@@ -36,6 +36,8 @@ def series_index(a):
         else: label+=' (발행 예정)'
         out+=f'<p>{label}</p>'
     return out
+series03_path=root/'content/series03-charts.json'
+series03_data=json.loads(series03_path.read_text(encoding='utf-8')) if series03_path.is_file() else {}
 for a in data['articles']:
     assert re.fullmatch('[a-z0-9-]+',a['id'])
     im=''
@@ -47,6 +49,7 @@ for a in data['articles']:
         body+=im
     is_series=a in series
     charts=chart_data if a['id']=='20261207-gimpo-transport-series-02' else {}
+    if a['id']=='20261212-gimpo-transport-series-03': charts=series03_data
     in_intent=False
     for i,p in enumerate(a['body']):
         heading=a.get('headings',{}).get(str(i))
