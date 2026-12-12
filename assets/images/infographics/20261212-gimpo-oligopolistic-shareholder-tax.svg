@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#0F172A"/>
+  <rect x="48" y="42" width="1104" height="591" rx="20" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+  <text x="90" y="108" fill="#60A5FA" font-family="sans-serif" font-size="24" font-weight="700">김포시 지방세 기획조사 결과 (2026.03 ~ 10)</text>
+  <text x="90" y="160" fill="#F8FAFC" font-family="sans-serif" font-size="40" font-weight="800">비상장법인 과점주주 취득세 4억 3,600만 원 추징</text>
+  <rect x="90" y="220" width="315" height="235" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+  <text x="125" y="280" fill="#94A3B8" font-family="sans-serif" font-size="24">조사 대상 법인</text>
+  <text x="125" y="355" fill="#38BDF8" font-family="sans-serif" font-size="54" font-weight="800">409개사</text>
+  <text x="125" y="410" fill="#CBD5E1" font-family="sans-serif" font-size="21">주식 변동 전수 점검</text>
+  <rect x="442" y="220" width="315" height="235" rx="16" fill="#0F172A" stroke="#FBBF24" stroke-width="2"/>
+  <text x="477" y="280" fill="#94A3B8" font-family="sans-serif" font-size="24">신고 누락 적발</text>
+  <text x="477" y="355" fill="#FBBF24" font-family="sans-serif" font-size="54" font-weight="800">52개사</text>
+  <text x="477" y="410" fill="#CBD5E1" font-family="sans-serif" font-size="21">지분율 50% 초과 미신고</text>
+  <rect x="795" y="220" width="315" height="235" rx="16" fill="#0F172A" stroke="#34D399" stroke-width="2"/>
+  <text x="830" y="280" fill="#94A3B8" font-family="sans-serif" font-size="24">총 추징 세원</text>
+  <text x="830" y="355" fill="#34D399" font-family="sans-serif" font-size="48" font-weight="800">4.36억 원</text>
+  <text x="830" y="410" fill="#CBD5E1" font-family="sans-serif" font-size="21">4억 3,600만 원 확보</text>
+  <text x="90" y="585" fill="#94A3B8" font-family="sans-serif" font-size="20">출처: 김포시청 보도자료 (2026.12.11)</text>
+</svg>
