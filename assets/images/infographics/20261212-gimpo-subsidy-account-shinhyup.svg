@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#F0FDF4"/>
+  <rect width="1200" height="110" fill="#14532D"/>
+  <text x="60" y="52" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">김포시 지방보조금 전용계좌, 관내 7개 신협으로 확대</text>
+  <text x="60" y="86" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="18" fill="#BBF7D0">2026년 12월 11일 업무협약 체결 | 행정안전부 지방보조금 관리기준 개정 반영</text>
+
+  <rect x="70" y="170" width="450" height="360" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="110" y="225" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="22" font-weight="700" fill="#64748B">기존 운영 방식</text>
+  <rect x="110" y="255" width="370" height="100" rx="12" fill="#F1F5F9"/>
+  <text x="135" y="298" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="22" font-weight="700" fill="#334155">시 지정 금고(NH농협은행) 한정</text>
+  <text x="135" y="332" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#64748B">보조사업자 금융기관 선택권 제한</text>
+  <text x="110" y="415" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="18" fill="#475569">&#x2022; 전용계좌 개설 창구 단일화</text>
+  <text x="110" y="455" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="18" fill="#475569">&#x2022; 사업장 인근 타 금융기관 이용 불가</text>
+
+  <polygon points="560,320 620,350 560,380" fill="#15803D"/>
+
+  <rect x="660" y="170" width="470" height="360" rx="18" fill="#FFFFFF" stroke="#15803D" stroke-width="3"/>
+  <text x="700" y="225" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="22" font-weight="700" fill="#15803D">협약 이후 (2027년 시행)</text>
+  <rect x="700" y="255" width="390" height="100" rx="12" fill="#DCFCE7"/>
+  <text x="725" y="298" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="22" font-weight="700" fill="#14532D">NH농협은행 + 관내 7개 신협</text>
+  <text x="725" y="332" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#166534">김포제일신협 등 관내 신협 개설 가능</text>
+  <text x="700" y="415" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="18" fill="#1E293B">&#x2022; 보조사업자 금융기관 선택권 확대</text>
+  <text x="700" y="455" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="18" fill="#1E293B">&#x2022; 가까운 지점 이용으로 집행 편의성 제고</text>
+  <text x="700" y="495" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="18" fill="#1E293B">&#x2022; 지역 금융기관과의 상생 협력 강화</text>
+
+  <text x="70" y="615" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15" fill="#475569">출처: 김포시 보도자료 &#x00B7; 더김포 &#x00B7; 김포타임뉴스 (2026.12.11) | 김포매거진 정리</text>
+</svg>
