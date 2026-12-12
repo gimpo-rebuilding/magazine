@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "slot": "2026-12-12T18",
+  "status": "failed",
+  "failure_code": "RESEARCH_INCOMPLETE",
+  "scope_checks": {
+    "gimpo_local": {
+      "result": "incomplete",
+      "checked_count": 8,
+      "note": "후보8: 중복5, 미해결3(수돗물 평가·신협 보조금계좌·문화행사). 원문/도의회/양 의원 및 이전 누락 후보 검증 미완료. https://m1.gimpo.go.kr/news/ QA-00 미통과."
+    },
+    "rebuilding_party_national": {
+      "result": "incomplete",
+      "checked_count": 4,
+      "note": "후보4: 중복2, 미해결2(8대 법안·최고위 발언). 개별 의원·시도당·이전 누락 후보 검증 미완료. https://rebuildingkoreaparty.kr/ QA-00 미통과."
+    }
+  },
+  "articles": []
+}
