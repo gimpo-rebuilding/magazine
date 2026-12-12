@@ -23,7 +23,7 @@ articles=root/'articles'
 articles.mkdir(exist_ok=True)
 chart_path=root/'content/series02-charts.json'
 chart_data=json.loads(chart_path.read_text(encoding='utf-8')) if chart_path.is_file() else {}
-series=[a for a in data['articles'] if a['id'] in ('20261206-gimpo-transport-series-01','20261207-gimpo-transport-series-02')]
+series=[a for a in data['articles'] if a['id'] in ('20261206-gimpo-transport-series-01','20261207-gimpo-transport-series-02','20261212-gimpo-transport-series-03')]
 series_titles=['도시의 성장, 교통망의 역사','골드라인, 무엇이 잘못되었는가','목련꽃은 피었지만','서울 5호선, 김포까지의 험난한 여정','김부선에서 GTX-D까지','김포의 새로운 광역도로망','김포의 미래 교통지도','약속에서 개통까지']
 intent_style='font-size:0.875em;line-height:1.65;color:#526071;margin:20px 0 24px;padding:0 0 20px;border-bottom:1px solid #a9b8ca;'
 def series_index(a):
@@ -59,7 +59,7 @@ for a in data['articles']:
         if in_intent and p.startswith('**') and p.endswith('**'): paragraph=f'<strong>{e(p[2:-2])}</strong>'
         if in_intent: body+=f'<p style="font-size:inherit;line-height:inherit;margin:0 0 10px;">{paragraph}</p>'
         else: body+=f'<p>{paragraph}</p>'
-        if in_intent and i==8:
+        if in_intent and i==(0 if a['id']=='20261212-gimpo-transport-series-03' else 8):
             body+='</section>'
             in_intent=False
         for block in charts.get('blocks',{}).get(str(i),[]): body+=block
