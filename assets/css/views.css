@@ -1,0 +1,14 @@
+#viewsPanel{color:#14334c;line-height:1.6}#viewsPanel[hidden]{display:none}
+#viewsPanel h3{font-size:1.13rem;margin:1.6em 0 .5em}
+#viewsPanel button,#viewsPanel select{width:auto;padding:7px 12px;margin:4px;border:1px solid #98afc4;background:white;color:#113e70;border-radius:5px}
+#viewsPanel .numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:8px;margin:20px 0}
+#viewsPanel .numbers div{background:#eaf4fc;padding:12px;border-top:3px solid #11579c}
+#viewsPanel strong{display:block;font-size:1.35rem}
+#viewsPanel table{border-collapse:collapse;width:100%;font-size:.95rem}
+#viewsPanel td,#viewsPanel th{text-align:left;padding:8px 4px;border-bottom:1px solid #dde6ee;overflow-wrap:anywhere}
+#viewsPanel td:last-child,#viewsPanel th:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#viewsPanel thead{background:#153c63;color:white}
+#viewsPanel summary{cursor:pointer;padding:12px 0;color:#124476;font-weight:bold}
+#viewsPanel meter{width:100%;min-width:30px;max-width:240px}
+#viewsPanel details{margin-top:15px}
+#dashboard nav{flex-wrap:wrap}

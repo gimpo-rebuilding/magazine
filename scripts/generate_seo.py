@@ -78,7 +78,7 @@ for a in data['articles']:
     body+='<div class="sources"><h2>원문 및 자료</h2>'+''.join(f'<p><a href="{e(s["url"])}">{e(s["label"])}</a></p>' for s in a.get('sources',[]) if (s.get('url') or '').startswith(('https://','http://')))+'</div>'+f'<p><a href="{url}">김포 매거진 홈</a></p></article>'
     page=re.sub(r'<title>.*?</title>.*?(?=<link rel="stylesheet")',lambda _:f'<title>{e(a["title"])} | 김포 매거진</title>'+meta(a),template,count=1,flags=re.S)
     page=re.sub(r'<script defer src="[^"]+"></script>','',page)
-    page=page.replace('</head>','<script async src="/magazine/assets/js/analytics.js?v=1"></script></head>') if '/magazine/assets/js/analytics.js' not in page else page
+    page=page.replace('</head>','<script async src="/magazine/assets/js/analytics.js?v=2"></script></head>') if '/magazine/assets/js/analytics.js' not in page else page
     page=page.replace('href="assets/css/','href="../assets/css/').replace('href="./"','href="../"').replace('src="assets/ci/','src="../assets/ci/').replace('href="greeting.html"','href="../greeting.html"')
     page=page.replace('<nav id="nav" aria-label="섹션"></nav>','<nav id="nav" aria-label="섹션">'+''.join(f'<a href="{url}?section={k}">{e(v)}</a>' for k,v in cats.items())+f'<a href="{url}citizen.html">김포 시민안내</a><a href="{url}voice.html">김포시민의 목소리</a><a href="{url}greeting.html">위원장 인사말</a><a href="{url}?search=">검색</a></nav>')
     page=page.replace('<div class="edition" id="edition"></div>',f'<div class="edition">{e(a["date"])}</div>')

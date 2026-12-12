@@ -13,12 +13,12 @@ async function run(fn){if(working)return;working=true;try{await fn()}catch(e){ms
 $('refresh').onclick=()=>run(async()=>{offset=0;clear();await load()});$('more').onclick=()=>run(async()=>{offset+=50;clear();await load()});$('prev').onclick=()=>run(async()=>{offset=Math.max(0,offset-50);clear();await load()});
 $('edit').onsubmit=e=>{e.preventDefault();if(!selected)return;run(async()=>{await rpc({p_action:'update',p_id:selected.id,p_status:$('response').value.trim()&&$('status').value!=='closed'?'answered':$('status').value,p_response:$('response').value,p_publish:$('publish').checked});clear();await load();msg('저장 완료')})};
 $('delete').onclick=()=>{if(!selected||!confirm('선택한 민원을 영구 삭제하시겠습니까?'))return;run(async()=>{await rpc({p_action:'delete',p_id:selected.id});clear();await load();msg('삭제 완료')})};
-init().then(()=>{if(!$('dashboard').hidden&&new URLSearchParams(location.search).get('tab')==='article')return openArticleTab()}).catch(()=>msg('인증 초기화 실패. 페이지를 새로고침하세요.'));
+init().then(()=>{if(!$('dashboard').hidden&&new URLSearchParams(location.search).get('tab')==='views')return openViews();if(!$('dashboard').hidden&&new URLSearchParams(location.search).get('tab')==='article')return openArticleTab()}).catch(()=>msg('인증 초기화 실패. 페이지를 새로고침하세요.'));
 
 
 let articleData=[],draftOwner='',articleImages=[],thumbImage='',articleBusy=false,draftAutoLoaded=false;const articleMsg=t=>$('articleMessage').textContent=t;const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date());
 const safeImage=u=>/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(u||'')?u:/^(assets\/|https:\/\/)/.test(u||'')?u:'';
-function switchTab(article){$('voicePanel').hidden=article;$('articlePanel').hidden=!article;$('tabVoice').setAttribute('aria-pressed',String(!article));$('tabArticle').setAttribute('aria-pressed',String(article))}
+function switchTab(article){viewRequest++;$('viewsPanel').hidden=true;$('viewStats').replaceChildren();$('tabViews').setAttribute('aria-pressed','false');$('voicePanel').hidden=article;$('articlePanel').hidden=!article;$('tabVoice').setAttribute('aria-pressed',String(!article));$('tabArticle').setAttribute('aria-pressed',String(article))}
 async function getArticles(){const [r,m]=await Promise.all([fetch('content/articles.json',{cache:'no-store'}),db.from('magazine_publications').select('id,article')]);if(!r.ok||m.error)throw Error(m.error?.message||'기사 목록 조회 실패');const map=new Map((await r.json()).articles.map(a=>[a.id,a]));for(const row of m.data)map.set(row.id,row.article);return [...map.values()].sort((a,b)=>b.date.localeCompare(a.date))}
 function fillList(id=''){const s=$('articleSelect');s.replaceChildren(new Option('새 기사',''));for(const a of articleData)s.add(new Option(a.date+' · '+a.title,a.id));s.value=id}
 $('tabVoice').onclick=()=>switchTab(false);async function openArticleTab(){try{await rpc({p_action:'list',p_offset:0});const {data:{user}}=await db.auth.getUser();if(!user)throw Error('로그인 필요');draftOwner=user.id;articleData=await getArticles();fillList($('articleSelect').value);if(!$('articleDate').value)$('articleDate').value=today();switchTab(true);articleMsg('기사 '+articleData.length+'건');if(!draftAutoLoaded&&!$('articleTitle').value&&!$('articleBody').textContent.trim()){draftAutoLoaded=true;await restoreSavedDraft(true)}}catch(e){articleMsg(e.message);msg(e.message)}}$('tabArticle').onclick=openArticleTab;
@@ -49,3 +49,62 @@ function build(){const old=articleData.find(x=>x.id===$('articleSelect').value),
 function formatLine(s){const e=document.createElement(s.startsWith('## ')?'h2':s.startsWith('> ')?'blockquote':'p');if(s.startsWith('- '))e.append(document.createTextNode('• '));s=s.replace(/^(## |> |- )/,'');for(const t of s.split(/(\*\*\*[^*]+\*\*\*|\*\*[^*]+\*\*|__[^_]+__|\*[^*]+\*)/g)){const m=/^(\*\*\*|\*\*|__|\*)(.+)\1$/.exec(t);if(m){const n=document.createElement(m[1]==='***'||m[1]==='**'?'strong':m[1]==='__'?'u':'em');if(m[1]==='***'){const i=document.createElement('em');i.textContent=m[2];n.append(i)}else n.textContent=m[2];e.append(n)}else e.append(document.createTextNode(t))}return e}
 $('previewArticle').onclick=()=>{try{const a=build(),p=$('articlePreview');p.replaceChildren();const h=document.createElement('h2');h.textContent=a.title;p.append(h);a.body.forEach((s,i)=>{p.append(formatLine(s));for(const f of a.figures.filter(x=>x.after===i)){const im=document.createElement('img');im.src=safeImage(f.image);im.width=280;im.alt=f.alt||'';p.append(im)}});p.hidden=false;p.scrollIntoView()}catch(e){articleMsg(e.message)}};
 $('publishArticle').onclick=()=>guard(async()=>{const a=build();if(!confirm('이 기사를 공개 발행하시겠습니까?'))return;const {error}=await db.from('magazine_publications').upsert({id:a.id,article:a,updated_at:new Date().toISOString()});if(error)throw error;const {data,error:check}=await db.from('magazine_publications').select('id').eq('id',a.id).single();if(check||data.id!==a.id)throw Error('저장 확인 실패');articleData=await getArticles();fillList(a.id);articleMsg('발행 데이터 저장 확인 완료');const link=document.createElement('a');link.href='./?article='+encodeURIComponent(a.id);link.target='_blank';link.rel='noopener';link.textContent=' · 공개 기사 확인';$('articleMessage').append(link)});
+
+function viewSums({today,days}){
+  const daily={},monthly={},pages={},articles={},start='2026-12-12';
+  const ago=n=>new Date(Date.parse(today+'T00:00:00Z')-86400000*n).toISOString().slice(0,10);
+  let total=0;
+  const add=(o,k,n)=>o[k]=(o[k]||0)+n;
+  for(const [day,key,n] of days){
+    total+=n;add(daily,day,n);add(monthly,day.slice(0,7),n);
+    if(key.startsWith('20')){add(articles,key,n);add(pages,'article',n)}
+    else add(pages,key,n);
+  }
+  for(let i=0;i<30&&ago(i)>=start;i++){daily[ago(i)]??=0;monthly[ago(i).slice(0,7)]??=0}
+  return {daily,monthly,pages,articles,total,now:daily[today]||0,yesterday:ago(1)<start?null:daily[ago(1)]||0};
+}
+let viewRequest=0;
+async function openViews(){
+  switchTab(false);
+  $('voicePanel').hidden=true;$('tabVoice').setAttribute('aria-pressed','false');
+  $('viewsPanel').hidden=false;$('tabViews').setAttribute('aria-pressed','true');
+  const req=++viewRequest,root=$('viewStats'),status=$('viewsStatus');
+  root.replaceChildren();status.textContent='통계 조회 중…';
+  try{
+    const [{data,error},list]=await Promise.all([db.rpc('magazine_view_report'),getArticles().catch(()=>null)]);
+    if(req!==viewRequest)return;
+    if(error||!data)throw Error();
+    const {daily,monthly,pages,articles,total,now,yesterday}=viewSums(data);
+    const node=(tag,t)=>{const el=document.createElement(tag);if(t!==undefined)el.textContent=t;return el};
+    const fmt=n=>n===null?'집계 전':n.toLocaleString('ko-KR')+'회';
+    const cards=node('div');cards.className='numbers';
+    for(const [k,n] of [['오늘',now],['어제',yesterday],['누적',total],['기사 누적',pages.article||0]]){
+      const card=node('div',k);card.append(node('strong',fmt(n)));cards.append(card)
+    }
+    root.append(cards);
+    function table(title,rows,bar=false){
+      const t=node('table'),head=t.createTHead().insertRow(),body=t.createTBody();
+      head.append(node('th',title));if(bar)head.append(node('th','추이'));head.append(node('th','조회수'));
+      const max=rows.reduce((m,[,n])=>Math.max(m,n),1);
+      for(const [label,n] of rows){
+        const tr=body.insertRow();tr.insertCell().append(label);
+        if(bar){const meter=node('meter');meter.max=max;meter.value=n;meter.setAttribute('aria-label',label);tr.insertCell().append(meter)}
+        tr.insertCell().textContent=fmt(n)
+      }
+      return t;
+    }
+    const titles=new Map((list||[]).map(a=>[a.id,a.title]));
+    const rank=[...new Set([...titles.keys(),...Object.keys(articles)])].map(id=>[id,articles[id]||0]).sort((a,b)=>b[1]-a[1]);
+    const articleRows=rows=>rows.map(([id,n])=>{const link=node('a',titles.get(id)||id);link.href='./?article='+encodeURIComponent(id);link.target='_blank';link.rel='noopener';return [link,n]});
+    const top=rank.filter(([,n])=>n>0).slice(0,10);
+    root.append(node('h3','인기 기사 TOP 10 · 누적'),top.length?table('기사',articleRows(top)):node('p','아직 집계된 기사 조회가 없습니다.'));
+    const all=node('details');all.append(node('summary','전체 기사별 누적 조회수 ('+rank.length+'건)'),table('기사',articleRows(rank)));root.append(all);
+    const desc=o=>Object.entries(o).sort(([a],[b])=>b.localeCompare(a));
+    root.append(node('h3','일별 조회수 · 최근 30일'),table('날짜',desc(daily).slice(0,30),true),node('h3','월별 조회수'),table('월',desc(monthly),true));
+    const labels={home:'홈',article:'기사',section:'섹션 목록',search:'검색',greeting:'인사말',citizen:'시민안내'};
+    root.append(node('h3','페이지 유형별 누적'),table('유형',Object.entries(labels).map(([k,v])=>[v,pages[k]||0])));
+    status.textContent=list?'조회 완료 · '+new Date().toLocaleTimeString('ko-KR',{timeZone:'Asia/Seoul'}):'기사 목록을 읽지 못해 조회된 기사 ID만 표시합니다.';
+  }catch{if(req===viewRequest)status.textContent='통계를 불러오지 못했습니다. 관리자 권한과 연결을 확인하세요.'}
+}
+$('tabViews').onclick=openViews;
+$('refreshViews').onclick=openViews;
