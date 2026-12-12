@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#EFF6FF"/>
+  <rect width="1200" height="110" fill="#1E3A8A"/>
+  <text x="60" y="52" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">김포시, 2년 연속 경기도 기업 SOS 우수 지자체 선정</text>
+  <text x="60" y="86" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="18" fill="#BFDBFE">1차 정량평가 상위 7개 시&#x00B7;군 포함 | 현장 중심 기업애로 해소 성과</text>
+
+  <rect x="60" y="155" width="330" height="210" rx="16" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="90" y="205" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="20" font-weight="600" fill="#64748B">현장 방문 기업</text>
+  <text x="90" y="285" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="56" font-weight="800" fill="#1D4ED8">62개사</text>
+  <text x="90" y="330" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#475569">직접 찾아가 현장 애로 청취</text>
+
+  <rect x="435" y="155" width="330" height="210" rx="16" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="465" y="205" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="20" font-weight="600" fill="#64748B">애로 분류 체계</text>
+  <text x="465" y="285" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="56" font-weight="800" fill="#1D4ED8">4대 분야</text>
+  <text x="465" y="330" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#475569">정보&#x00B7;행정 / 판로&#x00B7;자금 / 기술 / 경영</text>
+
+  <rect x="810" y="155" width="330" height="210" rx="16" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="840" y="205" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="20" font-weight="600" fill="#64748B">연계 지원 시책</text>
+  <text x="840" y="285" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="56" font-weight="800" fill="#1D4ED8">11개 시책</text>
+  <text x="840" y="330" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#475569">발굴 애로를 즉시 시책으로 연결</text>
+
+  <rect x="60" y="405" width="1080" height="175" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+  <text x="95" y="455" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="22" font-weight="700" fill="#1E3A8A">주요 찾아가는 기업 지원 모델 (양촌산단 김포시제조융합혁신센터 거점)</text>
+  <text x="95" y="500" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="19" fill="#334155">&#x2022; 기업지원과 &#x00B7; 산업진흥원 등 입주기관 협력 대응   &#x2022; 카카오톡 기업지원사업 알리미 운영</text>
+  <text x="95" y="542" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="19" fill="#334155">&#x2022; 법인서류 무인민원발급기 &#x00B7; 공공 R&amp;D 판로 연계 &#x00B7; 스마트공장 견학 프로그램 추진</text>
+
+  <text x="60" y="630" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15" fill="#475569">출처: 김포시 보도자료 &#x00B7; 경기종합뉴스 &#x00B7; 한국시사일보 (2026.12.10) | 김포매거진 정리</text>
+</svg>
