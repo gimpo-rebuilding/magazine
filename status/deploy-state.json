@@ -1,5 +1,1 @@
-{
-  "deployed_site_sha256": "b5150ab378053a47016a564af0f22d837c55fc309022ae3e97d1b754cba4863c",
-  "commit_sha": "8dceb4d5018cf7f19fbb1a326b35adc69e5c0087",
-  "recorded_at": "2026-12-11T18:04:29+09:00"
-}
+{"commit_sha":"ef95a92e641c56e4cb429f5c55a617e85600df17","deployed_site_sha256":"d454f6c987d5ae5ed40478dde9db00108caed1c85513bbdb98168fab219f2133","recorded_at":"2026-12-12T11:43:52+09:00"}
