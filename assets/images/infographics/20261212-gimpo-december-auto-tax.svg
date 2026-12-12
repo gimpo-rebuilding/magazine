@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#F0FDF4"/>
+  <rect x="48" y="42" width="1104" height="591" rx="20" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="3"/>
+  <text x="90" y="108" fill="#15803D" font-family="sans-serif" font-size="24" font-weight="700">김포시 생활 세무 안내 · 2026년 2기분</text>
+  <text x="90" y="160" fill="#0F172A" font-family="sans-serif" font-size="40" font-weight="800">12월 정기분 자동차세 152억 원 부과</text>
+  <rect x="90" y="215" width="320" height="220" rx="16" fill="#DCFCE7"/>
+  <text x="125" y="275" fill="#166534" font-family="sans-serif" font-size="24" font-weight="700">총 부과액</text>
+  <text x="125" y="345" fill="#14532D" font-family="sans-serif" font-size="48" font-weight="800">152억 원</text>
+  <text x="125" y="395" fill="#166534" font-family="sans-serif" font-size="22">12만 4,244건</text>
+  <rect x="440" y="215" width="320" height="220" rx="16" fill="#FEF9C3"/>
+  <text x="475" y="275" fill="#854D0E" font-family="sans-serif" font-size="24" font-weight="700">납부 기한</text>
+  <text x="475" y="345" fill="#713F12" font-family="sans-serif" font-size="48" font-weight="800">12월 31일</text>
+  <text x="475" y="395" fill="#854D0E" font-family="sans-serif" font-size="22">미납 시 가산세 3%</text>
+  <rect x="790" y="215" width="320" height="220" rx="16" fill="#E0F2FE"/>
+  <text x="825" y="275" fill="#075985" font-family="sans-serif" font-size="24" font-weight="700">납부 방법</text>
+  <text x="825" y="330" fill="#0C4A6E" font-family="sans-serif" font-size="26" font-weight="800">위택스 · ARS(142211)</text>
+  <text x="825" y="375" fill="#075985" font-family="sans-serif" font-size="22">가상계좌 · 간편결제</text>
+  <text x="825" y="410" fill="#075985" font-family="sans-serif" font-size="22">전국 금융기관 ATM</text>
+  <text x="90" y="510" fill="#334155" font-family="sans-serif" font-size="23">• 과세 대상: 2026년 12월 1일 기준 김포시 자동차 등록원부상 소유자 (연납 차량 등 제외)</text>
+  <text x="90" y="585" fill="#64748B" font-family="sans-serif" font-size="20">출처: 김포시청 보도자료 (2026.12.11)</text>
+</svg>
