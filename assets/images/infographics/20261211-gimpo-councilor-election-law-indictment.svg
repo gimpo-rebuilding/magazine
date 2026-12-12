@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#142133"/>
+      <stop offset="100%" stop-color="#1f334d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg1)"/>
+  <rect x="48" y="42" width="1104" height="591" rx="20" fill="#18283e" stroke="#314c6e" stroke-width="2"/>
+  <rect x="84" y="76" width="180" height="36" rx="18" fill="#284263"/>
+  <text x="174" y="100" text-anchor="middle" fill="#f3b749" font-family="sans-serif" font-size="18" font-weight="700">시정·의정 쟁점</text>
+  <text x="84" y="166" fill="#ffffff" font-family="sans-serif" font-size="40" font-weight="800">현역 김포시의원 공직선거법 위반 기소</text>
+  <text x="84" y="206" fill="#b7cde4" font-family="sans-serif" font-size="22" font-weight="500">업무추진비 간담회 식사 제공 혐의 · 수사·공소 기관 판단과 당사자 입장</text>
+  <line x1="84" y1="236" x2="1116" y2="236" stroke="#f3b749" stroke-width="3"/>
+
+  <rect x="84" y="264" width="1032" height="92" rx="14" fill="#1e3450" stroke="#3b5b82" stroke-width="1.5"/>
+  <text x="114" y="302" fill="#f3b749" font-family="sans-serif" font-size="19" font-weight="700">사건 개요</text>
+  <text x="230" y="302" fill="#ffffff" font-family="sans-serif" font-size="22" font-weight="700">8월 10일께 김포 음식점 지역 현안 간담회 · 참석자 10명 식비 약 38만 원</text>
+  <text x="230" y="336" fill="#c6d9ec" font-family="sans-serif" font-size="18">공무원·지역 유관단체 관계자 등 참석 · 시의회 업무추진비 결제 혐의</text>
+
+  <g>
+    <rect x="84" y="382" width="496" height="154" rx="16" fill="#213957" stroke="#e06c65" stroke-width="2"/>
+    <text x="112" y="422" fill="#ff9e96" font-family="sans-serif" font-size="22" font-weight="800">경찰·공소청 판단 (불구속 기소)</text>
+    <text x="112" y="460" fill="#ffffff" font-family="sans-serif" font-size="20">공직선거법상 기부행위 제한 위반 판단</text>
+    <text x="112" y="494" fill="#d0e0f0" font-family="sans-serif" font-size="18">인천지방공소청 부천지청 재판 회부</text>
+  </g>
+
+  <g>
+    <rect x="620" y="382" width="496" height="154" rx="16" fill="#213957" stroke="#5fa8d3" stroke-width="2"/>
+    <text x="648" y="422" fill="#8fd3ff" font-family="sans-serif" font-size="22" font-weight="800">해당 시의원 입장 (반박)</text>
+    <text x="648" y="460" fill="#ffffff" font-family="sans-serif" font-size="20">&#x201C;예외적으로 허용되는 정당한 간담회&#x201D;</text>
+    <text x="648" y="494" fill="#d0e0f0" font-family="sans-serif" font-size="18">규정 준수 집행 주장 · 재판서 성실 소명 예정</text>
+  </g>
+
+  <rect x="84" y="556" width="1032" height="48" rx="10" fill="#101c2c"/>
+  <text x="108" y="586" fill="#f3b749" font-family="sans-serif" font-size="17" font-weight="700">유의</text>
+  <text x="164" y="586" fill="#d8e6f4" font-family="sans-serif" font-size="17">기소는 혐의 제기 단계이며 위법 여부와 유무죄는 향후 법원 판단으로 결정</text>
+  <text x="1096" y="586" text-anchor="end" fill="#8aa7c7" font-family="sans-serif" font-size="16">김포매거진</text>
+</svg>
