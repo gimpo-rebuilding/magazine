@@ -1,0 +1,21 @@
+name: Phase 2 unit tests
+on:
+  push:
+    branches: [phase2/docs-direct-20261213]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  unit:
+    if: github.ref == 'refs/heads/phase2/docs-direct-20261213'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'jsonschema>=4.23,<5' 'Pillow>=11,<13' 'PyYAML>=6,<7'
+      - run: python -m unittest -v tests/test_phase2_v2.py
