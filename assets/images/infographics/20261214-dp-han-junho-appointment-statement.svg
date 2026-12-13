@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0B192C"/>
+  <rect x="48" y="48" width="1104" height="534" rx="20" fill="#13294B" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="88" y="88" width="230" height="38" rx="19" fill="#2563EB"/>
+  <text x="203" y="113" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">정치 · 국회</text>
+  <text x="88" y="182" fill="#F8FAFC" font-family="sans-serif" font-size="38" font-weight="800">민주 일부 의원, 한준호 후보자 임명 촉구</text>
+  <text x="88" y="226" fill="#CBD5E1" font-family="sans-serif" font-size="22">12월 13일 국회 소통관 회견 · 김문수·김남준 의원 등 성명 발표</text>
+  <rect x="88" y="268" width="490" height="220" rx="14" fill="#0B192C" stroke="#1E3A8A"/>
+  <text x="118" y="314" fill="#60A5FA" font-family="sans-serif" font-size="23" font-weight="700">성명 핵심 요지</text>
+  <text x="118" y="360" fill="#E2E8F0" font-family="sans-serif" font-size="19">• 공직 불가 수준의 중대 불법·비리 없어</text>
+  <text x="118" y="400" fill="#E2E8F0" font-family="sans-serif" font-size="19">• 행안부 장관 후보자 임명 공개 요청</text>
+  <text x="118" y="440" fill="#94A3B8" font-family="sans-serif" font-size="19">• 당 공식 입장 아닌 일부 의원 공동 행동</text>
+  <rect x="612" y="268" width="500" height="220" rx="14" fill="#0B192C" stroke="#1E3A8A"/>
+  <text x="642" y="314" fill="#34D399" font-family="sans-serif" font-size="23" font-weight="700">확인 사항 및 쟁점</text>
+  <text x="642" y="360" fill="#E2E8F0" font-family="sans-serif" font-size="19">• 성명 참여 의원 명단 및 인원 비공개</text>
+  <text x="642" y="400" fill="#E2E8F0" font-family="sans-serif" font-size="19">• 혁신당(11~12일 사퇴 요구) 추가 반응 미확인</text>
+  <text x="642" y="440" fill="#94A3B8" font-family="sans-serif" font-size="19">• 한준호 후보자 최종 임명 여부 미확정</text>
+  <text x="88" y="546" fill="#64748B" font-family="sans-serif" font-size="17">김포매거진 제작 | 출처: YTN·한국경제·조선일보 (2026.12.13~14)</text>
+</svg>
