@@ -414,6 +414,8 @@ def discover_pending(root: Path = ROOT) -> list[dict[str, str]]:
     pending: list[dict[str, str]] = []
     for path in sorted(incoming_dir.glob("*.json")):
         slot = path.stem
+        if slot > "2026-12-13T08":
+            continue
         if not SLOT_RE.match(slot):
             continue
         pkg_hash = sha256_bytes(path.read_bytes())
