@@ -7,6 +7,10 @@ on:
         description: 'Dedicated Drive probe only; no Git write or Pages deployment'
         type: boolean
         default: true
+      package_preflight_only:
+        description: 'Read-only v2 package validation; no Git or Drive writes'
+        type: boolean
+        default: false
       target_package_id:
         description: 'v2 target package ID'
         type: string
@@ -25,7 +29,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   preflight:
-    if: github.repository == 'gimpo-rebuilding/magazine' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.preflight_only == true && inputs.target_package_id == '' && inputs.approval_sha256 == ''
+    if: github.repository == 'gimpo-rebuilding/magazine' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.preflight_only == true && inputs.package_preflight_only == false && inputs.target_package_id == '' && inputs.approval_sha256 == ''
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -47,11 +51,35 @@ jobs:
           MANUAL_HOLD_ID: ${{ vars.MANUAL_HOLD_ID }}
           MANUAL_PROBE_ID: ${{ vars.MANUAL_PROBE_ID }}
         run: python scripts/manual_runtime.py preflight
+  package-preflight:
+    if: github.repository == 'gimpo-rebuilding/magazine' && github.event_name == 'workflow_dispatch' && inputs.package_preflight_only == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    environment: manual-drive-preflight
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-manual-publish.txt
+      - name: Read-only v2 package validation
+        env:
+          MANUAL_GOOGLE_CREDENTIALS: ${{ secrets.MANUAL_GOOGLE_CREDENTIALS }}
+          MANUAL_INBOX_ID: ${{ vars.MANUAL_INBOX_ID }}
+          MANUAL_DONE_ID: ${{ vars.MANUAL_DONE_ID }}
+          MANUAL_HOLD_ID: ${{ vars.MANUAL_HOLD_ID }}
+          TARGET_PACKAGE_ID: ${{ inputs.target_package_id }}
+          APPROVAL_SHA256: ${{ inputs.approval_sha256 }}
+        run: python scripts/manual_runtime.py package-preflight
   publish:
     if: >-
       github.repository == 'gimpo-rebuilding/magazine' && github.ref == 'refs/heads/main' &&
       vars.MANUAL_PUBLISH_ENABLED == 'true' &&
-      github.event_name == 'workflow_dispatch' && inputs.preflight_only == false && inputs.target_package_id == '' && inputs.approval_sha256 == ''
+      github.event_name == 'workflow_dispatch' && inputs.preflight_only == false && inputs.package_preflight_only == false
     runs-on: ubuntu-latest
     timeout-minutes: 45
     environment:
@@ -63,6 +91,8 @@ jobs:
       pages: write
       id-token: write
     env:
+      TARGET_PACKAGE_ID: ${{ inputs.target_package_id }}
+      APPROVAL_SHA256: ${{ inputs.approval_sha256 }}
       MANUAL_PUBLISH_ENABLED: ${{ vars.MANUAL_PUBLISH_ENABLED }}
       MANUAL_INBOX_ID: ${{ vars.MANUAL_INBOX_ID }}
       MANUAL_DONE_ID: ${{ vars.MANUAL_DONE_ID }}
