@@ -114,6 +114,59 @@ class Phase2(unittest.TestCase):
             self.assertEqual(plan['status'],'PENDING_DEPLOY')
             self.assertEqual(rt.read(root/'content/articles.json')['articles'],[a])
             d.move.assert_not_called()
+    def mock_v2_drive(self):
+        d=Mock();d.folders={'inbox':'test-only'}
+        packages={}
+        for suffix in ('fixture','second','broken'):
+            raw=RAW.replace(b'20261213-fixture',('20261213-'+suffix).encode())
+            r=ready(raw);r.update(package_id='manual-20261213-'+suffix,article_id='20261213-'+suffix,article_doc_id='doc-'+suffix,approved_image_file_id='img-'+suffix)
+            r['approval_sha256']=v2.approval(r,r['approved_source_text_sha256'],r['approved_image_sha256'],len(IMG))
+            packages[suffix]=(r,raw)
+        d.children.side_effect=lambda folder: [dict(id=s,name=r['package_id'],mimeType=rt.FOLDERS) for s,(r,_) in packages.items()] if folder=='test-only' else [dict(id=packages[folder][0]['article_doc_id'],name='article'),dict(id=packages[folder][0]['approved_image_file_id'],name='fixture.svg'),dict(id='ready-'+folder,name='ready.json')]
+        d.meta.side_effect=lambda id: dict(name=packages[id][0]['package_id'],mimeType=rt.FOLDERS,trashed=False) if id in packages else dict(name='fixture.svg',size=str(len(IMG)))
+        d.location.return_value='inbox'
+        d.ready.side_effect=lambda folder: v1.canonical(packages[folder][0]) if folder!='broken' else b'{}'
+        d.read.side_effect=lambda folder,id,limit: IMG
+        d.files.get.side_effect=lambda **kw: Mock(**{'execute.return_value':dict(id=kw['fileId'],parents=[kw['fileId'][4:]],trashed=False,mimeType='application/vnd.google-apps.document',modifiedTime='fixed',version='1')})
+        d.files.export.side_effect=lambda **kw: Mock(**{'execute.return_value':packages[kw['fileId'][4:]][1]})
+        return d,packages
+    def test_TC08(self):
+        import os
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);a=v2.parse(RAW);fixture(root,a)
+            d,p=self.mock_v2_drive()
+            before={str(x.relative_to(root)):x.read_bytes() for x in root.rglob('*') if x.is_file()}
+            env=dict(GITHUB_ACTIONS='true',GITHUB_REPOSITORY='gimpo-rebuilding/magazine',TARGET_PACKAGE_ID=PID,APPROVAL_SHA256=p['fixture'][0]['approval_sha256'])
+            def build(candidate):
+                self.assertEqual(rt.read(candidate/'content/articles.json')['articles'],[a])
+                self.assertEqual((candidate/a['image']).read_bytes(),IMG)
+                validate_cli(candidate)
+            with patch.dict(os.environ,env),patch.object(rt.Path,'cwd',return_value=root),patch.object(rt,'connect',return_value=d) as connect,patch.object(rt.Runtime,'build_candidate',side_effect=build) as gate,patch.object(rt,'GitTransaction') as git:
+                rt.package_preflight()
+                connect.assert_called_once_with(True);gate.assert_called_once();git.assert_not_called()
+            self.assertEqual(before,{str(x.relative_to(root)):x.read_bytes() for x in root.rglob('*') if x.is_file()})
+            d.move.assert_not_called();d.files.update.assert_not_called()
+            print('TC08 mock Drive readonly; real adapter and audit/validate; source tree unchanged; moves=0')
+    def test_TC09(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);a=v2.parse(RAW);fixture(root,a)
+            d,p=self.mock_v2_drive()
+            missing=rt.Runtime(OfflineGit(root),d,target='manual-20261213-absent',external='a'*64)
+            before={str(x.relative_to(root)):x.read_bytes() for x in root.rglob('*') if x.is_file()}
+            with self.assertRaisesRegex(v1.Reject,'target package missing'):missing.select()
+            self.assertEqual(before,{str(x.relative_to(root)):x.read_bytes() for x in root.rglob('*') if x.is_file()})
+            d.ready.assert_not_called();d.meta.assert_not_called();d.read.assert_not_called();d.move.assert_not_called()
+            d.reset_mock()
+            runtime=rt.Runtime(OfflineGit(root),d,build=validate_cli,target=PID,external=p['fixture'][0]['approval_sha256'])
+            plan=runtime.select()
+            self.assertEqual(plan['status'],'PENDING_DEPLOY')
+            self.assertEqual(rt.read(root/'content/articles.json')['articles'],[a])
+            self.assertEqual({c.args[0] for c in d.ready.call_args_list},{'fixture'})
+            self.assertEqual({c.args[0] for c in d.meta.call_args_list},{'fixture','img-fixture'})
+            self.assertEqual({c.args[0] for c in d.read.call_args_list},{'fixture'})
+            self.assertEqual({c.args[0] for c in d.children.call_args_list},{'test-only','fixture'})
+            d.move.assert_not_called();d.files.update.assert_not_called()
+            print('TC09 A staged locally; B/C untouched; missing D rejected; moves=0')
     def test_TC11(self):
         r=ready()
         for kwargs in [dict(raw=RAW.replace(b'[1]',b'[1] ')),dict(img=IMG+b' '),dict(name='other.svg'),dict(external='a'*64)]:
