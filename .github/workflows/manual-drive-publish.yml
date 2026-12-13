@@ -11,6 +11,18 @@ on:
         description: 'Read-only v2 package validation; no Git or Drive writes'
         type: boolean
         default: false
+      test_inbox_id:
+        description: 'Isolated test inbox ID (branch preflight only)'
+        type: string
+        default: ''
+      test_done_id:
+        description: 'Isolated test done folder ID'
+        type: string
+        default: ''
+      test_hold_id:
+        description: 'Isolated test hold folder ID'
+        type: string
+        default: ''
       target_package_id:
         description: 'v2 target package ID'
         type: string
@@ -52,12 +64,12 @@ jobs:
           MANUAL_PROBE_ID: ${{ vars.MANUAL_PROBE_ID }}
         run: python scripts/manual_runtime.py preflight
   package-preflight:
-    if: github.repository == 'gimpo-rebuilding/magazine' && github.event_name == 'workflow_dispatch' && inputs.package_preflight_only == true
+    if: github.repository == 'gimpo-rebuilding/magazine' && github.event_name == 'workflow_dispatch' && inputs.package_preflight_only == true && github.actor == 'gimpo-rebuilding' && github.triggering_actor == 'gimpo-rebuilding' && github.ref == 'refs/heads/phase2/docs-direct-20261213'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: read
-    environment: manual-drive-preflight
+    environment: phase2-drive-test
     steps:
       - uses: actions/checkout@v4
         with:
@@ -68,23 +80,33 @@ jobs:
       - run: python -m pip install -r requirements-manual-publish.txt
       - name: Read-only v2 package validation
         env:
-          MANUAL_GOOGLE_CREDENTIALS: ${{ secrets.MANUAL_GOOGLE_CREDENTIALS }}
-          MANUAL_INBOX_ID: ${{ vars.MANUAL_INBOX_ID }}
-          MANUAL_DONE_ID: ${{ vars.MANUAL_DONE_ID }}
-          MANUAL_HOLD_ID: ${{ vars.MANUAL_HOLD_ID }}
+          MANUAL_GOOGLE_CREDENTIALS: ${{ secrets.PHASE2_TEST_GOOGLE_CREDENTIALS }}
+          MANUAL_INBOX_ID: ${{ inputs.test_inbox_id }}
+          MANUAL_DONE_ID: ${{ inputs.test_done_id }}
+          MANUAL_HOLD_ID: ${{ inputs.test_hold_id }}
           TARGET_PACKAGE_ID: ${{ inputs.target_package_id }}
           APPROVAL_SHA256: ${{ inputs.approval_sha256 }}
-        run: python scripts/manual_runtime.py package-preflight
+          PROD_INBOX: ${{ vars.MANUAL_INBOX_ID }}
+          PROD_DONE: ${{ vars.MANUAL_DONE_ID }}
+          PROD_HOLD: ${{ vars.MANUAL_HOLD_ID }}
+        run: |
+          python - <<'PY'
+          import os,re
+          test=[os.environ[k] for k in ('MANUAL_INBOX_ID','MANUAL_DONE_ID','MANUAL_HOLD_ID')]
+          prod=[os.environ[k] for k in ('PROD_INBOX','PROD_DONE','PROD_HOLD')]
+          if not all(re.fullmatch(r'[A-Za-z0-9_-]+',x) for x in test+prod) or len(set(test))!=3 or set(test)&set(prod):
+              raise SystemExit('isolated test folder guard failed')
+          PY
+          python scripts/manual_runtime.py package-preflight
   publish:
     if: >-
       github.repository == 'gimpo-rebuilding/magazine' && github.ref == 'refs/heads/main' &&
-      vars.MANUAL_PUBLISH_ENABLED == 'true' &&
+      vars.MANUAL_PUBLISH_ENABLED == 'true' && github.actor == 'gimpo-rebuilding' && github.triggering_actor == 'gimpo-rebuilding' &&
+      inputs.test_inbox_id == '' && inputs.test_done_id == '' && inputs.test_hold_id == '' &&
       github.event_name == 'workflow_dispatch' && inputs.preflight_only == false && inputs.package_preflight_only == false
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    environment: production-manual-publish
     permissions:
       contents: write
       actions: read
