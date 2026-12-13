@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ManualPublishV2Ready",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "mode",
+    "package_id",
+    "article_id",
+    "action",
+    "article_doc_id",
+    "approved_source_text_sha256",
+    "approved_image_file_id",
+    "approved_image_filename",
+    "target_image_path",
+    "approved_image_size",
+    "approved_image_sha256",
+    "approval_sha256"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0"
+    },
+    "mode": {
+      "const": "docs-direct"
+    },
+    "package_id": {
+      "type": "string",
+      "pattern": "^manual-[0-9]{8}-[a-z0-9-]+$"
+    },
+    "article_id": {
+      "type": "string",
+      "pattern": "^[0-9]{8}-[a-z0-9-]+$"
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "create",
+        "update"
+      ]
+    },
+    "article_doc_id": {
+      "type": "string",
+      "minLength": 10
+    },
+    "approved_source_text_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "approved_image_file_id": {
+      "type": "string",
+      "minLength": 10
+    },
+    "approved_image_filename": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._-]+\\.(svg|png|jpg|jpeg|webp)$"
+    },
+    "target_image_path": {
+      "type": "string",
+      "pattern": "^assets/images/(infographics/)?[A-Za-z0-9._-]+\\.(svg|png|jpg|jpeg|webp)$"
+    },
+    "approved_image_size": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10485760
+    },
+    "approved_image_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "expected_article_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "approval_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "approved_modified_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "approved_doc_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audit_ref": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "action": {
+            "const": "create"
+          }
+        }
+      },
+      "then": {
+        "not": {
+          "required": [
+            "expected_article_sha256"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "action": {
+            "const": "update"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "expected_article_sha256"
+        ]
+      }
+    }
+  ]
+}
