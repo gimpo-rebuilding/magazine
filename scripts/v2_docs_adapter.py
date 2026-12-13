@@ -3,7 +3,7 @@ import datetime, json, re
 from pathlib import Path
 from urllib.parse import urlparse
 from jsonschema import Draft202012Validator, FormatChecker
-from pull_drive_package import Reject, digest, json_load, protected
+from pull_drive_package import Reject, digest, json_load, protected, canonical, validate_article, asset_check
 
 SCHEMA=Path(__file__).resolve().parents[1]/'schemas/manual-publish-v2-ready.schema.json'
 KEYS=dict(ID='id',TITLE='title',CATEGORY='category',DATE='date',TYPE='type',PRIORITY='priority',SUMMARY='summary',TAGS='tags',IMAGE='image',IMAGE_ALT='imageAlt',IMAGE_CAPTION='imageCaption',THUMBNAIL_TYPE='thumbnailType',IMAGE_PLACEMENT='imagePlacement')
@@ -93,14 +93,41 @@ def export_checked(files,doc_id,folder):
     require(before==after,'EXPORT_RACE_DETECTED')
     return raw
 
-def verify(ready,raw,image,folder_name,image_name,target,external,config,old=None):
+def verify(ready,raw,image,folder_name,image_name,target,external,config,old=None,resume=False):
     r=ready
     require(not list(Draft202012Validator(json_load(SCHEMA.read_bytes()),format_checker=FormatChecker()).iter_errors(r)),'ready schema')
     a=parse(raw)
     require(r['package_id']=='manual-'+r['article_id']==folder_name==target and a['id']==r['article_id'] and image_name==r['approved_image_filename']==Path(a['image']).name and a['image']==r['target_image_path'],'identifier mismatch')
     require(not protected(a,config) and not (old and protected(old,config)),'protected v2')
     require(isinstance(image,bytes) and 0<len(image)<=(2*1024*1024 if image_name.endswith('.svg') else 10*1024*1024),'image size')
+    require(not a.get('figures') and a.get('image') and not (old and old.get('figures')), 'unsupported v2 assets')
+    if not resume:
+        require((r['action']=='create' and old is None) or (r['action']=='update' and old is not None and digest(canonical(old))==r['expected_article_sha256']), 'stale update or create conflict')
+    validate_article(a)
+    asset_check(a['image'],image)
     sh,ih,ah=digest(raw),digest(image),digest(serialize(a))
     ap=approval(r,sh,ih,len(image))
     require(sh==r['approved_source_text_sha256'] and ih==r['approved_image_sha256'] and len(image)==r['approved_image_size'] and ap==r['approval_sha256']==external,'UNAPPROVED_EDIT')
     return a,{'approval_sha256':ap,'source_text_sha256':sh,'article_json_sha256':ah,'image_sha256':ih,'v2_tx_fingerprint':tx_fingerprint(target,sh,ah,ih,ap)}
+
+def load(drive,folder,target,external,config,rows,resume=False):
+    require(re.fullmatch(r'manual-[0-9]{8}-[a-z0-9-]+',target) and re.fullmatch(r'[a-f0-9]{64}',external),'v2 approval pair')
+    fm=drive.meta(folder)
+    require(fm.get('name')==target and fm.get('mimeType')=='application/vnd.google-apps.folder' and not fm.get('trashed') and drive.location(folder) in ('inbox','done'),'folder mismatch')
+    raw_ready=drive.ready(folder)
+    require(raw_ready is not None,'missing ready')
+    r=json_load(raw_ready)
+    require(not list(Draft202012Validator(json_load(SCHEMA.read_bytes()),format_checker=FormatChecker()).iter_errors(r)),'ready schema')
+    entries=drive.children(folder)
+    require(len(entries)==3 and {x['id'] for x in entries if x.get('name')!='ready.json'}=={r['article_doc_id'],r['approved_image_file_id']},'unsupported package contents')
+    image_id=r['approved_image_file_id']
+    before=drive.meta(image_id)
+    require(before.get('name')==r['approved_image_filename'] and str(before.get('size'))==str(r['approved_image_size']),'UNAPPROVED_EDIT')
+    raw=export_checked(drive.files,r['article_doc_id'],folder)
+    image=drive.read(folder,image_id,10*1024*1024)
+    require(before==drive.meta(image_id) and raw_ready==drive.ready(folder),'UNAPPROVED_EDIT')
+    old=next((a for a in rows if a['id']==r['article_id']),None)
+    a,proof=verify(r,raw,image,fm['name'],before['name'],target,external,config,old,resume)
+    if resume:
+        require(old is not None and canonical(old)==canonical(a),'committed article mismatch')
+    return r,a,{a['image']:image},proof
