@@ -11,8 +11,6 @@ on:
         description: 'Exact manifest SHA-256 for explicitly approved protected article (optional)'
         type: string
         default: ''
-  schedule:
-    - cron: '35 * * * *'
 permissions: {}
 concurrency:
   group: magazine-main-deploy
@@ -45,8 +43,7 @@ jobs:
     if: >-
       github.repository == 'gimpo-rebuilding/magazine' && github.ref == 'refs/heads/main' &&
       vars.MANUAL_PUBLISH_ENABLED == 'true' &&
-      ((github.event_name == 'workflow_dispatch' && inputs.preflight_only == false) ||
-       (github.event_name == 'schedule' && vars.MANUAL_PUBLISH_POLL_ENABLED == 'true'))
+      github.event_name == 'workflow_dispatch' && inputs.preflight_only == false
     runs-on: ubuntu-latest
     timeout-minutes: 45
     environment:
