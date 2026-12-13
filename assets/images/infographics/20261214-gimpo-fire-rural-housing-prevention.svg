@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0F172A"/>
+  <rect x="48" y="48" width="1104" height="534" rx="20" fill="#1E293B" stroke="#F97316" stroke-width="2"/>
+  <rect x="88" y="88" width="210" height="38" rx="19" fill="#EA580C"/>
+  <text x="193" y="113" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">김포 · 안전</text>
+  <text x="88" y="182" fill="#F8FAFC" font-family="sans-serif" font-size="38" font-weight="800">김포소방서, 주택화재 취약지역 예방대책 추진</text>
+  <text x="88" y="226" fill="#CBD5E1" font-family="sans-serif" font-size="22">월곶·하성·대곶·양촌 대상 · 내년 2월까지 겨울철 집중 안전 홍보</text>
+  <rect x="88" y="268" width="490" height="220" rx="14" fill="#0F172A" stroke="#7C2D12"/>
+  <text x="118" y="314" fill="#FB923C" font-family="sans-serif" font-size="23" font-weight="700">추진 배경 및 대상</text>
+  <text x="118" y="360" fill="#E2E8F0" font-family="sans-serif" font-size="20">• 2021~2025년 관내 주택화재 121건</text>
+  <text x="118" y="400" fill="#E2E8F0" font-family="sans-serif" font-size="20">• 대상: 월곶·하성·대곶·양촌 4개 읍·면</text>
+  <text x="118" y="440" fill="#94A3B8" font-family="sans-serif" font-size="19">• 기간: 2027년 2월까지 겨울철 집중 운영</text>
+  <rect x="612" y="268" width="500" height="220" rx="14" fill="#0F172A" stroke="#7C2D12"/>
+  <text x="642" y="314" fill="#38BDF8" font-family="sans-serif" font-size="23" font-weight="700">핵심 예방 활동</text>
+  <text x="642" y="360" fill="#E2E8F0" font-family="sans-serif" font-size="20">• 겨울철 난방용품 안전사용 수칙 안내</text>
+  <text x="642" y="400" fill="#E2E8F0" font-family="sans-serif" font-size="20">• 소화기·감지기 등 주택용 소방시설 점검</text>
+  <text x="642" y="440" fill="#94A3B8" font-family="sans-serif" font-size="19">• 응급 맞춤형 대응 119안심콜 가입 홍보</text>
+  <text x="88" y="546" fill="#64748B" font-family="sans-serif" font-size="17">김포매거진 제작 | 출처: 김포신문 (2026.12.13)</text>
+</svg>
