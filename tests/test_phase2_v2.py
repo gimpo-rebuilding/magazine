@@ -137,12 +137,21 @@ class Phase2(unittest.TestCase):
         tags=next(x for x in RAW.splitlines() if x.startswith(b'@TAGS:'))
         variants += [RAW.replace(tags,b'@TAGS: '+x) for x in [b'a,,b',b'a,a',b'a,b,c,d,e,f,g,h,i,j,k']]
         self.reject_raw(*variants)
-        large=b'<svg>'+b' '*(201*1024)+b'</svg>'
-        self.assertLess(len(large),2*1024*1024)
-        with self.assertRaisesRegex(v1.Reject,'unsafe SVG prolog'):v1.asset_check('assets/images/fixture.svg',large)
-        with self.assertRaises(v1.Reject):verify(img=large)
-        print('SVG 201 KiB: v1 and v2 reject; contract mismatch')
-        self.fail('v2 contract allows SVG up to 2 MiB; current asset_check rejects 201 KiB')
+        limit=200*1024
+        for size in (limit-1,limit,limit+1):
+            with self.subTest(svg_bytes=size):
+                img=IMG.replace(b'</svg>',b' '*(size-len(IMG))+b'</svg>')
+                self.assertEqual(len(img),size)
+                if size<=limit:
+                    v1.asset_check('assets/images/fixture.svg',img)
+                    verify(img=img)
+                    print(f'SVG {size} bytes: v1 and v2 accept')
+                else:
+                    with self.assertRaisesRegex(v1.Reject,'unsafe SVG prolog'):
+                        v1.asset_check('assets/images/fixture.svg',img)
+                    with self.assertRaisesRegex(v1.Reject,'image size'):
+                        verify(img=img)
+                    print(f'SVG {size} bytes: v1 and v2 reject')
     def test_TC14(self):
         r=ready();a,proof=verify(r)
         for status in ['PENDING_DEPLOY','AUDIT_PENDING','ACK_PENDING']:

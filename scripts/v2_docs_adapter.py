@@ -99,7 +99,7 @@ def verify(ready,raw,image,folder_name,image_name,target,external,config,old=Non
     a=parse(raw)
     require(r['package_id']=='manual-'+r['article_id']==folder_name==target and a['id']==r['article_id'] and image_name==r['approved_image_filename']==Path(a['image']).name and a['image']==r['target_image_path'],'identifier mismatch')
     require(not protected(a,config) and not (old and protected(old,config)),'protected v2')
-    require(isinstance(image,bytes) and 0<len(image)<=(2*1024*1024 if image_name.endswith('.svg') else 10*1024*1024),'image size')
+    require(isinstance(image,bytes) and 0<len(image)<=(200*1024 if image_name.endswith('.svg') else 10*1024*1024),'image size')
     require(not a.get('figures') and a.get('image') and not (old and old.get('figures')), 'unsupported v2 assets')
     if not resume:
         require((r['action']=='create' and old is None) or (r['action']=='update' and old is not None and digest(canonical(old))==r['expected_article_sha256']), 'stale update or create conflict')
