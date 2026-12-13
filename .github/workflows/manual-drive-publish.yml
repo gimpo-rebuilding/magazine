@@ -97,7 +97,53 @@ jobs:
           if not all(re.fullmatch(r'[A-Za-z0-9_-]+',x) for x in test+prod) or len(set(test))!=3 or set(test)&set(prod):
               raise SystemExit('isolated test folder guard failed')
           PY
-          python scripts/manual_runtime.py package-preflight
+          python - <<'PY'
+          import os,sys
+          sys.path.insert(0,'scripts')
+          import manual_runtime as rt
+          from pull_drive_package import Reject
+          expected=['1SMH3mCTAA-jFPD-tv9JTZRQSAeay3tlC','1CKPQTQs9pV-NH6HHIsUnJZHkpkxZisHM','1UTShGTWi9BY4KDhmyNM2JHo6XTMk0WAi']
+          if [os.environ[k] for k in ('MANUAL_INBOX_ID','MANUAL_DONE_ID','MANUAL_HOLD_ID')]!=expected:
+              raise SystemExit('unapproved test folder IDs')
+          if os.environ['TARGET_PACKAGE_ID']!='manual-20261213-phase2-test-a':
+              raise SystemExit('test A required')
+          drive=rt.connect(True)
+          def snapshot():
+              return {k:sorted((x['id'],x['name']) for x in drive.children(v)) for k,v in drive.folders.items()}
+          before=snapshot()
+          print('before',before)
+          if sorted(n for _,n in before['inbox'])!=['manual-20261213-phase2-test-a','manual-20261213-phase2-test-b','manual-20261213-phase2-test-c'] or before['done'] or before['hold']:
+              raise SystemExit('unexpected fixture layout')
+          allowed={x for x,n in before['inbox'] if n=='manual-20261213-phase2-test-a'}
+          forbidden={x for x,n in before['inbox'] if n!='manual-20261213-phase2-test-a'}
+          calls=[]
+          for name in ('meta','children','ready','read','location'):
+              original=getattr(drive,name)
+              def traced(*args,_name=name,_original=original,**kwargs):
+                  calls.append((_name,args[0]))
+                  if args[0] in forbidden: raise AssertionError('non-target access')
+                  return _original(*args,**kwargs)
+              setattr(drive,name,traced)
+          def deny(*a,**k): raise AssertionError('write forbidden')
+          drive.move=deny
+          drive.files.update=deny
+          rt.connect=lambda readonly=False: drive if readonly else deny()
+          rt.package_preflight()
+          print('TC08 PASS; TC09 A access',calls)
+          calls.clear()
+          os.environ['TARGET_PACKAGE_ID']='manual-20261213-phase2-test-d'
+          try:
+              rt.package_preflight()
+          except Reject as exc:
+              if 'target package missing' not in str(exc): raise
+              print('TC09 D expected rejection',str(exc))
+          else: raise AssertionError('missing D accepted')
+          if calls!=[('children',expected[0])]: raise AssertionError('unexpected D access')
+          after=snapshot()
+          print('after',after)
+          if before!=after: raise AssertionError('folder membership changed')
+          print('TC09 PASS; folder membership unchanged; writes blocked')
+          PY
   publish:
     if: >-
       github.repository == 'gimpo-rebuilding/magazine' && github.ref == 'refs/heads/main' &&
