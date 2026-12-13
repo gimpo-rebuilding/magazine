@@ -7,6 +7,14 @@ on:
         description: 'Dedicated Drive probe only; no Git write or Pages deployment'
         type: boolean
         default: true
+      target_package_id:
+        description: 'v2 target package ID'
+        type: string
+        default: ''
+      approval_sha256:
+        description: 'v2 external approval SHA-256'
+        type: string
+        default: ''
       approved_manifest_sha256:
         description: 'Exact manifest SHA-256 for explicitly approved protected article (optional)'
         type: string
@@ -17,7 +25,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   preflight:
-    if: github.repository == 'gimpo-rebuilding/magazine' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.preflight_only == true
+    if: github.repository == 'gimpo-rebuilding/magazine' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.preflight_only == true && inputs.target_package_id == '' && inputs.approval_sha256 == ''
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -43,7 +51,7 @@ jobs:
     if: >-
       github.repository == 'gimpo-rebuilding/magazine' && github.ref == 'refs/heads/main' &&
       vars.MANUAL_PUBLISH_ENABLED == 'true' &&
-      github.event_name == 'workflow_dispatch' && inputs.preflight_only == false
+      github.event_name == 'workflow_dispatch' && inputs.preflight_only == false && inputs.target_package_id == '' && inputs.approval_sha256 == ''
     runs-on: ubuntu-latest
     timeout-minutes: 45
     environment:
