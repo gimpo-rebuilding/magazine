@@ -1,0 +1,78 @@
+name: Facebook Auto Publish
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '실행 모드 (최초 1회는 bootstrap 실행)'
+        required: true
+        default: 'dry_run'
+        type: choice
+        options:
+          - dry_run
+          - bootstrap
+          - publish
+
+concurrency:
+  group: facebook-auto-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  auto-publish:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' || vars.FB_AUTO_PUBLISH_ENABLED == 'true'
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run Facebook auto-publish script
+        id: run_publish
+        continue-on-error: true
+        env:
+          FB_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID: "1419273054612017"
+          RSS_URL: "https://gimpo-rebuilding.github.io/magazine/rss.xml"
+          SITE_BASE_URL: "https://gimpo-rebuilding.github.io/magazine"
+          STATE_PATH: "state/facebook_published.json"
+          FB_AUTO_PUBLISH_ENABLED: ${{ vars.FB_AUTO_PUBLISH_ENABLED || 'false' }}
+          FB_TOKEN_EXPIRES_AT: "2027-02-12"
+          RUN_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'publish' }}
+          MAX_POSTS_PER_RUN: "3"
+        run: python3 scripts/facebook_auto_publish.py
+
+      # FB-F02 & FB-F07: 스크립트 일부 실패 시에도 원장 커밋 우선 수행 + rebase 3회 재시도
+      - name: Commit updated publish ledger
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain state/facebook_published.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state/facebook_published.json
+            git commit -m "chore: update facebook publish ledger [skip ci]"
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin main && git push && exit 0
+              sleep 3
+            done
+            echo "ERROR: 원장 푸시 3회 실패"
+            exit 1
+          fi
+
+      # FB-F08: 실패 시 GitHub Issue 자동 알림 (중복 이슈 방지)
+      - name: Notify failure via GitHub Issue
+        if: steps.run_publish.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="[장애알림] Facebook 자동발행 실패"
+          EXISTING=$(gh issue list --state open --search "$TITLE in:title" --json number --jq 'length')
+          if [ "$EXISTING" -eq 0 ]; then
+            gh issue create --title "$TITLE" --body "실행 로그 확인: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          fi
+          exit 1
