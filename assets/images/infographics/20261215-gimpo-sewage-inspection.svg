@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#0B192C"/>
+  <rect x="48" y="48" width="1184" height="624" rx="22" fill="#13294B" stroke="#F59E0B" stroke-width="2"/>
+  <rect x="92" y="92" width="220" height="40" rx="20" fill="#D97706"/>
+  <text x="202" y="119" fill="#FFFFFF" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">김포 · 환경</text>
+  <text x="92" y="204" fill="#F8FAFC" font-family="sans-serif" font-size="40" font-weight="800">김포시, 소규모 오수처리시설 60개소 집중 점검</text>
+  <text x="92" y="260" fill="#FBBF24" font-family="sans-serif" font-size="34" font-weight="700">6곳 수질 기준 초과 — 개선명령 및 과태료 790만 원</text>
+  <rect x="92" y="330" width="340" height="210" rx="14" fill="#0B192C" stroke="#38BDF8"/>
+  <text x="262" y="405" fill="#38BDF8" font-family="sans-serif" font-size="46" font-weight="800" text-anchor="middle">60개소</text>
+  <text x="262" y="460" fill="#E2E8F0" font-family="sans-serif" font-size="20" text-anchor="middle">10.19~11.27 집중 점검</text>
+  <rect x="470" y="330" width="340" height="210" rx="14" fill="#0B192C" stroke="#10B981"/>
+  <text x="640" y="405" fill="#34D399" font-family="sans-serif" font-size="46" font-weight="800" text-anchor="middle">54개소</text>
+  <text x="640" y="460" fill="#E2E8F0" font-family="sans-serif" font-size="20" text-anchor="middle">방류수 수질 기준 적합</text>
+  <rect x="848" y="330" width="340" height="210" rx="14" fill="#0B192C" stroke="#EF4444"/>
+  <text x="1018" y="405" fill="#F87171" font-family="sans-serif" font-size="46" font-weight="800" text-anchor="middle">6개소</text>
+  <text x="1018" y="460" fill="#E2E8F0" font-family="sans-serif" font-size="20" text-anchor="middle">개선명령 · 과태료 790만 원</text>
+  <text x="92" y="628" fill="#94A3B8" font-family="sans-serif" font-size="18">김포매거진 제작 | 김포시 공식 보도자료 (2026.12.14)</text>
+</svg>
