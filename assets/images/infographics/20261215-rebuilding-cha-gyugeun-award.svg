@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#0F172A"/>
+  <rect x="48" y="48" width="1184" height="624" rx="22" fill="#1E293B" stroke="#FBBF24" stroke-width="2"/>
+  <rect x="92" y="92" width="240" height="40" rx="20" fill="#D97706"/>
+  <text x="212" y="119" fill="#FFFFFF" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">조국혁신당 · 의정</text>
+  <text x="92" y="210" fill="#F8FAFC" font-family="sans-serif" font-size="44" font-weight="800">차규근 조국혁신당 의원</text>
+  <text x="92" y="276" fill="#FBBF24" font-family="sans-serif" font-size="44" font-weight="800">‘2026 초정대상’ 수상</text>
+  <rect x="92" y="350" width="1096" height="180" rx="16" fill="#0F172A" stroke="#334155"/>
+  <text x="132" y="410" fill="#E2E8F0" font-family="sans-serif" font-size="24">• 일시·장소: 2026년 12월 14일, 여의도 페어몬트 앰배서더 서울</text>
+  <text x="132" y="460" fill="#E2E8F0" font-family="sans-serif" font-size="24">• 행사: 2026 초정대상 및 목민감사패 시상식</text>
+  <text x="132" y="508" fill="#94A3B8" font-family="sans-serif" font-size="20">• 민생·경제 분야 성실한 의정활동 공로 인정</text>
+  <text x="92" y="628" fill="#94A3B8" font-family="sans-serif" font-size="18">김포매거진 제작 | 2026.12.15</text>
+</svg>
