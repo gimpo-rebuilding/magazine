@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#0B192C"/>
+  <rect x="48" y="48" width="1184" height="624" rx="22" fill="#13294B" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="92" y="92" width="220" height="40" rx="20" fill="#0284C7"/>
+  <text x="202" y="119" fill="#FFFFFF" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">김포 · 시정</text>
+  <text x="92" y="204" fill="#F8FAFC" font-family="sans-serif" font-size="42" font-weight="800">김포시, 유럽평의회 '상호문화도시' 평가</text>
+  <text x="92" y="262" fill="#38BDF8" font-family="sans-serif" font-size="42" font-weight="800">17개 항목 중 10개 만점 달성</text>
+  <rect x="92" y="330" width="340" height="210" rx="14" fill="#0B192C" stroke="#1E3A8A"/>
+  <text x="262" y="395" fill="#38BDF8" font-family="sans-serif" font-size="44" font-weight="800" text-anchor="middle">10 / 17</text>
+  <text x="262" y="450" fill="#E2E8F0" font-family="sans-serif" font-size="20" text-anchor="middle">평가 항목 만점 기록</text>
+  <text x="262" y="485" fill="#94A3B8" font-family="sans-serif" font-size="17" text-anchor="middle">공공서비스·미디어·노동시장 100점</text>
+  <rect x="470" y="330" width="340" height="210" rx="14" fill="#0B192C" stroke="#1E3A8A"/>
+  <text x="640" y="395" fill="#34D399" font-family="sans-serif" font-size="36" font-weight="800" text-anchor="middle">2027 정상회의</text>
+  <text x="640" y="450" fill="#E2E8F0" font-family="sans-serif" font-size="20" text-anchor="middle">리더십 정상회의 초청</text>
+  <text x="640" y="485" fill="#94A3B8" font-family="sans-serif" font-size="17" text-anchor="middle">국제 상호문화도시 네트워크</text>
+  <rect x="848" y="330" width="340" height="210" rx="14" fill="#0B192C" stroke="#1E3A8A"/>
+  <text x="1018" y="395" fill="#FBBF24" font-family="sans-serif" font-size="36" font-weight="800" text-anchor="middle">12월 17일</text>
+  <text x="1018" y="450" fill="#E2E8F0" font-family="sans-serif" font-size="20" text-anchor="middle">장기도서관 토크콘서트</text>
+  <text x="1018" y="485" fill="#94A3B8" font-family="sans-serif" font-size="17" text-anchor="middle">시민과 상호문화 성과 공유</text>
+  <text x="92" y="628" fill="#94A3B8" font-family="sans-serif" font-size="18">김포매거진 제작 | 2026.12.15</text>
+</svg>
