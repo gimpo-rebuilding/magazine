@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#0B192C"/>
+  <rect x="56" y="56" width="1168" height="608" rx="22" fill="#13294B" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="100" y="100" width="240" height="38" rx="19" fill="#0284C7"/>
+  <text x="220" y="125" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">조국혁신당 전북도당</text>
+  <text x="100" y="206" fill="#F8FAFC" font-family="sans-serif" font-size="39" font-weight="800">“2차 공공기관 이전, 정부는 전북 소외 끝내라”</text>
+  <text x="100" y="262" fill="#38BDF8" font-family="sans-serif" font-size="36" font-weight="800">이전 로드맵 조속 확정·초당적 공동 대응 촉구</text>
+  <rect x="100" y="328" width="336" height="205" rx="14" fill="#0B192C" stroke="#38BDF8"/>
+  <text x="268" y="398" fill="#38BDF8" font-family="sans-serif" font-size="34" font-weight="800" text-anchor="middle">2차 이전 로드맵</text>
+  <text x="268" y="448" fill="#E2E8F0" font-family="sans-serif" font-size="19" text-anchor="middle">정부 계획 연내 확정 요구</text>
+  <text x="268" y="482" fill="#94A3B8" font-family="sans-serif" font-size="16" text-anchor="middle">지방 소멸 위기 대응 시급</text>
+  <rect x="472" y="328" width="336" height="205" rx="14" fill="#0B192C" stroke="#34D399"/>
+  <text x="640" y="398" fill="#34D399" font-family="sans-serif" font-size="34" font-weight="800" text-anchor="middle">핵심 기관 배치</text>
+  <text x="640" y="448" fill="#E2E8F0" font-family="sans-serif" font-size="19" text-anchor="middle">금융 · 농생명 · 탄소 분야</text>
+  <text x="640" y="482" fill="#94A3B8" font-family="sans-serif" font-size="16" text-anchor="middle">전북 특화 산업 거점 육성</text>
+  <rect x="844" y="328" width="336" height="205" rx="14" fill="#0B192C" stroke="#FBBF24"/>
+  <text x="1012" y="398" fill="#FBBF24" font-family="sans-serif" font-size="34" font-weight="800" text-anchor="middle">초당적 공동 전선</text>
+  <text x="1012" y="448" fill="#E2E8F0" font-family="sans-serif" font-size="19" text-anchor="middle">여야 정치권·지자체·시민사회</text>
+  <text x="1012" y="482" fill="#94A3B8" font-family="sans-serif" font-size="16" text-anchor="middle">전북도의회 브리핑룸 12.16 회견</text>
+  <text x="100" y="618" fill="#94A3B8" font-family="sans-serif" font-size="17">김포매거진 제작 | 2026.12.16</text>
+</svg>
