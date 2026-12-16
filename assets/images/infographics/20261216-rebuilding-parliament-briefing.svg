@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#0F172A"/>
+  <rect x="56" y="56" width="1168" height="608" rx="22" fill="#1E293B" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="100" y="100" width="230" height="38" rx="19" fill="#1D4ED8"/>
+  <text x="215" y="125" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">조국혁신당 · 국회 브리핑</text>
+  <text x="100" y="206" fill="#F8FAFC" font-family="sans-serif" font-size="39" font-weight="800">“조희대 탄핵 여론 바뀔 것…적극 동참”</text>
+  <text x="100" y="262" fill="#93C5FD" font-family="sans-serif" font-size="36" font-weight="800">사법개혁 완수·민주 진영 결속 촉구</text>
+  <rect x="100" y="328" width="336" height="205" rx="14" fill="#0F172A" stroke="#60A5FA"/>
+  <text x="268" y="398" fill="#60A5FA" font-family="sans-serif" font-size="34" font-weight="800" text-anchor="middle">진상 규명·공감 확산</text>
+  <text x="268" y="448" fill="#E2E8F0" font-family="sans-serif" font-size="19" text-anchor="middle">계엄 당시 사법 수장 행보</text>
+  <text x="268" y="482" fill="#94A3B8" font-family="sans-serif" font-size="16" text-anchor="middle">실체 규명 통한 탄핵 정당성 입증</text>
+  <rect x="472" y="328" width="336" height="205" rx="14" fill="#0F172A" stroke="#FBBF24"/>
+  <text x="640" y="398" fill="#FBBF24" font-family="sans-serif" font-size="34" font-weight="800" text-anchor="middle">헌재 신속 심리 촉구</text>
+  <text x="640" y="448" fill="#E2E8F0" font-family="sans-serif" font-size="19" text-anchor="middle">6가지 탄핵 소추 사유</text>
+  <text x="640" y="482" fill="#94A3B8" font-family="sans-serif" font-size="16" text-anchor="middle">엄정한 헌법재판 절차 강조</text>
+  <rect x="844" y="328" width="336" height="205" rx="14" fill="#0F172A" stroke="#34D399"/>
+  <text x="1012" y="398" fill="#34D399" font-family="sans-serif" font-size="34" font-weight="800" text-anchor="middle">야권·지지층 공조</text>
+  <text x="1012" y="448" fill="#E2E8F0" font-family="sans-serif" font-size="19" text-anchor="middle">사법 권력의 민주적 통제</text>
+  <text x="1012" y="482" fill="#94A3B8" font-family="sans-serif" font-size="16" text-anchor="middle">박병언 선임대변인 12.16 브리핑</text>
+  <text x="100" y="618" fill="#94A3B8" font-family="sans-serif" font-size="17">김포매거진 제작 | 2026.12.16</text>
+</svg>
