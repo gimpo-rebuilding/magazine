@@ -1,0 +1,21 @@
+{
+  "style": "<style>.gm-line5{margin:2em 0;overflow-x:auto;font-variant-numeric:tabular-nums}.gm-line5 table{border-collapse:collapse;width:100%;background:#fff;color:#20233c;font-size:clamp(13px,3.3vw,16px);line-height:1.55}.gm-line5 caption{text-align:left;font-weight:800;font-size:1.18em;padding:0 0 12px;color:#513273}.gm-line5 :is(td,th){border-bottom:1px solid #e1ddec;padding:11px clamp(4px,1.3vw,14px);text-align:left;word-break:keep-all}.gm-line5 thead{background:#46305e;color:white}.gm-line5 tbody th{background:#f5f1fa}.gm-line5 th:first-child{white-space:nowrap}.gm-line5 table:has(th:nth-child(4)) tr>:not(:first-child){text-align:right}.gm-line5 small{display:block;color:#545971;font-size:.84em;line-height:1.65;margin-top:9px}.feature-figure img{max-width:100%;height:auto}</style>",
+  "script": "",
+  "blocks": {
+    "24": [
+      "<div class=\"gm-line5\"><table><caption>세 노선, 얼마나 달랐을까</caption><thead><tr><th scope=\"col\">구분</th><th scope=\"col\">김포시안</th><th scope=\"col\">인천시안</th><th scope=\"col\">대광위 조정안</th></tr></thead><tbody><tr><th scope=\"row\">연장 거리</th><td>23.90㎞</td><td>25.94㎞</td><td>25.56㎞</td></tr><tr><th scope=\"row\">통행시간</th><td>23.7분</td><td>26.7분</td><td>25.7분</td></tr><tr><th scope=\"row\">사업비(억 원)</th><td>27,900</td><td>31,700</td><td>30,700</td></tr><tr><th scope=\"row\">하루 수요(명)</th><td>106,250</td><td>110,654</td><td>114,807</td></tr></tbody></table><small>2024년 1월 대광위 발표 당시 추정치. 통행시간은 연장 구간 기준이다. <a href=\"https://www.seoul.co.kr/news/newsView.php?id=20240119500087\">당시 노선도 보기</a></small></div>"
+    ],
+    "45": [
+      "<div class=\"gm-line5\"><table><caption>추가검토사업에서 기본계획까지</caption><thead><tr><th scope=\"col\">시기</th><th scope=\"col\">주요 내용</th></tr></thead><tbody><tr><th scope=\"row\">2021년 7월</th><td>광역교통 시행계획 추가검토사업 반영</td></tr><tr><th scope=\"row\">2022년 11월</th><td>서울시·강서구·김포시 업무협약, 한강2 콤팩트시티 발표</td></tr><tr><th scope=\"row\">2023년 5월</th><td>김포시·인천 서구 업무협약</td></tr><tr><th scope=\"row\">2023년 8월</th><td>김포시 제안 노선 제출</td></tr><tr><th scope=\"row\">2024년 1월</th><td>대광위 노선 조정안 발표</td></tr><tr><th scope=\"row\">2024년 8월</th><td>광역교통 시행계획 변경 고시</td></tr><tr><th scope=\"row\">2024년 9월</th><td>예비타당성조사 착수</td></tr><tr><th scope=\"row\">2026년 3월 10일</th><td>예비타당성조사 통과</td></tr><tr><th scope=\"row\">2026년 11월 3일</th><td>기본계획 수립 용역 착수</td></tr></tbody></table><small>자료=김포시·경기도·경기도의회 행정사무감사 회의록</small></div>"
+    ],
+    "47": [
+      "<div class=\"gm-line5\"><table><caption>발표 단계별 총사업비</caption><thead><tr><th scope=\"col\">구분</th><th scope=\"col\">총사업비</th></tr></thead><tbody><tr><th scope=\"row\">2024년 1월 대광위 조정안</th><td>3조 700억 원</td></tr><tr><th scope=\"row\">2024년 8월 광역교통 시행계획</th><td>3조 3,302억 원</td></tr><tr><th scope=\"row\">2026년 예비타당성조사 기준</th><td>3조 7,511억 원</td></tr></tbody></table><small>산정 시점과 가격 기준, 검토 범위가 달라 금액 차이 전체를 공사비 증가분으로 해석하기는 어렵다.</small></div>"
+    ],
+    "54": [
+      "<div class=\"gm-line5\"><table><caption>추가 역사를 결정하기 전에 공개해야 할 자료</caption><thead><tr><th scope=\"col\">검토 항목</th><th scope=\"col\">시민이 확인할 내용</th></tr></thead><tbody><tr><th scope=\"row\">이용 수요</th><td>하루 이용객과 출퇴근 시간대 승객 수</td></tr><tr><th scope=\"row\">접근성</th><td>역 신설로 주민들이 줄일 수 있는 이동시간</td></tr><tr><th scope=\"row\">통행시간</th><td>기존 승객이 추가로 부담할 정차·우회 시간</td></tr><tr><th scope=\"row\">경제성</th><td>추가 건설비와 연간 운영비, 부담 주체</td></tr><tr><th scope=\"row\">혼잡도</th><td>풍무·고촌 등 주요 구간의 승차 여건</td></tr><tr><th scope=\"row\">사업 일정</th><td>추가 역 검토가 착공과 개통에 미칠 영향</td></tr></tbody></table><small>김포매거진이 제안하는 비교 항목</small></div>"
+    ],
+    "57": [
+      "<div class=\"gm-line5\"><table><caption>같은 장기와 풍무 사이, 서로 다른 생활권</caption><thead><tr><th scope=\"col\">노선</th><th scope=\"col\">서울 방향 주요 경유 순서</th></tr></thead><tbody><tr><th scope=\"row\">김포골드라인</th><td>장기 → 운양 → 걸포북변 → 사우 → 풍무</td></tr><tr><th scope=\"row\">5호선 조정안</th><td>장기 → 감정 → 검단 2개 역 → 풍무</td></tr></tbody></table><small>5호선은 2024년 1월 조정안 기준. 세부 노선과 역 위치는 바뀔 수 있다. <a href=\"https://www.gimpo.go.kr/portal/sub.do?key=11397\">김포시 노선도 보기</a></small></div>"
+    ]
+  }
+}
