@@ -1,0 +1,10 @@
+{
+  "slot": "2026-12-20T08",
+  "status": "failed",
+  "package_sha256": "e815346dc68ba069d78b0a1d744e047d24de844c49386bbf3df2a0494f923673",
+  "commit_sha": "5d72fd2354d26ab4e925425b801bcfc119d80ccf",
+  "published_ids": [],
+  "error_code": "PROTECTED_ARTICLE",
+  "error_kind": "permanent",
+  "recorded_at": "2026-12-20T08:58:12+09:00"
+}
