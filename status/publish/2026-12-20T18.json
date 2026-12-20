@@ -1,10 +1,16 @@
 {
   "slot": "2026-12-20T18",
-  "status": "failed",
-  "package_sha256": "1c39be86091ff90c925f3bc44b4c7f80f322d8c3c354ca0e3d6f9f651802e2ab",
-  "commit_sha": "c5090082864a67c6301c0aa1bc4a175e0977d9d8",
-  "published_ids": [],
-  "error_code": "SVG_TAG_NOT_ALLOWED",
-  "error_kind": "permanent",
-  "recorded_at": "2026-12-20T14:27:19+09:00"
+  "status": "success",
+  "package_sha256": "ba02a8b4687f86d43032b9caa7d1086cea2c28985ebe4a654a11a1cc9a067be6",
+  "commit_sha": "7697f8cf563329b94a4c62a32efa098c40511f86",
+  "published_ids": [
+    "20261220-cho-regional-headquarters",
+    "20261220-kim-sunmin-gyeonggi-party-education",
+    "20261220-kim-sunmin-ai-basic-act",
+    "20261220-kim-sunmin-ci-reissue",
+    "20261220-hwang-hoseong-orphanage-christmas"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-20T14:38:52+09:00"
 }
