@@ -1,15 +1,14 @@
 {
   "slot": "2026-12-20T18",
   "status": "success",
-  "package_sha256": "258a07fa8f21323b33dcc2b440b90640018f588f72f02e25a2363d573243944e",
-  "commit_sha": "b2a7e5eaebde44ff3f47e821cb514e6c11812c12",
+  "package_sha256": "b565f02625970e1455c44f7a539e98475f030aee2adea3670e30cf54aae75c9e",
+  "commit_sha": "71fed078ae9ab1b13d7d1d4807245a4cf1397973",
   "published_ids": [
-    "20261220-cho-regional-headquarters",
-    "20261220-kim-sunmin-gyeonggi-party-education",
-    "20261220-kim-sunmin-ai-basic-act",
-    "20261220-kim-sunmin-ci-reissue"
+    "20261220-hwang-hoseong-orphanage-christmas",
+    "20261220-jeong-gender-equality-lecture",
+    "20261220-cha-cho-heedae-defense-team"
   ],
   "error_code": "",
   "error_kind": "",
-  "recorded_at": "2026-12-20T13:58:05+09:00"
+  "recorded_at": "2026-12-20T14:00:57+09:00"
 }
