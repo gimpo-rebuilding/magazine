@@ -29,7 +29,7 @@ ALLOWED_SVG_TAGS = {
     "svg", "g", "defs", "title", "desc",
     "rect", "circle", "ellipse", "line", "polyline", "polygon", "path",
     "text", "tspan", "lineargradient", "radialgradient", "stop",
-    "clippath", "mask",
+    "clippath", "mask", "image",
 }
 ALLOWED_SVG_ATTRS = {
     "xmlns", "viewbox", "width", "height", "id", "class", "role", "aria-label",
@@ -38,7 +38,7 @@ ALLOWED_SVG_ATTRS = {
     "stroke-opacity", "stroke-linecap", "stroke-linejoin", "stroke-dasharray",
     "opacity", "transform", "font-family", "font-size", "font-weight",
     "text-anchor", "dominant-baseline", "letter-spacing",
-    "offset", "stop-color", "stop-opacity", "gradientunits", "clip-path", "mask",
+    "offset", "stop-color", "href", "stop-opacity", "gradientunits", "clip-path", "mask",
     "preserveaspectratio",
 }
 ALLOWED_XMLNS = {"http://www.w3.org/2000/svg", "http://www.w3.org/XML/1998/namespace"}
@@ -262,6 +262,11 @@ def validate_svg(path_str: str, content: str) -> None:
             if attr_local == "xmlns":
                 if val_stripped not in ALLOWED_XMLNS:
                     raise ValidationError("SVG_DISALLOWED_NS", f"허용되지 않은 xmlns: {val_stripped}")
+                continue
+            if attr_local == "href":
+                # 의원 프로필 사진 등 내장 이미지(data URI)만 허용, 외부 참조 금지
+                if not re.fullmatch(r"data:image/(jpeg|png);base64,[A-Za-z0-9+/=]+", val_stripped):
+                    raise ValidationError("SVG_EXTERNAL_REF", f"내장 이미지 외 href 금지: {path_str}")
                 continue
             if any(tok in val_lower for tok in ("javascript:", "vbscript:", "data:", "http://", "https://", "//", "..", "@import", "expression(")):
                 raise ValidationError("SVG_EXTERNAL_REF", f"외부 참조/스크립트 금지({attr_local}): {path_str}")
