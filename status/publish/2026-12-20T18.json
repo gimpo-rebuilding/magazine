@@ -1,0 +1,15 @@
+{
+  "slot": "2026-12-20T18",
+  "status": "success",
+  "package_sha256": "e0f8fd2c71533ec9ad14b33b9a18a70aeff0bd9f194096253144b251cc0cc19a",
+  "commit_sha": "f7549f050588d9d32e99fa0f26d49831469b2d5a",
+  "published_ids": [
+    "20261220-cho-ulsan-national-dividend",
+    "20261220-party-the-innovation-launch",
+    "20261220-gimpo-tongjin-dui-accident",
+    "20261220-kim-junhyung-youth-school"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-20T10:10:25+09:00"
+}
