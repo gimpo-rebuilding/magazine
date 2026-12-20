@@ -1,12 +1,12 @@
 {
   "slot": "2026-12-20T18",
   "status": "success",
-  "package_sha256": "4d44fc37b25daec78eef1c0c7b6d05d951e44f84dfb8efdea6c9b95b0bf52077",
-  "commit_sha": "a706aeb23b3551d899752fd0d0c4c8b7b63a9a5a",
+  "package_sha256": "7016e3455fb2b1c0c5829dbad25862e169b70cf1d5f53b308110a48f1d75626c",
+  "commit_sha": "9d161baf7db7f8a27774d7e6b017835343f13fb5",
   "published_ids": [
-    "20261220-hwang-hoseong-orphanage-christmas"
+    "20261220-cha-cho-heedae-defense-team"
   ],
   "error_code": "",
   "error_kind": "",
-  "recorded_at": "2026-12-20T14:53:16+09:00"
+  "recorded_at": "2026-12-20T15:14:50+09:00"
 }
