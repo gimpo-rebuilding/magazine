@@ -1,14 +1,14 @@
 {
   "slot": "2026-12-20T18",
   "status": "success",
-  "package_sha256": "b565f02625970e1455c44f7a539e98475f030aee2adea3670e30cf54aae75c9e",
-  "commit_sha": "71fed078ae9ab1b13d7d1d4807245a4cf1397973",
+  "package_sha256": "e763fc624f2e62f311d442742bfb00dc9161c992770b661aa3afe2038246e970",
+  "commit_sha": "e5f76980d9d41a1023a8c5d36745bf54cf4a21a6",
   "published_ids": [
-    "20261220-hwang-hoseong-orphanage-christmas",
-    "20261220-jeong-gender-equality-lecture",
-    "20261220-cha-cho-heedae-defense-team"
+    "20261220-baek-social-welfare-workers",
+    "20261220-kim-jaewon-karts-campus",
+    "20261220-kim-jaewon-artists-rights-act"
   ],
   "error_code": "",
   "error_kind": "",
-  "recorded_at": "2026-12-20T14:00:57+09:00"
+  "recorded_at": "2026-12-20T14:06:30+09:00"
 }
