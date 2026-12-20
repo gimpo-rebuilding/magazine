@@ -25,7 +25,7 @@ articles=root/'articles'
 articles.mkdir(exist_ok=True)
 chart_path=root/'content/series02-charts.json'
 chart_data=json.loads(chart_path.read_text(encoding='utf-8')) if chart_path.is_file() else {}
-series=[a for a in data['articles'] if a['id'] in ('20261206-gimpo-transport-series-01','20261207-gimpo-transport-series-02','20261212-gimpo-transport-series-03','20261216-gimpo-transport-series-04')]
+series=[a for a in data['articles'] if a['id'] in ('20261206-gimpo-transport-series-01','20261207-gimpo-transport-series-02','20261212-gimpo-transport-series-03','20261216-gimpo-transport-series-04','20261220-gimpo-transport-series-05')]
 series_titles=['도시의 성장, 교통망의 역사','골드라인, 무엇이 잘못되었는가','목련꽃은 피었지만','서울 5호선, 김포까지의 험난한 여정','김부선에서 GTX-D까지','김포의 새로운 광역도로망','김포의 미래 교통지도','약속에서 개통까지']
 intent_style='font-size:0.875em;line-height:1.65;color:#526071;margin:20px 0 24px;padding:0 0 20px;border-bottom:1px solid #a9b8ca;'
 def series_index(a):
@@ -53,6 +53,7 @@ for a in data['articles']:
     charts=chart_data if a['id']=='20261207-gimpo-transport-series-02' else {}
     if a['id']=='20261212-gimpo-transport-series-03': charts=series03_data
     if a['id']=='20261216-gimpo-transport-series-04': charts=json.loads((root/'content/series04-charts.json').read_text(encoding='utf-8'))
+    if a['id']=='20261220-gimpo-transport-series-05': charts=json.loads((root/'content/series05-charts.json').read_text(encoding='utf-8'))
     in_intent=False
     for i,p in enumerate(a['body']):
         heading=a.get('headings',{}).get(str(i))
