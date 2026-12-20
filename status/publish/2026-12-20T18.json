@@ -1,15 +1,15 @@
 {
   "slot": "2026-12-20T18",
   "status": "success",
-  "package_sha256": "d5297bad6e6f7a3ae10be6b7ab0cd459c91b1d75738b4d9b61cc68bcd71a4885",
-  "commit_sha": "7e6b196fc929390c82531dcc466ef0d382f29f30",
+  "package_sha256": "258a07fa8f21323b33dcc2b440b90640018f588f72f02e25a2363d573243944e",
+  "commit_sha": "b2a7e5eaebde44ff3f47e821cb514e6c11812c12",
   "published_ids": [
-    "20261220-hwasun-hospital-appeal",
-    "20261220-korea-univ-cho-heedae-resolution",
-    "20261220-gimpo-sledding-park",
-    "20261220-const-court-2026heonna1-prep"
+    "20261220-cho-regional-headquarters",
+    "20261220-kim-sunmin-gyeonggi-party-education",
+    "20261220-kim-sunmin-ai-basic-act",
+    "20261220-kim-sunmin-ci-reissue"
   ],
   "error_code": "",
   "error_kind": "",
-  "recorded_at": "2026-12-20T10:14:26+09:00"
+  "recorded_at": "2026-12-20T13:58:05+09:00"
 }
