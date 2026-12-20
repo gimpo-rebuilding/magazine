@@ -6,196 +6,187 @@
   "gimpo_local": {
    "result": "ok",
    "checked_count": 4,
-   "note": "배치 B 소배치3 및 배치 A 경미 문구 보정"
+   "note": "페이스북 취재 소배치1"
   },
   "rebuilding_party_national": {
    "result": "ok",
    "checked_count": 4,
-   "note": "배치 B 소배치, 잠금 항목 제외·보류"
+   "note": "페이스북 취재원 원문 기준, 우선순위 조국>신장식>김선민>황현선>정춘생>차규근>나머지"
   }
  },
  "articles": [
   {
    "action": "create",
    "data": {
-    "id": "20261220-hwasun-hospital-appeal",
-    "title": "<후속> 화순전남대병원, 약 15년 만의 상급종합병원 탈락에 이의신청…이달 말 최종 결정",
+    "id": "20261220-cho-regional-headquarters",
+    "title": "조국 “대기업 지역본사제·복수본사제 도입해야”…독일 사례 들어 균형발전 제안",
     "category": "party",
     "date": "2026-12-20",
     "type": "뉴스",
-    "priority": 88,
-    "summary": "제6기 상급종합병원 재지정 심사에서 탈락 통보를 받은 화순전남대병원이 지난 14일 보건복지부에 이의신청서를 정식 제출했다. 복지부는 재심사를 거쳐 이달 말 최종 지정 여부를 결정한다.",
+    "priority": 120,
+    "summary": "조국 혁신정책연구원장이 울산 강연 후속으로 대기업 지역본사제·복수본사제 도입을 제안하며, 사법개혁과 민생·복지 메가프로젝트 추진을 함께 강조했다.",
     "body": [
-     "보건복지부의 제6기(2027~2029년) 상급종합병원 재지정 심사에서 약 15년 만에 탈락 통보를 받은 화순전남대학교병원이 지난 8일 탈락 통보를 받은 뒤 지난 14일 정부에 이의신청서와 소명자료를 공식 제출했다.",
-     "연합뉴스와 프레시안 보도에 따르면 이번 재지정 심사에 신청한 의료기관 63곳 가운데 4곳이 절대평가 일부 최소 기준을 충족하지 못한 것으로 알려졌으며, 기존 상급종합병원 47곳 가운데에서는 화순전남대병원이 유일하게 탈락 통보를 받았다.",
-     "화순전남대병원이 14일 이의신청서를 접수함에 따라 보건복지부의 재심사 절차는 이달 말까지 이어지며, 최종 지정 여부 역시 이달 말 결정될 예정이다. 탈락이 최종 확정될 경우 고난도 진료 축소와 지역 암 환자들의 원거리 진료 불편이 우려된다.",
-     "앞서 조국혁신당 전남광주통합특별시당은 지난 11일 논평을 내고 복지부에 평가 근거 공개와 충실한 이의신청 심사, 경과조치 검토를 촉구하고 전남광주통합특별시에 긴급 공동대응체계 가동과 내년 첫 추가경정예산안 반영을 요구한 바 있다."
+     "조국 조국혁신당 혁신정책연구원장이 20일 페이스북을 통해 대기업의 ‘지역본사제’ 또는 ‘복수본사제’ 실시를 제안했다. 조 원장은 전날 울산 강연에서 사전 프로그램 순연으로 짧게 짚고 넘어간 내용이라며, 교수 시절 발간한 《가불선진국》에서부터 도입을 주장해 온 정책이라고 설명했다.",
+     "조 원장은 한국과 독일의 기업 본사 분포 비교표를 함께 공개했다. 독일은 세계적 기업 60여 곳의 본사가 전국에 고르게 분포한 반면, 한국은 100대 기업 본사의 79%가 수도권에 집중돼 있다는 것이 비교표의 요지다. 그는 지역본사제가 수도권 쏠림 타파, 지역 산업 생태계 발전, 지역 인재 안착, 주택시장 안정과 주거비 부담 완화에 도움이 되는 정책이라고 밝혔다.",
+     "조 원장은 “이는 지역균형발전에 큰 도움이 되는 정책으로 좌우, 진보보수의 문제가 아니다”라며 전국 지역 언론사와 시민사회단체의 관심을 촉구했다.",
+     "앞서 조 원장은 19일 밤 페이스북 메시지에서 조희대 대법원장 탄핵 과정의 ‘실점’에 위축되지 말고 사법개혁과 민생·복지 메가프로젝트 추진으로 만회하자고 밝혔다. 그는 법원행정처 폐지와 사법행정위원회 설치, 판결문 전면 공개, 노동법원·소비자법원 설치 등을 사법개혁 과제로 제시하고, 간병비 국가책임제와 고품질 공동주택 대량 공급, 소상공인 한국형 급여보호프로그램(PPP), 노인 기초연금 개선을 담은 메가프로젝트를 2027년 개시와 함께 선언·추진하자고 제안했다.",
+     "지역본사제와 메가프로젝트 모두 현재 정책 제안 단계로, 입법이나 시행이 확정된 제도는 아니다."
     ],
     "sources": [
      {
-      "label": "연합뉴스 2026-12-14",
-      "url": "https://www.yna.co.kr/amp/view/AKR20261214138900054"
+      "label": "조국 페이스북 2026-12-20",
+      "url": "https://facebook.com/629623520/posts/pfbid0BA6YyvE1ABieobBcMjKdgZjE5QsvSC867kJJrsWjGA6kdqHCfNMrJweGFj1pTAc7l/"
      },
      {
-      "label": "프레시안 2026-12-15",
-      "url": "https://m.pressian.com/m/pages/articles/2026121515225935465"
-     },
-     {
-      "label": "연합뉴스 2026-12-11 혁신당 논평",
-      "url": "https://www.yna.co.kr/amp/view/AKR20261211141700054"
+      "label": "조국 페이스북 2026-12-19",
+      "url": "https://facebook.com/629623520/posts/pfbid0sDeiy7c4zKn6RWAPeQQzybSmeSjXwtFsfbG9mwDL8frgzYMwpnKBoRgKqUpmgw3al/"
      }
     ],
     "tags": [
-     "화순전남대병원",
-     "상급종합병원",
-     "보건복지부",
-     "이의신청",
+     "조국",
      "조국혁신당",
-     "지역의료"
+     "지역본사제",
+     "복수본사제",
+     "균형발전",
+     "사법개혁"
     ],
-    "image": "assets/images/infographics/20261220-hwasun-hospital-appeal.svg",
-    "imageAlt": "화순전남대병원 상급종합병원 심사 수치와 이의신청 일정",
-    "imageCaption": "김포매거진 제작 | 연합뉴스·프레시안 보도 기준",
+    "image": "assets/images/infographics/20261220-cho-regional-headquarters.svg",
+    "imageAlt": "조국 원장의 지역본사제 제안과 독일 비교 요약",
+    "imageCaption": "김포매거진 제작 | 페이스북 원문 기준",
     "thumbnailType": "infographic"
    },
    "inline_assets": [
     {
-     "path": "assets/images/infographics/20261220-hwasun-hospital-appeal.svg",
+     "path": "assets/images/infographics/20261220-cho-regional-headquarters.svg",
      "role": "thumbnail",
-     "content": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1200 675\" width=\"1200\" height=\"675\" role=\"img\" aria-label=\"화순전남대병원 상급종합병원 심사 수치와 이의신청 일정\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"675\" rx=\"0\" fill=\"#0B192C\"/><text x=\"60\" y=\"72\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#10B981\" text-anchor=\"start\">조국혁신당 · &lt;후속&gt;</text><text x=\"60\" y=\"128\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"42\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"start\">화순전남대병원 이의신청</text><text x=\"60\" y=\"172\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"25\" font-weight=\"normal\" fill=\"#cbd5e1\" text-anchor=\"start\">제6기 상급종합병원 (2027~2029)</text><rect x=\"60\" y=\"210\" width=\"340\" height=\"170\" rx=\"16\" fill=\"#ffffff\"/><text x=\"230\" y=\"272\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"24\" font-weight=\"bold\" fill=\"#0284C7\" text-anchor=\"middle\">신청</text><text x=\"230\" y=\"345\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"44\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">63곳</text><rect x=\"430\" y=\"210\" width=\"340\" height=\"170\" rx=\"16\" fill=\"#ffffff\"/><text x=\"600\" y=\"272\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"24\" font-weight=\"bold\" fill=\"#0284C7\" text-anchor=\"middle\">최소 기준 미충족</text><text x=\"600\" y=\"345\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"44\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">4곳</text><rect x=\"800\" y=\"210\" width=\"340\" height=\"170\" rx=\"16\" fill=\"#ffffff\"/><text x=\"970\" y=\"272\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"24\" font-weight=\"bold\" fill=\"#0284C7\" text-anchor=\"middle\">기존 47곳 중 탈락</text><text x=\"970\" y=\"345\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"44\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">유일</text><line x1=\"110\" y1=\"500\" x2=\"1090\" y2=\"500\" stroke=\"#38bdf8\" stroke-width=\"5\"/><circle cx=\"110\" cy=\"500\" r=\"17\" fill=\"#ffffff\"/><text x=\"110\" y=\"462\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"25\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">12/8</text><text x=\"110\" y=\"552\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"22\" font-weight=\"normal\" fill=\"#cbd5e1\" text-anchor=\"middle\">탈락 통보</text><circle cx=\"437\" cy=\"500\" r=\"17\" fill=\"#ffffff\"/><text x=\"437\" y=\"462\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"25\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">12/11</text><text x=\"437\" y=\"552\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"22\" font-weight=\"normal\" fill=\"#cbd5e1\" text-anchor=\"middle\">혁신당 논평</text><circle cx=\"764\" cy=\"500\" r=\"17\" fill=\"#ffffff\"/><text x=\"764\" y=\"462\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"25\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">12/14</text><text x=\"764\" y=\"552\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"22\" font-weight=\"normal\" fill=\"#cbd5e1\" text-anchor=\"middle\">이의신청 제출</text><circle cx=\"1091\" cy=\"500\" r=\"17\" fill=\"#10B981\"/><text x=\"1091\" y=\"462\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"25\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">12월 말</text><text x=\"1091\" y=\"552\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"22\" font-weight=\"normal\" fill=\"#cbd5e1\" text-anchor=\"middle\">복지부 최종 결정</text><text x=\"60\" y=\"648\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"18\" font-weight=\"normal\" fill=\"#94a3b8\" text-anchor=\"start\">김포매거진 제작 | 연합뉴스·프레시안 보도 기준</text></svg>"
+     "content": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1200 675\" width=\"1200\" height=\"675\" role=\"img\" aria-label=\"조국 원장의 지역본사제 제안과 독일 비교 요약\"><rect width=\"1200\" height=\"675\" fill=\"#0B192C\"/><text x=\"60\" y=\"72\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#10B981\">조국혁신당 · 정책 제안</text><text x=\"60\" y=\"132\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"40\" font-weight=\"bold\" fill=\"#ffffff\">대기업 지역본사제·복수본사제</text><text x=\"60\" y=\"178\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"25\" fill=\"#cbd5e1\">조국 원장 12/20 페이스북 제안</text><rect x=\"60\" y=\"215\" width=\"1080\" height=\"360\" rx=\"16\" fill=\"#ffffff\"/><text x=\"100\" y=\"285\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· 한국 100대 기업 본사 79% 수도권 집중 (비교표 기준)</text><text x=\"100\" y=\"347\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· 독일 세계적 기업 본사 전국 고른 분포</text><text x=\"100\" y=\"409\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· 효과: 쏠림 타파·지역 인재 안착·주거비 완화</text><text x=\"100\" y=\"471\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· 사법개혁·민생복지 메가프로젝트 병행 제안</text><text x=\"60\" y=\"648\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"18\" fill=\"#94a3b8\">김포매거진 제작 | 페이스북 원문 기준</text></svg>"
     }
    ]
   },
   {
-   "action": "update",
+   "action": "create",
    "data": {
-    "id": "20261220-korea-univ-cho-heedae-resolution",
-    "title": "고려대 학생총회 ‘조희대 탄핵 규탄’ 가결…혁신당 “선언 존중·헌법적 자제 반영해야”",
+    "id": "20261220-kim-sunmin-gyeonggi-party-education",
+    "title": "김선민 경기도당위원장, 화성 이어 부천서 당원교육…“지역에서부터 변화”",
     "category": "party",
-    "date": "2026-12-20",
+    "date": "2026-12-19",
     "type": "뉴스",
-    "priority": 96,
-    "summary": "고려대 학생총회가 18일 새벽 조희대 대법원장 탄핵소추안 통과 규탄 결의를 찬성 2,166표·반대 9표로 가결한 가운데 조국혁신당은 학생 선언과 국회 의결 모두 존중돼야 한다는 입장을 밝혔다.",
+    "priority": 119,
+    "summary": "김선민 경기도당위원장이 화성에 이어 부천에서 경기도당 당원교육을 열고 제2창당과 사회권 선진국 약속을 논의했다.",
     "body": [
-     "고려대학교 학생총회가 대학가에서 처음으로 조희대 대법원장 탄핵소추안 통과를 규탄하는 결의안을 가결했다. 이에 조국혁신당은 학생들의 문제 제기를 존중한다는 입장을 밝히면서도 탄핵소추 절차의 정당성을 강조했다.",
-     "뉴시스 등에 따르면 17일 오후 6시 30분께 시작된 고려대 학생총회는 18일 오전 1시 4분께 개회 정족수 2,000명을 넘긴 뒤 토론과 표결을 거쳤다. ‘대법원장 탄핵소추안 통과에 대한 규탄 결의에 관한 건’은 재석 2,201명 중 찬성 2,166표·반대 9표·기권 26표로 가결됐다.",
-     "박병언 조국혁신당 선임대변인은 18일 논평을 통해 이번 결의가 “국민의힘을 일방적으로 지지하는 것도, 범민주계열을 일방적으로 비난하는 것도 아니다”라며 “대한민국 국민이 내재적으로 합의한 헌법수호의 의지를 확인할 수 있는 자리”라고 평가했다. 또 헌법적 자제와 숙의를 강조하며 대학가의 목소리가 국회에 더욱 반영될 수 있도록 하겠다고 밝혔다.",
-     "조국 혁신정책연구원장도 18일 SNS에 대학생들의 조희대 탄핵 반대 선언을 존중한다면서도 국회의 탄핵소추 의결 역시 존중받아야 한다는 취지의 입장을 밝혔다."
+     "김선민 조국혁신당 경기도당위원장이 화성에 이어 부천에서 경기도당 당원교육을 이어갔다고 19일 페이스북을 통해 밝혔다. 이번 교육에는 부천·광명 당원들이 함께했다.",
+     "김 위원장은 당원들과 제2창당의 의미를 되새기고, 사회권 선진국을 향한 조국혁신당의 약속을 어떤 활동으로 이어갈 수 있을지 이야기 나눴다고 전했다. 그는 “지역을 가장 잘 아는 당원 여러분의 경험과 고민이 조국혁신당의 소중한 자산”이라며 “국민의 일상에 더 가까이 다가가는 정당, 지역에서부터 변화를 만들어가는 정당이 되겠다”고 밝혔다.",
+     "경기도당 당원교육은 지역조직 활성화를 위한 권역별 순회 교육으로, 교육 자료에 따르면 2026년 11월부터 2027년 3월까지 13개 권역에서 진행된다. 김 위원장은 “경기도 곳곳에서 더 많은 당원 여러분을 만나겠다”고 덧붙였다."
     ],
     "sources": [
      {
-      "label": "뉴시스 2026-12-18 학생총회",
-      "url": "https://m.newsis.com/view/NISX20261218_0003914141"
-     },
-     {
-      "label": "뉴시스 2026-12-18 박병언 논평",
-      "url": "https://mobile.newsis.com/view/NISX20261218_0003915108"
-     },
-     {
-      "label": "뉴시스 2026-12-19 조국 SNS",
-      "url": "https://www.newsis.com/view/NISX20261219_0003915967"
+      "label": "김선민 페이스북 2026-12-19",
+      "url": "https://facebook.com/100001477869687/posts/pfbid02wQCsGnLFdBE5MzSZ8JqA7v1khZZGTBYSqLqc5XfxE1r8uAw9ECxoXGypkFSwckvEl/"
      }
     ],
     "tags": [
-     "고려대",
-     "학생총회",
-     "조희대",
-     "탄핵소추",
+     "김선민",
      "조국혁신당",
-     "박병언"
+     "경기도당",
+     "당원교육",
+     "부천",
+     "제2창당"
     ],
-    "image": "assets/images/infographics/20261220-korea-univ-cho-heedae-resolution.svg",
-    "imageAlt": "고려대학교 학생총회 조희대 대법원장 탄핵소추안 통과 규탄 결의 표결 결과(총 2,201표 중 찬성 2,166표)와 조국혁신당 반응 분리 요약",
-    "imageCaption": "김포매거진 제작 | 뉴시스 보도 기준",
-    "thumbnailType": "infographic",
-    "headings": {
-     "2": "박병언 “헌법수호 의지 확인”"
-    }
+    "image": "assets/images/infographics/20261220-kim-sunmin-gyeonggi-party-education.svg",
+    "imageAlt": "김선민 경기도당위원장 부천 당원교육 요약",
+    "imageCaption": "김포매거진 제작 | 페이스북 원문 기준",
+    "thumbnailType": "infographic"
    },
-   "inline_assets": []
+   "inline_assets": [
+    {
+     "path": "assets/images/infographics/20261220-kim-sunmin-gyeonggi-party-education.svg",
+     "role": "thumbnail",
+     "content": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1200 675\" width=\"1200\" height=\"675\" role=\"img\" aria-label=\"김선민 경기도당위원장 부천 당원교육 요약\"><rect width=\"1200\" height=\"675\" fill=\"#0B192C\"/><text x=\"60\" y=\"72\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#10B981\">조국혁신당 · 경기도당</text><text x=\"60\" y=\"132\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"40\" font-weight=\"bold\" fill=\"#ffffff\">경기도당 권역별 당원교육</text><text x=\"60\" y=\"178\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"25\" fill=\"#cbd5e1\">화성 이어 부천·광명 당원교육 (12/19)</text><rect x=\"60\" y=\"215\" width=\"1080\" height=\"360\" rx=\"16\" fill=\"#ffffff\"/><text x=\"100\" y=\"285\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· 제2창당 의미와 사회권 선진국 약속 논의</text><text x=\"100\" y=\"347\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· 2026.11~2027.3, 13개 권역 순회 교육</text><text x=\"100\" y=\"409\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· “지역에서부터 변화를 만들어가는 정당”</text><text x=\"60\" y=\"648\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"18\" fill=\"#94a3b8\">김포매거진 제작 | 페이스북 원문 기준</text></svg>"
+    }
+   ]
   },
   {
-   "action": "update",
+   "action": "create",
    "data": {
-    "id": "20261220-gimpo-sledding-park",
-    "title": "김포 사계절썰매장 눈썰매장 24일 개장…내년 2월 14일까지 운영",
-    "category": "administration",
-    "date": "2026-12-20",
-    "type": "생활·시정 소식",
-    "priority": 90,
-    "summary": "김포 사계절썰매장 눈썰매장이 12월 24일 문을 열고 2027년 2월 14일까지 운영한다. 120m 대형 슬로프와 80m 가족전용 슬로프가 마련됐다.",
-    "body": [
-     "김포시청소년재단이 운영하는 김포 사계절썰매장 눈썰매장이 오는 12월 24일 문을 열고 2027년 2월 14일까지 겨울 시즌을 운영한다.",
-     "이용 시간은 오전 10시부터 오후 5시까지이며 매주 월요일과 설날 당일인 2월 7일은 휴무다. 길이 120m 대형 슬로프와 보호자 포함 최대 4명이 함께 탈 수 있는 80m 가족전용 슬로프가 운영되며 영상존·이벤트존·휴게존·먹거리존도 마련된다.",
-     "지난겨울에는 3만 2천여 명이 방문했으며, 올해 새로 단체 방문객 공간이 조성됐다. 단체 예약 및 문의는 031-981-7300이다."
-    ],
-    "sources": [
-     {
-      "label": "김포시 사계절썰매장 보도자료 2026-12-17",
-      "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040876"
-     }
-    ],
-    "tags": [
-     "김포시",
-     "김포사계절썰매장",
-     "눈썰매장",
-     "겨울나들이"
-    ],
-    "image": "assets/images/infographics/20261220-gimpo-sledding-park.svg",
-    "imageAlt": "김포 사계절썰매장 눈썰매장 슬로프를 상징하는 편집 삽화",
-    "imageCaption": "김포매거진 제작(설명용 삽화·SVG) · 실제 시설 현장 사진 아님",
-    "thumbnailType": "illustration",
-    "figures": [
-     {
-      "after": 1,
-      "image": "assets/images/figures/20261220-gimpo-sledding-park-fig1.svg",
-      "alt": "김포 사계절썰매장 운영 기간·시간·휴무·슬로프·문의 안내",
-      "caption": "김포매거진 제작 | 김포시 공식 공지 기준"
-     }
-    ],
-    "headings": {
-     "1": "운영 기간과 이용 안내"
-    }
-   },
-   "inline_assets": []
-  },
-  {
-   "action": "update",
-   "data": {
-    "id": "20261220-const-court-2026heonna1-prep",
-    "title": "<후속> 조희대 탄핵심판 첫 준비기일 29일 확정…주심 정계선",
+    "id": "20261220-kim-sunmin-ai-basic-act",
+    "title": "김선민, 인공지능기본법 개정안 대표발의…“AI 결정 이유 물을 권리 보장”",
     "category": "party",
-    "date": "2026-12-20",
+    "date": "2026-12-18",
     "type": "뉴스",
-    "priority": 95,
-    "summary": "헌법재판소가 조희대 대법원장 탄핵심판(2026헌나1)의 첫 변론준비기일을 12월 29일 오후 3시로 확정하고 정형식·정계선 재판관을 수명재판관으로 지정했다.",
+    "priority": 118,
+    "summary": "김선민 의원이 AI가 일감과 보수를 결정할 때 노동자가 설명을 요구하면 플랫폼이 30일 이내 답변하도록 하는 인공지능기본법 개정안을 대표발의했다.",
     "body": [
-     "조희대 대법원장 탄핵심판 사건(2026헌나1)의 첫 변론준비기일이 오는 29일 오후 3시로 확정됐다.",
-     "헌법재판소는 지난 14일 재판관회의를 열어 사건을 변론준비절차에 회부하고 첫 변론준비기일을 29일 오후 3시로 지정했다. 사건 쟁점 정리와 증거조사를 맡는 수명재판관에는 정형식·정계선 재판관이 지정됐으며, 주심은 정계선 재판관이다. 첫 기일이 29일로 정해진 데에는 조 대법원장 측 답변서 제출 기한과 23일 예정된 일반 사건 선고 일정이 반영됐다.",
-     "소추단에는 차규근 의원 등이 참여한다. 답변서 제출 기한은 21일, 입증계획과 증거목록 제출은 22일로 예정돼 있다."
+     "김선민 조국혁신당 의원이 18일 「인공지능기본법」 개정안을 대표발의했다고 페이스북을 통해 밝혔다. AI가 일감 배정부터 보수까지 결정하고 있지만 노동자는 어떤 기준으로 결정됐는지 알 수 없다는 문제의식에서 나온 법안이다.",
+     "개정안에는 노동자가 AI의 결정에 대해 설명을 요구하면 플랫폼이 30일 이내에 답변하도록 하는 내용이 담겼다. 김 의원은 “AI가 내 일감과 보수를 정한다면, 그 이유를 물을 권리가 있어야 한다”며 “기술의 발전이 노동자의 권리를 침해하는 수단이 되어서는 안 된다”고 밝혔다.",
+     "이번 개정안은 대표발의 단계로, 국회 심의와 의결을 거쳐야 시행된다."
     ],
     "sources": [
      {
-      "label": "중앙일보 2026-12-16",
-      "url": "https://www.joongang.co.kr/article/25488010"
+      "label": "김선민 페이스북 2026-12-18",
+      "url": "https://facebook.com/100001477869687/posts/pfbid02Lt4EKGn1ppYVmywQ9faTG93d31iPTqi9AshFdFTkZzvHmDV3d7kaCgdKyXtaQymwl/"
      }
     ],
     "tags": [
-     "조희대",
-     "탄핵심판",
-     "2026헌나1",
-     "헌법재판소",
-     "정계선"
+     "김선민",
+     "조국혁신당",
+     "인공지능기본법",
+     "플랫폼노동",
+     "알고리즘설명권"
     ],
-    "image": "assets/images/infographics/20261220-const-court-2026heonna1-prep.svg",
-    "imageAlt": "헌법재판소 2026헌나1 조희대 대법원장 탄핵심판 준비기일 일정(12월 29일 오후 3시) 및 주심·수명재판관 구성 타임라인",
-    "imageCaption": "김포매거진 제작 | 중앙일보 보도 기준",
-    "thumbnailType": "infographic",
-    "headings": {
-     "1": "재판부 구성과 준비 일정"
-    }
+    "image": "assets/images/infographics/20261220-kim-sunmin-ai-basic-act.svg",
+    "imageAlt": "김선민 의원 인공지능기본법 개정안 핵심 내용",
+    "imageCaption": "김포매거진 제작 | 페이스북 원문 기준",
+    "thumbnailType": "infographic"
    },
-   "inline_assets": []
+   "inline_assets": [
+    {
+     "path": "assets/images/infographics/20261220-kim-sunmin-ai-basic-act.svg",
+     "role": "thumbnail",
+     "content": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1200 675\" width=\"1200\" height=\"675\" role=\"img\" aria-label=\"김선민 의원 인공지능기본법 개정안 핵심 내용\"><rect width=\"1200\" height=\"675\" fill=\"#0B192C\"/><text x=\"60\" y=\"72\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#10B981\">조국혁신당 · 입법</text><text x=\"60\" y=\"132\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"40\" font-weight=\"bold\" fill=\"#ffffff\">인공지능기본법 개정안 대표발의</text><text x=\"60\" y=\"178\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"25\" fill=\"#cbd5e1\">김선민 의원 12/18 발의</text><rect x=\"60\" y=\"215\" width=\"1080\" height=\"360\" rx=\"16\" fill=\"#ffffff\"/><text x=\"100\" y=\"285\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· AI 일감·보수 결정 기준, 노동자가 설명 요구 가능</text><text x=\"100\" y=\"347\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· 플랫폼은 30일 이내 답변 의무</text><text x=\"100\" y=\"409\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· “이유를 물을 권리가 있어야 합니다”</text><text x=\"60\" y=\"648\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"18\" fill=\"#94a3b8\">김포매거진 제작 | 페이스북 원문 기준</text></svg>"
+    }
+   ]
+  },
+  {
+   "action": "create",
+   "data": {
+    "id": "20261220-kim-sunmin-ci-reissue",
+    "title": "김선민 “국정감사 제안 CI 재발급, 정부가 추진”…선택권 보장은 후속 과제",
+    "category": "party",
+    "date": "2026-12-18",
+    "type": "뉴스",
+    "priority": 117,
+    "summary": "정부 사이버보안·개인정보보호 종합대책에 연계정보(CI) 유출 시 재발급 방안이 담기자, 김선민 의원이 국정감사 제안의 후속이라며 이용자 선택권 보장을 촉구했다.",
+    "body": [
+     "김선민 조국혁신당 의원이 18일 정부가 발표한 「사이버보안·개인정보보호 종합대책」에 연계정보(CI) 유출 시 재발급 방안이 담겼다고 페이스북을 통해 밝혔다. 김 의원은 지난 10월 방송미디어통신위원회 국정감사에서 CI가 유출돼도 피해자가 바꿀 수 없는 문제를 지적하며 ‘CI 갱신요구권’ 보장을 촉구한 바 있다.",
+     "CI는 온라인에서 주민등록번호를 대신해 개인을 식별하는 정보로, 한 번 유출되면 여러 사이트에 흩어진 개인정보를 한 사람의 것으로 연결하는 열쇠가 된다. 김 의원은 “비밀번호는 유출되면 바꿀 수 있지만, 현행 제도상 CI는 바꿀 수 없었다”며 정부 추진을 “의미 있는 진전”이라고 평가했다.",
+     "다만 김 의원은 당시 함께 제기한 이용자 선택권 보장 방안이 이번 대책에 담기지 않았다고 지적했다. CI 사용을 원하지 않는 이용자도 불이익 없이 서비스를 이용할 수 있도록 본인확인 대체 절차 등 제도개선이 뒤따라야 한다는 것이다. 그는 “개인정보의 주인은 국민”이라며 후속 제도개선을 챙기겠다고 밝혔다."
+    ],
+    "sources": [
+     {
+      "label": "김선민 페이스북 2026-12-18",
+      "url": "https://facebook.com/100001477869687/posts/pfbid0iZq7YcxZHjq6DuFeyS6Qrdp5Lqux8tumZr6b2g1s2qAwcNk9VDLGBiqQNzhMXDCxl/"
+     }
+    ],
+    "tags": [
+     "김선민",
+     "조국혁신당",
+     "연계정보",
+     "CI재발급",
+     "개인정보보호",
+     "국정감사"
+    ],
+    "image": "assets/images/infographics/20261220-kim-sunmin-ci-reissue.svg",
+    "imageAlt": "김선민 의원 CI 재발급 추진 경과 요약",
+    "imageCaption": "김포매거진 제작 | 페이스북 원문 기준",
+    "thumbnailType": "infographic"
+   },
+   "inline_assets": [
+    {
+     "path": "assets/images/infographics/20261220-kim-sunmin-ci-reissue.svg",
+     "role": "thumbnail",
+     "content": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1200 675\" width=\"1200\" height=\"675\" role=\"img\" aria-label=\"김선민 의원 CI 재발급 추진 경과 요약\"><rect width=\"1200\" height=\"675\" fill=\"#0B192C\"/><text x=\"60\" y=\"72\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"#10B981\">조국혁신당 · 후속</text><text x=\"60\" y=\"132\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"40\" font-weight=\"bold\" fill=\"#ffffff\">연계정보(CI) 재발급 정부 추진</text><text x=\"60\" y=\"178\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"25\" fill=\"#cbd5e1\">김선민 의원 국정감사 제안 후속 (12/18)</text><rect x=\"60\" y=\"215\" width=\"1080\" height=\"360\" rx=\"16\" fill=\"#ffffff\"/><text x=\"100\" y=\"285\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· 정부 종합대책에 CI 유출 시 재발급 방안 포함</text><text x=\"100\" y=\"347\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· 10월 국정감사에서 갱신요구권 촉구</text><text x=\"100\" y=\"409\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"27\" fill=\"#0f172a\">· 이용자 선택권·대체 절차는 후속 과제</text><text x=\"60\" y=\"648\" font-family=\"Noto Sans CJK KR, sans-serif\" font-size=\"18\" fill=\"#94a3b8\">김포매거진 제작 | 페이스북 원문 기준</text></svg>"
+    }
+   ]
   }
  ]
 }
