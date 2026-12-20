@@ -1,15 +1,15 @@
 {
   "slot": "2026-12-20T18",
   "status": "success",
-  "package_sha256": "e0f8fd2c71533ec9ad14b33b9a18a70aeff0bd9f194096253144b251cc0cc19a",
-  "commit_sha": "f7549f050588d9d32e99fa0f26d49831469b2d5a",
+  "package_sha256": "05203ca44833f861d17c912df5ef2f6c03e609be93741c975aee80629f55dc72",
+  "commit_sha": "2d02923b14148b4a10d6ab2c584a05d2427157a8",
   "published_ids": [
-    "20261220-cho-ulsan-national-dividend",
-    "20261220-party-the-innovation-launch",
-    "20261220-gimpo-tongjin-dui-accident",
-    "20261220-kim-junhyung-youth-school"
+    "20261220-kim-sunmin-algorithm-forum",
+    "20261220-aegibong-christmas-followup",
+    "20261220-gimpo-art-federation-budget-dispute",
+    "20261220-gimpo-art-festa-nutcracker"
   ],
   "error_code": "",
   "error_kind": "",
-  "recorded_at": "2026-12-20T10:10:25+09:00"
+  "recorded_at": "2026-12-20T10:12:34+09:00"
 }
