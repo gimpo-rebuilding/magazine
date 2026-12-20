@@ -15,6 +15,8 @@ template=index.read_text(encoding='utf-8')
 # The installation script registers the network-only service worker.
 def main_replace(s, body):
     return re.sub(r'(<main\b[^>]*>).*?(</main>)',lambda m:m[1]+body+m[2],s,count=1,flags=re.S)
+def linkify(s):
+    return re.sub(r'(https?://[^\s)&<]+|(?<![\w@.-])(?:[a-z0-9-]+\.)+(?:kr|com|net|org|io)(?:/[^\s)&<]*)?)',lambda m:'<a href="'+(m[0] if m[0].startswith('http') else 'https://'+m[0])+'" target="_blank" rel="noopener noreferrer">'+m[0]+'</a>',s,flags=re.I)
 def lead(a):
     return next((re.sub(r'\*\*|__', '', str(p)).strip() for p in a.get('body', []) if str(p).strip()), a.get('summary',''))
 def meta(a):
@@ -59,7 +61,7 @@ for a in data['articles']:
             body+=f'<section class="series-intent" aria-label="기획의도" style="{intent_style}"><h2 class="feature-heading" style="font-size:1.05rem;margin:0 0 12px;">기획의도</h2>'
             in_intent=True
         elif heading: body+=f'<h2 class="feature-heading">{e(heading)}</h2>'
-        paragraph=e(p)
+        paragraph=linkify(e(p))
         if in_intent and p.startswith('**') and p.endswith('**'): paragraph=f'<strong>{e(p[2:-2])}</strong>'
         if in_intent: body+=f'<p style="font-size:inherit;line-height:inherit;margin:0 0 10px;">{paragraph}</p>'
         else: body+=f'<p>{paragraph}</p>'
