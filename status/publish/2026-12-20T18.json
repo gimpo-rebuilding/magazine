@@ -1,14 +1,10 @@
 {
   "slot": "2026-12-20T18",
-  "status": "success",
-  "package_sha256": "e763fc624f2e62f311d442742bfb00dc9161c992770b661aa3afe2038246e970",
-  "commit_sha": "e5f76980d9d41a1023a8c5d36745bf54cf4a21a6",
-  "published_ids": [
-    "20261220-baek-social-welfare-workers",
-    "20261220-kim-jaewon-karts-campus",
-    "20261220-kim-jaewon-artists-rights-act"
-  ],
-  "error_code": "",
-  "error_kind": "",
-  "recorded_at": "2026-12-20T14:06:30+09:00"
+  "status": "failed",
+  "package_sha256": "1c39be86091ff90c925f3bc44b4c7f80f322d8c3c354ca0e3d6f9f651802e2ab",
+  "commit_sha": "c5090082864a67c6301c0aa1bc4a175e0977d9d8",
+  "published_ids": [],
+  "error_code": "SVG_TAG_NOT_ALLOWED",
+  "error_kind": "permanent",
+  "recorded_at": "2026-12-20T14:27:19+09:00"
 }
