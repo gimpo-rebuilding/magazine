@@ -1,0 +1,14 @@
+{
+  "slot": "2026-12-21T18",
+  "status": "success",
+  "package_sha256": "e299311ff02596ddb64357936ba8bdf9b3a4498e073c6cab281045dc8f3a8e42",
+  "commit_sha": "30744c8bd653e53cc6ed2d49d80f8c546ebc2a01",
+  "published_ids": [
+    "20261221-cho-pyeongtaek-volunteer",
+    "20261221-shin-cha-impeachment-counsel",
+    "20261221-hwang-livelihood-first"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-21T13:50:19+09:00"
+}
