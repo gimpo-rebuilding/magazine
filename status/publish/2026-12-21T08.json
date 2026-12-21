@@ -1,0 +1,16 @@
+{
+  "slot": "2026-12-21T08",
+  "status": "success",
+  "package_sha256": "8b10d5e53ba450072a20fc013d85e2baaa31c064cee8597851040cce53ac0120",
+  "commit_sha": "03527d7cea9b4e4bc0bd159908bd4050456cc737",
+  "published_ids": [
+    "20261221-cho-national-dividend-editorial",
+    "20261221-shin-namtaeryeong-2nd",
+    "20261220-hwang-youth-jobs-ai",
+    "20261220-baek-goyang-library",
+    "20261221-baek-pharmacists-act"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-21T09:36:29+09:00"
+}
