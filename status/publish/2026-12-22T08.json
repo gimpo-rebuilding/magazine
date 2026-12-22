@@ -1,0 +1,22 @@
+{
+  "slot": "2026-12-22T08",
+  "status": "success",
+  "package_sha256": "744f8d2d3fa5dd8b03c51f5448ffda68a87947fbcb61597633fb576768b22435",
+  "commit_sha": "c362115da0d71977d614f8f20657a5e60fae0bec",
+  "published_ids": [
+    "20261222-cho-k-dividend",
+    "20261221-cho-pyeongtaek-migrant-center",
+    "20261222-shin-hwang-honam",
+    "20261221-kim-cha-impeachment",
+    "20261221-cha-animal-welfare-act",
+    "20261221-gang-ai-education",
+    "20261222-baek-goyang-finance",
+    "20261222-baek-sanhwangsan",
+    "20261221-baek-pension-reform",
+    "20261221-baek-cultural-heritage",
+    "20261221-baek-news-s-forum"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-22T11:23:23+09:00"
+}
