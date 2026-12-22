@@ -1,6 +1,194 @@
 {
   "articles": [
     {
+      "id": "20261223-kim-junhyung-megaregion-youth",
+      "title": "김준형, 초광역특구법 토론회서 청년의 지역 정착과 주민 참여 강조",
+      "summary": "김준형 조국혁신당 원내대표가 초광역특구 정책 논의에서 청년이 자신이 자란 지역에서 살아갈 수 있는 여건과 지역민의 정책 결정 참여를 강조했다.",
+      "body": [
+        "김준형 조국혁신당 원내대표는 페이스북에 공개한 초광역특구 관련 토론회 발언에서 지역 균형발전의 기준으로 청년들의 삶의 터전을 제시했다. 기업의 입지뿐 아니라 주민이 어디에서 공부하고 일하며 가정을 꾸릴 수 있는지도 중요한 정책 과제라는 취지다.",
+        "김 원내대표는 한동대학교에서 25년 동안 학생들을 가르친 경험을 언급했다. 졸업 뒤 어디에서 살고 싶은지를 묻기보다 어디에서 살 수 있을지를 묻게 된 현실을 지적하며, 지역에서 성장한 청년들이 지역에 정착할 수 있는 조건을 만들 필요가 있다고 밝혔다.",
+        "그는 초광역특구를 둘러싼 기대와 우려가 공존한다며, 지역민을 단순한 정책 수혜자가 아닌 정책 결정에 참여하는 주체로 대해야 한다고 강조했다. 토론회에서 들은 의견을 법안 논의에 반영하도록 노력하겠다고 덧붙였다."
+      ],
+      "sources": [
+        {
+          "label": "김준형 의원 페이스북 토론회 발언 원문",
+          "url": "https://www.facebook.com/joonforpeace/posts/pfbid021VrC2iTJi94tPStXMeWeXTcJHc8U2QKGApiapvoMLEN3hdSFb7LpREoj2WYg8Ng1l"
+        }
+      ],
+      "tags": [
+        "김준형",
+        "초광역특구법",
+        "균형발전",
+        "청년"
+      ],
+      "image": "assets/images/news/20261223-kim-junhyung-megaregion-youth.jpg",
+      "imageAlt": "김준형 의원의 초광역특구 토론회 현장",
+      "imageCaption": "사진=김준형 의원 페이스북 게시물 첨부",
+      "thumbnailType": "photo",
+      "category": "party",
+      "date": "2026-12-23",
+      "type": "뉴스",
+      "priority": 155
+    },
+    {
+      "id": "20261223-kim-junhyung-assembly-sejong",
+      "title": "김준형 원내대표, 공공기관 2차 이전과 함께 국회 세종 완전 이전 촉구",
+      "summary": "김준형 원내대표는 22일 의원총회에서 공공기관 이전의 실효성을 높이려면 국회도 세종으로 완전히 옮겨야 한다며 행정수도특별법 처리를 촉구했다.",
+      "body": [
+        "김준형 조국혁신당 원내대표는 22일 의원총회 모두발언에서 정부의 제2차 공공기관 이전 계획과 관련해 국회가 먼저 지역 균형발전에 책임을 져야 한다고 밝혔다.",
+        "김 원내대표는 공공기관 이전은 직원과 가족의 생활 터전까지 바꾸는 결정이라며, 이를 요구하는 국회가 여의도에 남는 것은 앞뒤가 맞지 않는다고 지적했다. 현재 계획된 세종의사당은 분원으로 본회의장 등이 서울에 남는다는 점도 문제로 들었다.",
+        "그는 황운하 의원이 대표발의한 행정수도특별법의 연내 처리와 내년 개헌을 통한 행정수도 명문화를 제안했다. 이는 김 원내대표의 입법 제안이며 법안 처리나 국회의 이전이 확정됐다는 의미는 아니다."
+      ],
+      "sources": [
+        {
+          "label": "김준형 의원 페이스북 12월 22일 의원총회 발언 전문",
+          "url": "https://www.facebook.com/joonforpeace/posts/pfbid028EiF64ehLqxGtYdgi1Uup7aNC9bvgZ87xCZfZdvLtmznjp8ZA1f79ZEBA1iXgBUAl"
+        },
+        {
+          "label": "조국혁신당 공식 페이스북 의원총회 모두발언",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid0TCnZYkzgF5vt8NaJSrHkDKyKcasqpD3eHJ6aryYmXKWVnGPHJMVqrEMUnge1Y88Rl"
+        }
+      ],
+      "tags": [
+        "김준형",
+        "공공기관 이전",
+        "행정수도",
+        "세종"
+      ],
+      "image": "assets/images/news/20261223-kim-junhyung-profile.jpg",
+      "imageAlt": "김준형 의원 페이스북 프로필 사진",
+      "imageCaption": "사진=김준형 의원 페이스북 프로필(원글에 사진 첨부 없음)",
+      "thumbnailType": "photo",
+      "category": "party",
+      "date": "2026-12-23",
+      "type": "뉴스",
+      "priority": 154
+    },
+    {
+      "id": "20261223-party-honam-gwangju-schedule",
+      "title": "<후속> 조국혁신당, 23일 전남광주서 호남민심대장정 발대식·주택조합 간담회 예정",
+      "summary": "조국혁신당이 23일 전남광주 발대식과 무등3지구 지역주택조합 피해자 간담회를 예고했다.",
+      "body": [
+        "조국혁신당은 공식 페이스북을 통해 23일 호남민심대장정 전남광주 일정을 공개했다. 전북에 이은 현장 방문 일정으로, 이날 오후 두 차례의 행사가 예정돼 있다.",
+        "오후 1시 20분 전남광주통합특별시의회 광주청사 브리핑룸(서구 내방로 111)에서 발대식을 진행하고, 오후 4시 30분에는 남구 서문대로 339 그랜드타워 2층 조국혁신당 전남광주시당 사무소에서 무등3지구 지역주택조합 피해자 간담회를 열 예정이다.",
+        "간담회는 민생기병대 현장 일정 제35부로 안내됐다. 당은 세부 시간이 현장 상황에 따라 바뀔 수 있다고 덧붙였다. 이번 기사는 행사 예고이며 실제 개최 결과는 추후 확인할 사항이다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 페이스북 12월 23일 공식 일정",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid02GnxozDohhJomGu5gqJB5PgsjatyeqmhiwjKjsRMD8vm6suk9bFqg7T6E7A1Pdwsdl"
+        },
+        {
+          "label": "조국혁신당 페이스북 민생기병대 제35부 안내",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid0o3KEq6mUTPzNNmcEiMbNNxaTLMb9a7JMpjDJKXB1JVisamYGzf84Tip9edcd2rwCl"
+        }
+      ],
+      "tags": [
+        "조국혁신당",
+        "호남민심대장정",
+        "지역주택조합",
+        "광주"
+      ],
+      "image": "assets/images/news/20261223-party-honam-gwangju-schedule.jpg",
+      "imageAlt": "조국혁신당 호남민심대장정 12월 23일 일정 안내 카드",
+      "imageCaption": "이미지=조국혁신당 공식 페이스북 게시물 첨부",
+      "thumbnailType": "cardnews",
+      "category": "party",
+      "date": "2026-12-23",
+      "type": "뉴스",
+      "priority": 153
+    },
+    {
+      "id": "20261223-baek-welfare-fiscal-spending",
+      "title": "백선희, 의원총회서 추가 세수의 복지 투자·지방교부세 배분 촉구",
+      "summary": "백선희 조국혁신당 의원은 22일 의원총회에서 국민배당보다는 복지 중심의 지속적 재정 지출을 제안했다.",
+      "body": [
+        "백선희 조국혁신당 의원은 22일 의원총회 모두발언에서 추가 세수 사용 방향과 관련해 일회성 국민배당보다 복지에 재원을 투입하는 방안을 제안했다.",
+        "백 의원은 국민배당에 투입될 재원의 일부만 복지에 써도 국민에게 지속적인 혜택을 줄 수 있다고 말했다. 또한 복지 서비스의 집행을 담당하는 지방정부를 위해 추가 세수에 따른 지방교부세를 제대로 배분할 것을 요구했다.",
+        "조국혁신당 공식 페이스북에 공개된 모두발언에서 백 의원은 관련 지방교부세 규모를 30조 5천억 원으로 제시했다. 이 수치는 의원 발언에 따른 것으로, 확정 배분액을 의미하지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 공식 페이스북 12월 22일 의원총회 모두발언",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid0TCnZYkzgF5vt8NaJSrHkDKyKcasqpD3eHJ6aryYmXKWVnGPHJMVqrEMUnge1Y88Rl"
+        }
+      ],
+      "tags": [
+        "백선희",
+        "복지",
+        "국민배당",
+        "지방교부세"
+      ],
+      "image": "assets/images/news/20261223-baek-welfare-fiscal-spending.jpg",
+      "imageAlt": "12월 22일 조국혁신당 의원총회 모두발언 공식 안내 카드",
+      "imageCaption": "이미지=조국혁신당 공식 페이스북 게시물 첨부",
+      "thumbnailType": "cardnews",
+      "category": "party",
+      "date": "2026-12-23",
+      "type": "뉴스",
+      "priority": 152
+    },
+    {
+      "id": "20261223-lim-judges-meeting-response",
+      "title": "임명희 대변인, 법관대표회의 탄핵소추 유감 결의 비판",
+      "summary": "임명희 조국혁신당 대변인은 21일 전국법관대표회의 임시회의 결의를 비판하며 의결 과정에 대한 수사를 촉구했다.",
+      "body": [
+        "임명희 조국혁신당 대변인은 21일 논평에서 전국법관대표회의가 조희대 대법원장 탄핵소추와 직무정지에 대해 우려와 유감을 표명한 것을 비판했다. 국회의 탄핵소추는 헌법에 따른 권한 행사라는 입장이다.",
+        "임 대변인은 법관대표회의 입장문 수정 과정에서 헌법재판소의 독립적 심판을 존중한다는 취지의 문구 등이 빠졌다고 주장하며, 사법부가 자신의 책임도 돌아봐야 한다고 밝혔다.",
+        "그는 당이 지난 2일 법관대표회의 의장을 국가공무원법 위반 혐의로 고발한 사실을 언급하고 이번 임시회의 의결 과정도 수사할 것을 요구했다. 해당 내용은 당의 논평과 수사 요구이며, 위법 여부에 대한 사법적 판단이 내려졌다는 의미는 아니다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 공식 페이스북 12월 21일 임명희 대변인 논평",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid02pokeRyouqNa812wQQ1MNSWJQ8Q4Pi12CB5D9Ps25DaPg34hEbKKu3L8cMGfXWRAul"
+        }
+      ],
+      "tags": [
+        "임명희",
+        "전국법관대표회의",
+        "조희대",
+        "탄핵심판"
+      ],
+      "image": "assets/images/news/20261223-rebuilding-profile.jpg",
+      "imageAlt": "조국혁신당 공식 페이스북 프로필 이미지",
+      "imageCaption": "이미지=조국혁신당 공식 페이스북 프로필(원글에 이미지 첨부 없음)",
+      "thumbnailType": "cardnews",
+      "category": "party",
+      "date": "2026-12-23",
+      "type": "뉴스",
+      "priority": 151
+    },
+    {
+      "id": "20261223-lim-court-administration-records",
+      "title": "임명희 대변인, 법원행정처의 비상계엄 관련 자료 제출 대응 비판",
+      "summary": "임명희 조국혁신당 대변인은 21일 논평에서 국회의 비상계엄 당시 사법부 자료 제출 요구에 대한 노경필 법원행정처장의 대응을 비판했다.",
+      "body": [
+        "임명희 조국혁신당 대변인은 21일 공식 논평에서 국회가 요구한 12·3 비상계엄 당시 사법부 간부회의록과 성명서 원본 등 자료와 관련해 노경필 법원행정처장의 대응을 문제 삼았다.",
+        "임 대변인은 노 처장이 자료 제출 요구를 권력남용이라고 비판했다면서, 대법원장 개인이 탄핵심판의 당사자라는 이유로 법원행정처가 국회의 감시 기능을 부정해서는 안 된다고 주장했다.",
+        "그는 해당 자료가 존재하지 않는다는 노 처장의 설명을 언급하며 자료가 없다면 존재 여부와 경위를 투명하게 소명해야 한다고 요구했다. 이 기사는 당의 논평을 보도한 것으로 자료의 실제 존재 여부를 독립적으로 확인한 것은 아니다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 공식 페이스북 12월 21일 임명희 대변인 논평",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid023hqrgF1Akpza64gwWaTEVzU8XjbKP42kyF48RuTPoQnRBZSj65mYXH2At6dJ9Z8tl"
+        }
+      ],
+      "tags": [
+        "임명희",
+        "법원행정처",
+        "국회",
+        "자료제출"
+      ],
+      "image": "assets/images/news/20261223-rebuilding-profile.jpg",
+      "imageAlt": "조국혁신당 공식 페이스북 프로필 이미지",
+      "imageCaption": "이미지=조국혁신당 공식 페이스북 프로필(원글에 이미지 첨부 없음)",
+      "thumbnailType": "cardnews",
+      "category": "party",
+      "date": "2026-12-23",
+      "type": "뉴스",
+      "priority": 150
+    },
+    {
       "id": "20261222-cho-heedae-impeachment-column",
       "title": "[위원장 칼럼] 조희대는 왜 탄핵되어야 하는가",
       "category": "column",
@@ -10668,5 +10856,5 @@
       "updated": "2026-12-10"
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
