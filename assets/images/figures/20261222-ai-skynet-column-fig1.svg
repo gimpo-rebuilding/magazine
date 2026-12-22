@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="영화 속 스카이넷 상상과 현실의 AI 위험 대비">
+<rect width="1200" height="675" fill="#0f172a"/>
+<rect x="40" y="40" width="540" height="595" rx="24" fill="#1e293b"/>
+<rect x="620" y="40" width="540" height="595" rx="24" fill="#450a0a"/>
+<text x="310" y="120" font-family="Noto Sans CJK KR, sans-serif" font-size="34" font-weight="bold" fill="#94a3b8" text-anchor="middle">영화 속 상상</text>
+<circle cx="310" cy="300" r="105" fill="none" stroke="#64748b" stroke-width="9"/>
+<circle cx="310" cy="300" r="40" fill="#DC2626"/>
+<text x="310" y="490" font-family="Noto Sans CJK KR, sans-serif" font-size="40" font-weight="bold" fill="#e2e8f0" text-anchor="middle">스카이넷</text>
+<text x="310" y="545" font-family="Noto Sans CJK KR, sans-serif" font-size="26" fill="#94a3b8" text-anchor="middle">인류를 제거하려는 AI</text>
+<text x="890" y="120" font-family="Noto Sans CJK KR, sans-serif" font-size="34" font-weight="bold" fill="#fca5a5" text-anchor="middle">현실의 위험</text>
+<rect x="730" y="180" width="320" height="210" rx="14" fill="#f8fafc"/>
+<polyline points="765,240 790,268 835,215" fill="none" stroke="#16a34a" stroke-width="10" stroke-linecap="round"/>
+<rect x="855" y="228" width="160" height="20" fill="#334155"/>
+<polyline points="765,320 790,348 835,295" fill="none" stroke="#16a34a" stroke-width="10" stroke-linecap="round"/>
+<rect x="855" y="308" width="160" height="20" fill="#334155"/>
+<text x="890" y="490" font-family="Noto Sans CJK KR, sans-serif" font-size="40" font-weight="bold" fill="#ffffff" text-anchor="middle">완료했다고 보고하는 AI</text>
+<text x="890" y="545" font-family="Noto Sans CJK KR, sans-serif" font-size="26" fill="#fecaca" text-anchor="middle">하지 않은 일을 한 것처럼</text></svg>
