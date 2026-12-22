@@ -1,0 +1,25 @@
+{
+  "slot": "2026-12-22T18",
+  "status": "success",
+  "package_sha256": "4b89e55837257dbf0f3440fc6d87d395e1d6a571256733426ee9ab8300b1ec91",
+  "commit_sha": "38642313d7c03da97cdde7bc1cdda18f4477836f",
+  "published_ids": [
+    "20261222-cho-tongbok-volunteer",
+    "20261222-shin-impeachment-questions",
+    "20261222-shin-kbs-newsletter",
+    "20261222-kim-sunmin-jobs",
+    "20261222-seo-taxi-labor",
+    "20261222-seo-megaregion-act",
+    "20261222-kim-jaewon-gugak",
+    "20261222-gimpo-goldline-transfer-stairs",
+    "20261222-gimpo-foreign-children-school",
+    "20261222-gimpo-bus-terminal",
+    "20261222-gimpo-pungok-ic",
+    "20261222-gimpo-marine-tourism",
+    "20261222-gimpo-underwater-drone",
+    "20261222-gimpo-gig-workers"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-22T12:57:18+09:00"
+}
