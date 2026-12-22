@@ -1,12 +1,12 @@
 {
   "slot": "2026-12-22T18",
   "status": "success",
-  "package_sha256": "a44288384044d34915961d41cace968c75123aef72ccd12d1a886fc3eedc40d8",
-  "commit_sha": "54fd355a4d9c9a6aaeb8f23baf74e190db225b36",
+  "package_sha256": "c06a01247a7db321c5c10c29b3290315b312f441c8b4e65a229bbaa3de5c7c57",
+  "commit_sha": "04515ca5dd7f687e76db8713aaeeddb0141c27cd",
   "published_ids": [
-    "20261220-gimpo-art-festa-nutcracker"
+    "20261222-shin-kbs-interview-detail"
   ],
   "error_code": "",
   "error_kind": "",
-  "recorded_at": "2026-12-22T14:23:14+09:00"
+  "recorded_at": "2026-12-22T18:40:31+09:00"
 }
