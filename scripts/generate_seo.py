@@ -70,6 +70,11 @@ for a in data['articles']:
             body+='</section>'
             in_intent=False
         for block in charts.get('blocks',{}).get(str(i),[]): body+=block
+        for t in a.get('tables',[]):
+            if t.get('after')==i:
+                head=''.join(f'<th style="border:1px solid #cbd5e1;padding:8px;background:#f1f5f9;text-align:left">{e(c)}</th>' for c in t.get('head',[]))
+                rows=''.join('<tr>'+''.join(f'<td style="border:1px solid #cbd5e1;padding:8px">{e(c)}</td>' for c in r)+'</tr>' for r in t.get('rows',[]))
+                body+=f'<div style="overflow-x:auto;margin:16px 0"><table style="border-collapse:collapse;width:100%;font-size:.95rem"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
         for f in a.get('figures',[]):
             if f.get('after')==i and f.get('image','').startswith(('assets/','https://')):
                 image_url=url+f['image'] if f['image'].startswith('assets/') else f['image']
