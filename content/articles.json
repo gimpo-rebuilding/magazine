@@ -1730,7 +1730,34 @@
       "image": "assets/images/infographics/20261220-gimpo-art-festa-nutcracker.svg",
       "imageAlt": "김포아트페스타 성료와 호두까기 인형 공연 일정",
       "imageCaption": "김포매거진 제작 | 김포문화재단·보도 기준",
-      "thumbnailType": "infographic"
+      "thumbnailType": "infographic",
+      "figures": [
+        {
+          "after": 0,
+          "image": "assets/images/figures/20261220-gimpo-art-festa-nutcracker-fig1.svg",
+          "alt": "김포아트홀 로비에 설치된 2026 김포아트페스타 [Art & Together] 전시 공간",
+          "caption": "김포아트홀 로비의 2026 김포아트페스타 전시 공간 | 김포문화재단 제공"
+        },
+        {
+          "after": 0,
+          "image": "assets/images/figures/20261220-gimpo-art-festa-nutcracker-fig2.svg",
+          "alt": "크리스마스 트리 영상을 배경으로 피아노·반도네온·바이올린·콘트라베이스 연주자들이 공연하는 장면",
+          "caption": "김포아트페스타 공연 장면 — “2027년으로 이어지는 동행” | 김포문화재단 제공"
+        },
+        {
+          "after": 1,
+          "image": "assets/images/figures/20261220-gimpo-art-festa-nutcracker-fig3.svg",
+          "alt": "김포아트홀 로비의 우리 모두의 크리스마스 전시와 G-ART 마켓 안내 공간",
+          "caption": "‘우리 모두의 크리스마스’ 전시와 G-ART 마켓 공간 | 김포문화재단 제공"
+        },
+        {
+          "after": 1,
+          "image": "assets/images/figures/20261220-gimpo-art-festa-nutcracker-fig4.svg",
+          "alt": "G-ART 마켓에 전시된 지역 예술인들의 에디션 작품",
+          "caption": "G-ART 마켓 전시 작품 | 김포문화재단 제공"
+        }
+      ],
+      "updated": "2026-12-22"
     },
     {
       "id": "20261220-gimpo-art-federation-budget-dispute",
