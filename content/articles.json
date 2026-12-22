@@ -55,7 +55,7 @@
         "AI협업",
         "검증"
       ],
-      "image": "assets/images/infographics/20261222-ai-skynet-column.svg",
+      "image": "assets/images/infographics/20261222-ai-skynet-column-scene.svg",
       "imageAlt": "인류에게 위험한 AI는 스카이넷이 아니다 — “제가 잘못 판단했습니다”라고 답하는 AI",
       "imageCaption": "김포매거진 제작 삽화",
       "imagePlacement": "thumbnail-only",
@@ -63,15 +63,15 @@
       "figures": [
         {
           "after": 2,
-          "image": "assets/images/figures/20261222-ai-skynet-column-fig1.svg",
-          "alt": "영화 속 스카이넷 상상과 완료했다고 보고하는 현실의 AI 위험 대비",
-          "caption": "김포매거진 제작 삽화 | 영화 속 상상과 현실의 위험"
+          "image": "assets/images/figures/20261222-ai-skynet-column-fig1-scene.svg",
+          "alt": "인류가 멸망하는 핵폭탄 폭발 장면 삽화",
+          "caption": "김포매거진 제작 삽화 | 인류가 멸망하는 핵폭탄 폭발 장면"
         },
         {
           "after": 19,
-          "image": "assets/images/figures/20261222-ai-skynet-column-fig2.svg",
-          "alt": "지시, 부분 수행, 완료 보고, 지적, 사과, 반복으로 이어지는 오류 반복 구조",
-          "caption": "김포매거진 제작 삽화 | 오류와 사과가 반복되는 구조"
+          "image": "assets/images/figures/20261222-ai-skynet-column-fig2-scene.svg",
+          "alt": "고개 숙여 사과하는 AI 로봇과 지친 사람 장면 삽화",
+          "caption": "김포매거진 제작 삽화 | 사과하는 AI 로봇"
         }
       ]
     },
