@@ -1,12 +1,14 @@
 {
   "slot": "2026-12-22T18",
   "status": "success",
-  "package_sha256": "c06a01247a7db321c5c10c29b3290315b312f441c8b4e65a229bbaa3de5c7c57",
-  "commit_sha": "04515ca5dd7f687e76db8713aaeeddb0141c27cd",
+  "package_sha256": "a6660c184337ecb216136d68e92af4c78538c71e06056e27580557177c8f497f",
+  "commit_sha": "3aee26d568514fb3e96ec3f80b33ea5a505ad789",
   "published_ids": [
-    "20261222-shin-kbs-interview-detail"
+    "20261222-jeong-lee-eonju-withdrawal",
+    "20261222-park-cho-heedae-answer",
+    "20261222-lim-justice-questioning"
   ],
   "error_code": "",
   "error_kind": "",
-  "recorded_at": "2026-12-22T18:40:31+09:00"
+  "recorded_at": "2026-12-22T19:59:18+09:00"
 }
