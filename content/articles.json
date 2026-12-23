@@ -305,10 +305,19 @@
         "신장식",
         "제2당사"
       ],
-      "image": "assets/images/infographics/20261223-party-honam-second-office-launch.svg",
-      "imageAlt": "<후속> 혁신당 전남광주 대장정 발대식…제2당사 지정 발표 관련 자료사진 및 설명",
-      "imageCaption": "자료사진: 기존 김포매거진 신장식 표준 사진 | 김포매거진",
-      "thumbnailType": "portrait-card"
+      "image": "assets/images/20261223-party-honam-second-office-launch-shin-jang-sik.jpg",
+      "imageAlt": "신장식 대표 클로즈업이 포함된 호남민심대장정 전남광주 발대식 카드뉴스",
+      "imageCaption": "호남민심대장정 전남광주 발대식 카드뉴스. 사진=신장식 페이스북",
+      "thumbnailType": "portrait-card",
+      "imagePlacement": "thumbnail-only",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/20261223-party-honam-second-office-launch-launch-group.jpg",
+          "alt": "호남민심대장정 전남광주 발대식에서 신장식 대표와 전남광주특별시당 관계자들이 함께한 모습",
+          "caption": "호남민심대장정 전남광주 발대식에 참석한 신장식 대표와 전남광주특별시당 관계자들. 사진=신장식 페이스북"
+        }
+      ]
     },
     {
       "id": "20261223-party-gangwon-relocation-settlement",
