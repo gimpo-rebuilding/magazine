@@ -1,0 +1,23 @@
+{
+  "slot": "2026-12-23T08",
+  "status": "success",
+  "package_sha256": "f97cce53ad782a79328e1e9146046cd203a19a8d2235ad64d1d774bec49e3e12",
+  "commit_sha": "a7deff51506caa77aa9f6228487bb90f8ba065dd",
+  "published_ids": [
+    "20261223-cho-national-competency-account",
+    "20261222-cho-megaregion-forum",
+    "20261222-cho-cha-impeachment-reading",
+    "20261222-kim-sunmin-ai-child-safety",
+    "20261222-jeong-volunteer-firefighters",
+    "20261222-cha-pine-wilt-forum",
+    "20261222-baek-child-abuse-prevention-act",
+    "20261222-baek-plenary-filibuster",
+    "20261222-baek-nursing-assistants-care",
+    "20261222-kim-jaewon-knn-interview",
+    "20261222-gang-ai-education-forum",
+    "20261222-gang-childcare-award"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-23T10:47:06+09:00"
+}
