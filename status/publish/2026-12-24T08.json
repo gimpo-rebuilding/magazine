@@ -1,0 +1,32 @@
+{
+  "slot": "2026-12-24T08",
+  "status": "success",
+  "package_sha256": "b5aabf6fda92b7cd210f6c77c4607658e9296800610724ba0a5413c6b2938df1",
+  "commit_sha": "85d51641052d49067f4009e6137d3d2000bdf295",
+  "published_ids": [
+    "20261223-cho-judgment-constitutional-petition",
+    "20261223-cho-law-professors-statement",
+    "20261223-cho-shin-impeachment-witness",
+    "20261223-cho-gang-salvation-army",
+    "20261223-cho-pyeongtaek-christian-federation",
+    "20261223-kim-sunmin-care-package-act",
+    "20261223-hwang-public-agency-regions",
+    "20261224-hwang-youth-employment-filibuster",
+    "20261223-cha-baek-noh-pilgrimage",
+    "20261223-cha-shiomura-hiroshima",
+    "20261223-cha-constitutional-experts-briefing",
+    "20261223-seo-cheonryongin-apartment",
+    "20261223-seo-industrial-electricity",
+    "20261223-baek-sanhwangsan-candlelight",
+    "20261223-baek-social-welfare-council",
+    "20261223-baek-patient-clothing-forum",
+    "20261223-baek-basic-livelihood-act",
+    "20261224-baek-cheongwadae-welfare-secretary",
+    "20261223-kim-jaewon-baek-icapp",
+    "20261223-kim-jaewon-football-association",
+    "20261223-lim-competence-dispute-dismissed"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-24T09:28:10+09:00"
+}
