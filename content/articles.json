@@ -1,6 +1,313 @@
 {
   "articles": [
     {
+      "id": "20261224-gimpo-top-ten-news",
+      "title": "김포시민이 꼽은 올해 10대 뉴스, 철도망 계획안 반영 1위",
+      "category": "administration",
+      "date": "2026-12-24",
+      "type": "뉴스",
+      "priority": 150,
+      "summary": "5,642명이 참여한 온라인 투표에서 GTX-D와 서울 2호선 신정지선 연장 관련 뉴스가 4,363표로 가장 많은 선택을 받았다.",
+      "body": [
+        "김포시는 24일 시민이 직접 선택한 2026년 10대 뉴스 투표 결과를 발표했다. 17일부터 23일까지 시민 5,642명이 17개 후보 중 최대 5개를 선택했으며 전체 투표수는 26,142표였다.",
+        "GTX-D·서울 2호선 신정지선 김포 연장 계획안 반영이 4,363표로 1위, 골드라인 배차간격 단축 추진이 3,608표로 2위, 일산대교 통행료 지원이 2,779표로 3위였다. 김포페이 월 충전한도 확대(2,732표), 인하대 메디컬캠퍼스 전담팀 가동(1,725표)이 뒤를 이었다.",
+        "김포~파주 고속도로 한강터널 굴진, 평화경제특구 경기도 후보 선정, 2000번 버스 GTX-A 연계, 무료 예방접종과 웨딩라운지, 신안항·고양항 어촌뉴딜 3.0 선정도 10위 안에 들었다. 이번 순위는 자발적 온라인 참여 결과이며, 철도 계획안 반영 자체가 사업의 최종 확정 또는 개통을 뜻하지는 않는다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12.24 투표 결과",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041186&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "김포 10대 뉴스",
+        "교통",
+        "GTX-D"
+      ],
+      "image": "assets/images/news/20261224-gimpo-top-ten-news.jpg",
+      "imageAlt": "자료=김포시 보도자료 첨부 10대 뉴스 결과 카드",
+      "imageCaption": "자료=김포시 보도자료 첨부 10대 뉴스 결과 카드",
+      "thumbnailType": "portrait-card"
+    },
+    {
+      "id": "20261224-gimpo-winter-reading-yanggok",
+      "title": "양곡도서관 겨울 독서교실, 초등 1~4학년 25명 모집",
+      "category": "news",
+      "date": "2026-12-24",
+      "type": "뉴스",
+      "priority": 150,
+      "summary": "12월 28일 오전 10시부터 선착순 접수, 1월 16~18일 그림책 독서와 벽돌 건축 만들기 체험.",
+      "body": [
+        "김포시 양곡도서관이 내년 1월 16일부터 18일까지 겨울방학 독서교실을 운영한다. 관내 초등학교 1~4학년 25명을 대상으로 3일간 오전 10시부터 정오까지 1층 세미나실에서 진행한다.",
+        "이민정 작가가 집을 주제로 한 그림책 세 권을 읽고 글쓰기와 건축 모형 만들기, 작품 발표를 지도한다. 2회 이상 참여하면 수료증을 받으며 우수 수료자 한 명에게 국립어린이청소년도서관장상을 수여할 예정이다.",
+        "접수는 12월 28일 오전 10시부터 김포시 통합예약사이트에서 선착순으로 진행한다. 문의는 양곡도서관 031-5186-4825."
+      ],
+      "sources": [
+        {
+          "label": "김포시 양곡도서관 공지 (12.24)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041171&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "양곡도서관",
+        "겨울방학",
+        "독서교실"
+      ],
+      "image": "assets/images/news/20261224-gimpo-winter-reading-yanggok.jpg",
+      "imageAlt": "자료=김포시·양곡도서관 보도자료 첨부 안내 포스터",
+      "imageCaption": "자료=김포시·양곡도서관 보도자료 첨부 안내 포스터",
+      "thumbnailType": "portrait-card"
+    },
+    {
+      "id": "20261224-gimpo-fishing-fuel-support",
+      "title": "김포시, 어업용 면세유 경유 보조금 지원…연내 지급 추진",
+      "category": "administration",
+      "date": "2026-12-24",
+      "type": "뉴스",
+      "priority": 150,
+      "summary": "김포시가 1억 원 예산을 편성해 등록 어선의 4~11월 면세유 사용량에 따른 지원을 추진한다.",
+      "body": [
+        "김포시는 24일 유류비 부담을 줄이기 위해 어업용 경유 보조금 사업을 추진한다고 밝혔다. 2026년 제3회 추가경정예산에 시비 1억 원을 편성했다.",
+        "대상은 김포에 등록된 면세 경유 사용 어선으로, 4월부터 11월까지 사용량을 기준으로 리터당 140원을 지원하는 사업이다. 신청이 접수된 건은 해면 34건과 내수면 4건 등 총 38건이다.",
+        "시는 신청 대상과 최종 지급액을 확인해 올해 안에 지급할 계획이라고 설명했다. 실제 지급 총액은 최종 확인 이후 확정될 예정이다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 어업용 면세유 지원 보도자료 (12.24)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041157&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "어업",
+        "면세유",
+        "대명항"
+      ],
+      "image": "assets/images/news/20261224-gimpo-fishing-fuel-support.jpg",
+      "imageAlt": "사진=김포시 보도자료 첨부 대명항 수산물직판장 방문 자료사진",
+      "imageCaption": "사진=김포시 보도자료 첨부 대명항 수산물직판장 방문 자료사진",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261224-gimpo-clean-neighborhood-award",
+      "title": "김포 환경정화 활동 우수 평가…특별교부세 5천만원 확보",
+      "category": "administration",
+      "date": "2026-12-24",
+      "type": "뉴스",
+      "priority": 150,
+      "summary": "행안부 평가에서 2년 연속 우수 등급에 선정됐다. 올해 949회 정화활동을 통해 방치 쓰레기 약 53t을 수거했다.",
+      "body": [
+        "김포시는 행정안전부의 2026년 우리동네 새단장 평가에서 우수 지방정부로 선정돼 특별교부세 5천만 원을 확보했다고 24일 밝혔다.",
+        "시민과 기업, 지역단체가 3월부터 하천이나 쓰레기 상습 투기 장소를 직접 찾아 정비해 왔다. 민관 합동 클린김포의 날, 기업별 환경정비 책임구역 관리, 취약지역 집중 청소 등이 포함됐다.",
+        "시에 따르면 14개 읍면동의 지역단체 등이 총 949회에 걸쳐 활동했고 참여 인원은 누적 1만 명 이상, 수거량은 약 53t이었다. 지난해에 이어 두 번째 우수기관 선정이다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 보도자료 (12.24)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041155&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "환경정화",
+        "특별교부세",
+        "김포시"
+      ],
+      "image": "assets/images/news/20261224-gimpo-clean-neighborhood-award.jpg",
+      "imageAlt": "사진=김포시 보도자료 첨부 김포시청 전경",
+      "imageCaption": "사진=김포시 보도자료 첨부 김포시청 전경",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261224-gimpo-intercultural-training",
+      "title": "김포시 공직자, 이민사회와 문화다양성 이해 교육",
+      "category": "administration",
+      "date": "2026-12-24",
+      "type": "뉴스",
+      "priority": 150,
+      "summary": "22일 장기도서관에서 이민정책 연구자 특강과 다큐멘터리 관람, 감독과의 대화를 열었다.",
+      "body": [
+        "김포시는 22일 장기도서관에서 공직자를 대상으로 상호문화 이해교육을 실시했다고 24일 밝혔다. 외국인 주민과 다양한 문화적 배경을 가진 시민을 이해하는 행정역량을 높이기 위해 마련했다.",
+        "박민정 이민정책연구원 연구위원은 지방정부가 이주민과 기존 주민의 공존을 지원하는 방안을 강의했다. 이어 전후석 감독의 다큐멘터리 '초선'을 관람하고 감독과 질의응답을 진행했다.",
+        "시는 확대되는 문화적 다양성을 지역 발전의 자원으로 바라보는 계기가 되기를 기대한다고 설명했다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 상호문화 이해교육 보도자료 (12.24)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041173&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "상호문화",
+        "공직자 교육",
+        "이주민"
+      ],
+      "image": "assets/images/news/20261224-gimpo-intercultural-training.jpg",
+      "imageAlt": "사진=김포시 보도자료 첨부 12월 22일 장기도서관 교육 현장",
+      "imageCaption": "사진=김포시 보도자료 첨부 12월 22일 장기도서관 교육 현장",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261224-gimpo-young-farmers-4h",
+      "title": "김포 청년농업인 4-H 연말총회…농산물 나눔과 영농 성과 공유",
+      "category": "news",
+      "date": "2026-12-24",
+      "type": "뉴스",
+      "priority": 150,
+      "summary": "청년농업인들이 공동 영농 수익금과 직접 생산한 농산물을 복지재단에 전달하고 사업 성과를 평가했다.",
+      "body": [
+        "김포시농업기술센터는 21일 열린 청년4-H연합회 연말총회 및 청년농업인분야 종합평가회에서 올 한 해 활동과 사업 성과를 돌아봤다고 24일 밝혔다.",
+        "연합회 회원들은 공동 경작으로 얻은 판매수익금과 직접 생산한 쌀, 잡곡, 딸기, 버섯 및 가공품을 김포복지재단에 전달했다.",
+        "평가회에서는 청년농업인의 아이디어 사업화 경험과 영농 정착을 위한 과제를 공유했다. 이정선 회원은 A2 우유 생산 기반을 구축한 사례를 발표했다. 농업기술센터는 청년농업인 교육과 지원을 계속할 방침이다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 청년4-H 연말총회 보도자료 (12.24)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041172&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "청년농업인",
+        "4-H",
+        "김포복지재단"
+      ],
+      "image": "assets/images/news/20261224-gimpo-young-farmers-4h.jpg",
+      "imageAlt": "사진=김포시 보도자료 첨부 12월 21일 청년4-H연합회 농산물 나눔",
+      "imageCaption": "사진=김포시 보도자료 첨부 12월 21일 청년4-H연합회 농산물 나눔",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261224-gimpo-resident-autonomy-consulting",
+      "title": "김포시 주민자치 컨설팅 3차례 완료…운영과 주민참여 개선 논의",
+      "category": "administration",
+      "date": "2026-12-24",
+      "type": "뉴스",
+      "priority": 150,
+      "summary": "행안부 공모에 선정된 김포시가 주민자치 운영 전반과 참여 확대를 위한 전문가 컨설팅을 마쳤다.",
+      "body": [
+        "김포시는 행정안전부 주민자치 활성화 컨설팅 공모에 선정돼 전문가 자문을 세 차례 진행했다고 24일 밝혔다.",
+        "컨설팅에서는 주민자치회 운영체계, 주민의 참여 기회 확대, 활동 역량 강화와 지속 가능한 운영 방안을 논의했다. 지역 특성에 맞는 개선책을 찾아 주민 주도의 생활자치를 강화하는 것이 목적이다.",
+        "시는 컨설팅 결과를 바탕으로 주민자치회의 자율성과 책임성을 높이기 위한 지원을 이어갈 계획이라고 설명했다. 구체적인 제도 변경이나 시행일은 이번 발표에서 확정하지 않았다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 주민자치 활성화 보도자료 (12.24)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041154&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "주민자치",
+        "행정안전부",
+        "컨설팅"
+      ],
+      "image": "assets/images/news/20261224-gimpo-resident-autonomy-consulting.jpg",
+      "imageAlt": "사진=김포시 보도자료 첨부 주민자치 컨설팅 현장",
+      "imageCaption": "사진=김포시 보도자료 첨부 주민자치 컨설팅 현장",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261224-party-hwasun-resident-meeting",
+      "title": "<후속> 신장식 대표, 화순 지역 주민 정책간담회 개최",
+      "category": "party",
+      "date": "2026-12-24",
+      "type": "뉴스",
+      "priority": 150,
+      "summary": "조국혁신당 공식 사진으로 24일 화순군의회에서 지역발전 정책간담회가 열린 사실이 확인됐다.",
+      "body": [
+        "조국혁신당 신장식 대표가 호남민심대장정 일정의 하나로 24일 화순 지역 주민들과 정책간담회를 가졌다. 조국혁신당은 이날 공식 페이스북에 간담회 현장 사진을 공개했다.",
+        "공개 사진의 행사 현수막에는 오후 3시 30분 화순군의회 소회의실에서 열린 화순 지역발전 정책간담회라고 명시돼 있다. 신 대표와 참석자들이 간담회장에 함께 모였다.",
+        "앞서 당은 24일 호남 일정에 화순 주민간담회를 포함해 발표했다. 이번 게시물은 예정된 행사가 실제로 열린 것을 보여준다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 공식 페이스북 12.24 화순 지역 주민 간담회",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid08t4fnJb5oBDawbedomHb4aKoW4ySbby4uvy5AsWvt5VUVP3sxnrpP5faDByqo3VNl"
+        },
+        {
+          "label": "김포매거진 | 앞선 호남 일정",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261223-party-honam-dec24-schedule.html"
+        }
+      ],
+      "tags": [
+        "호남민심대장정",
+        "화순",
+        "신장식"
+      ],
+      "image": "assets/images/news/20261224-party-hwasun-resident-meeting.jpg",
+      "imageAlt": "사진=조국혁신당 공식 페이스북 12월 24일 화순 지역 주민 정책간담회",
+      "imageCaption": "사진=조국혁신당 공식 페이스북 12월 24일 화순 지역 주민 정책간담회",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261224-cha-constitutional-briefing-followup",
+      "title": "<후속> 국회 탄핵소추단·헌법전문가 간담회…재판 절차 쟁점 논의",
+      "category": "party",
+      "date": "2026-12-24",
+      "type": "뉴스",
+      "priority": 150,
+      "summary": "24일 국회에서 열린 간담회에서 차규근 의원과 헌법전문가들이 대법원 전원합의체 심리 과정 등에 대한 견해를 제시했다.",
+      "body": [
+        "국회 조희대 대법원장 탄핵소추단은 24일 국회에서 헌법전문가와 합동 기자간담회를 개최했다. 전날 차규근 조국혁신당 의원이 공개한 행사 일정에 이어 실제 간담회가 열렸다.",
+        "차 의원은 이재명 대통령 선거법 사건 전원합의체 심리 기간을 문제 삼으며 대법관 개개인의 심리 독립이 침해됐다는 견해를 밝혔다. 김선택 고려대 법학전문대학원 명예교수는 당사자의 의견을 듣고 심리할 충분한 기회를 보장하는 것이 중요하다고 지적했다. 정태호 경희대 법학전문대학원 명예교수도 법관이 절차를 준수함으로써 공정성을 입증해야 한다는 견해를 제시했다.",
+        "차 의원은 자신의 페이스북에 김선택 교수의 이날 발언 영상도 공유했다. 간담회 참석자들의 발언은 소추 사유에 관한 법률적 주장으로서 실제 위헌·위법 및 파면 여부는 헌법재판소의 심판 대상이다."
+      ],
+      "sources": [
+        {
+          "label": "차규근 페이스북 12.24 발언 영상 소개",
+          "url": "https://www.facebook.com/chagyugeun/posts/pfbid033w4JqFM3BGV9c8xK8UGHuUR2dr1pf7ZkUtgQ1KbXL16Dua59VkJJhvU5nZnZtBPel"
+        },
+        {
+          "label": "조선비즈 12.24 현장 보도",
+          "url": "https://biz.chosun.com/policy/politics/assembly/2026/12/24/BLVBBUS6E5EANOTBXNVQJCNEMY/"
+        },
+        {
+          "label": "김포매거진 | 간담회 예고",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261223-cha-constitutional-experts-briefing.html"
+        }
+      ],
+      "tags": [
+        "차규근",
+        "헌법전문가",
+        "탄핵심판"
+      ],
+      "image": "assets/images/news/20261224-cha-constitutional-briefing-followup.jpg",
+      "imageAlt": "차규근 국회의원 자료사진",
+      "imageCaption": "자료사진=PM 제공 차규근 의원 표준 사진(기존 208_Muse 자료)",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261224-hwang-future-car-maintenance",
+      "title": "황운하 의원실 미래차 정비 토론회…교육·정비정보 개선 필요성 논의",
+      "category": "party",
+      "date": "2026-12-24",
+      "type": "뉴스",
+      "priority": 150,
+      "summary": "국토교통부와 교통안전공단 등이 미래차 보급에 맞춘 정비인력 교육과 기술정보 접근성 개선 방향을 논의했다.",
+      "body": [
+        "황운하 조국혁신당 의원실이 주최한 미래차 후방산업 기술·제도 전환 토론회가 24일 국회의원회관에서 열렸다.",
+        "이데일리의 현장 보도에 따르면 국토교통부 모빌리티 자동차국 관계자는 올 상반기 전기차 등록이 116만 대 이상으로 증가한 데 비해 친환경차 정비 가능 시설은 전체 정비시설의 약 8.3%라고 발표했다. 내연기관 중심의 시설 기준을 미래차에 맞게 개편하고, 고전압 안전교육을 단계별로 마련해야 한다는 제안도 나왔다.",
+        "한국교통안전공단은 정비에 필요한 제작사 기술정보를 독립 정비업체도 활용할 수 있도록 통합 정보 체계를 마련할 필요성을 제시했다. 이날 논의는 정책 제안 단계이며 새로운 의무가 도입된 것은 아니다."
+      ],
+      "sources": [
+        {
+          "label": "이데일리 12.24 토론회 현장 보도",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04510006645681800"
+        },
+        {
+          "label": "국회 12.24 일정",
+          "url": "https://mobile2.newspim.com/news/view/20261223001336"
+        }
+      ],
+      "tags": [
+        "황운하",
+        "미래차",
+        "자동차정비"
+      ],
+      "image": "assets/images/news/20261224-hwang-future-car-maintenance.svg",
+      "imageAlt": "인포그래픽=김포매거진, 토론회 국토교통부 발표 수치",
+      "imageCaption": "인포그래픽=김포매거진, 토론회 국토교통부 발표 수치",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261223-kim-junhyung-fragmented-world",
       "title": "김준형, 국제질서 '파편화' 진단…국익과 국제규범 회복 함께 강조",
       "category": "party",
