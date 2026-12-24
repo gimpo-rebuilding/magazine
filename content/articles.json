@@ -1,6 +1,71 @@
 {
   "articles": [
     {
+      "id": "20261223-kim-junhyung-fragmented-world",
+      "title": "김준형, 국제질서 '파편화' 진단…국익과 국제규범 회복 함께 강조",
+      "category": "party",
+      "date": "2026-12-23",
+      "type": "뉴스",
+      "priority": 149,
+      "summary": "김준형 원내대표가 공개 영상 소개 글에서 현재 국제질서를 신냉전보다 파편화의 시대로 진단하고, 국익을 지킬 역량과 국제 규범 회복 노력이 모두 필요하다고 설명했다.",
+      "body": [
+        "김준형 조국혁신당 원내대표는 23일 자신의 페이스북에 공개한 '김준형의 十分이해' 다섯 번째 영상 안내 글에서 급변하는 국제질서에 대한 견해를 밝혔다.",
+        "김 원내대표는 미·중 패권 경쟁을 신냉전이라는 용어로 설명하는 관점과 달리, 강대국조차 국제사회의 규범보다 자국의 이익을 앞세우는 파편화된 질서라는 해석을 제시했다.",
+        "그는 한국이 이러한 환경에서 국익을 지킬 생존 역량을 확보하는 동시에 국제사회의 규범을 회복하려는 노력을 기울여야 한다고 설명했다. 구체적인 논의는 함께 공개한 영상을 통해 소개한다고 밝혔다."
+      ],
+      "sources": [
+        {
+          "label": "김준형 페이스북 공개 게시물 (12.23)",
+          "url": "https://www.facebook.com/joonforpeace/posts/pfbid0VbA3sFAS1LBzanxSg2DNW5M5H7HgoJzuLBCeGTmkZMB6zNRaqUfqme23uygkzrCVl"
+        }
+      ],
+      "tags": [
+        "김준형",
+        "국제질서",
+        "외교",
+        "미중 경쟁"
+      ],
+      "image": "assets/images/news/20261223-kim-junhyung-fragmented-world.jpg",
+      "imageAlt": "김준형TV 十分이해 다섯 번째 영상 안내 이미지",
+      "imageCaption": "이미지=김준형 페이스북 원글 첨부 영상 안내 이미지",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261223-party-mudeung-housing-cooperative-followup",
+      "title": "<후속> 광주 무등3구역 지역주택조합 간담회…납입금 반환·자금 조사 논의",
+      "category": "party",
+      "date": "2026-12-23",
+      "type": "뉴스",
+      "priority": 151,
+      "summary": "조국혁신당은 23일 민생기병대 제35부 피해자 간담회 결과를 공개하며 피해자 대책위 구성 지원과 관계기관 조사·제도 개선 요구 방침을 밝혔다.",
+      "body": [
+        "조국혁신당은 23일 광주 무등3구역 지역주택조합 피해자 간담회를 열었다고 공식 페이스북을 통해 밝혔다. 앞서 당이 호남민심대장정의 민생기병대 제35부로 예고했던 일정이다.",
+        "당은 간담회 결과 안내에서 조합에 들어온 돈이 181억 원이고 남은 돈은 11만 원이라고 전했다. 해당 수치는 당이 공개한 자료에 따른 것으로, 조합의 회계자료나 수사 결과를 별도로 확인한 것은 아니다.",
+        "당은 납입금 반환, 자금 흐름에 대한 조사, 유사 피해 방지를 위한 제도 개선을 주요 과제로 제시했다. 피해자 대책위원회 구성을 돕고 관계기관에 조사와 대책을 요구할 방침이라고 밝혔다. 실제 반환이나 조사 착수 여부는 후속 확인이 필요하다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 공식 페이스북, 민생기병대 제35부 간담회 결과 (12.23)",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid02JDCW7JQCS9Qp8d5NfiWs8MAz7PrfBihjX355dMdjUSuWs4QatxKfkWbW38oY2ibdl"
+        },
+        {
+          "label": "김포매거진 앞선 일정 보도",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261223-party-honam-gwangju-schedule.html"
+        }
+      ],
+      "tags": [
+        "지역주택조합",
+        "광주",
+        "무등3구역",
+        "호남민심대장정",
+        "민생기병대"
+      ],
+      "image": "assets/images/news/20261223-party-mudeung-housing-cooperative-followup.jpg",
+      "imageAlt": "광주 무등3구역 지역주택조합 피해자 간담회 사진이 포함된 민생기병대 제35부 공식 카드",
+      "imageCaption": "이미지=조국혁신당 공식 페이스북 원글 첨부 현장 카드",
+      "thumbnailType": "portrait-card"
+    },
+    {
       "id": "20261223-lim-competence-dispute-dismissed",
       "title": "임명희 “헌재 전원일치 각하…국민의힘은 정쟁 멈추고 사법 공백 책임 물어야”",
       "category": "party",
