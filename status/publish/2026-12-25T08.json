@@ -1,0 +1,28 @@
+{
+  "slot": "2026-12-25T08",
+  "status": "success",
+  "package_sha256": "4e07b84560ceda1c26798d55af2394d299ac76c3e674a0475ecd5b29074209e7",
+  "commit_sha": "5efcc47592593abf247ecf552ff88b157de6b5c5",
+  "published_ids": [
+    "20261224-cho-chosun-editorial-rebuttal",
+    "20261224-cho-impeachment-poll-trend",
+    "20261225-cho-segye-column-reaction",
+    "20261224-cho-pyeongtaek-salvation-army",
+    "20261224-shin-honam-dec24-field",
+    "20261224-shin-kbs-gwangju-interview",
+    "20261225-shin-honam-dec25-schedule",
+    "20261224-kim-sunmin-lee-eonju-banner",
+    "20261224-kim-sunmin-baek-rare-disease",
+    "20261224-hwang-jeonbuk-seoul-univ-petition",
+    "20261224-jeong-jeju-public-agency",
+    "20261224-jeong-myeongtaegyun-acquittal",
+    "20261224-cha-impeachment-grounds-argument",
+    "20261224-cha-constitutional-briefing-detail",
+    "20261224-cha-byeollae-santa",
+    "20261224-kim-jaewon-football-audit",
+    "20261224-kim-jaewon-copyright-act"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-25T13:05:38+09:00"
+}
