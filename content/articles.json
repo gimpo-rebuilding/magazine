@@ -8,9 +8,9 @@
       "date": "2026-12-27",
       "priority": 139,
       "formatted": true,
-      "image": "assets/images/20261227-series06-v01.svg",
-      "imageAlt": "교차하고 뻗어나가는 도로를 상징적으로 그린 편집 삽화",
-      "imageCaption": "서울을 넘어 사방으로 이어지는 김포의 길을 표현한 편집 삽화.",
+      "image": "assets/images/20261227-series06-illustration-cover.webp",
+      "imageAlt": "한강과 김포의 아파트, 들판, 사방으로 이어지는 도로망을 상상해 그린 도시 전경",
+      "imageCaption": "한강과 사방으로 연결되는 김포를 그린 AI 편집 삽화. 김포매거진 제작.",
       "imagePlacement": "thumbnail-only",
       "thumbnailType": "illustration",
       "tags": [
@@ -185,10 +185,22 @@
       ],
       "figures": [
         {
+          "after": 3,
+          "image": "assets/images/20261227-series06-illustration-commute.webp",
+          "alt": "주거지역을 지나 합류하는 자동차 행렬과 출근하는 시민들",
+          "caption": "도로가 만나는 출근길의 병목을 그린 AI 삽화. 김포매거진 제작."
+        },
+        {
           "after": 8,
           "image": "assets/images/20261227-series06-editorial-v02.svg",
           "alt": "2018년 국도48호선 구간별 교통량 비교",
           "caption": "2018년 국도 48호선 구간별 하루 교통량. 자료: 김포시 2035 도시기본계획."
+        },
+        {
+          "after": 17,
+          "image": "assets/images/20261227-series06-illustration-tunnel.webp",
+          "alt": "한강 물줄기 아래에 터널을 건설하는 장면을 상상해 그린 단면 삽화",
+          "caption": "한강 하저터널 공사를 상상해 그린 AI 삽화. 김포매거진 제작."
         },
         {
           "after": 22,
@@ -203,10 +215,22 @@
           "caption": "태리IC·영사정IC·풍곡IC의 사업 규모와 진행 단계."
         },
         {
+          "after": 28,
+          "image": "assets/images/20261227-series06-illustration-bridge.webp",
+          "alt": "한강의 두 도시를 잇는 교량과 자동차·버스",
+          "caption": "한강을 건너는 도로가 두 생활권을 연결하는 모습을 그린 AI 삽화. 김포매거진 제작."
+        },
+        {
           "after": 30,
           "image": "assets/images/20261227-series06-editorial-v05.svg",
           "alt": "일산대교 승용차 월간 교통비 비교",
           "caption": "승용차로 월 22일 왕복하는 경우의 통행료. 김포시 출퇴근 지원은 신청 요건을 충족해야 한다."
+        },
+        {
+          "after": 44,
+          "image": "assets/images/20261227-series06-illustration-development.webp",
+          "alt": "새 아파트에 입주하는 가족과 아직 공사 중인 도로",
+          "caption": "새집으로 이사하는 시민과 아직 완성되지 않은 교통망. AI 삽화, 김포매거진 제작."
         },
         {
           "after": 46,
