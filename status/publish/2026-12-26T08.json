@@ -1,0 +1,16 @@
+{
+  "slot": "2026-12-26T08",
+  "status": "success",
+  "package_sha256": "97ae839e93428f8cac07eb774ab1534ae5069103e1254eb0ebae20c9c2c6c672",
+  "commit_sha": "a369eb7f015efe9823fdfabcb228dfc3707d8918",
+  "published_ids": [
+    "20261225-cho-hwang-impeachment-immunity",
+    "20261225-cho-shin-cha-martial-law-liaison",
+    "20261225-cho-gallup-impeachment-trend",
+    "20261225-cho-clint-eastwood-tribute",
+    "20261225-cha-daegu-gyesan-cathedral"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-26T09:34:18+09:00"
+}
