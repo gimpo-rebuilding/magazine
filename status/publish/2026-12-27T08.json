@@ -1,0 +1,19 @@
+{
+  "slot": "2026-12-27T08",
+  "status": "success",
+  "package_sha256": "231648211f8b3e030eb56db88e2c77e89a59ee212dbe9845ba4b8005cb673e4f",
+  "commit_sha": "ed42e3dbc519de4e95543b424ab3c60e5ab5b63a",
+  "published_ids": [
+    "20261226-cho-public-agency-relocation-proposals",
+    "20261226-cho-shin-kim-yonggyun-impeachment",
+    "20261226-cho-nephew-acquittal-dismissal",
+    "20261226-cho-catholic-peace-cartoon",
+    "20261226-shin-incheon-yearend",
+    "20261226-cha-student-dialogue",
+    "20261226-cha-noh-soohwan-column",
+    "20261226-kim-jaewon-football-reform-forum"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-27T11:12:32+09:00"
+}
