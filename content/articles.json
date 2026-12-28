@@ -1,6 +1,686 @@
 {
   "articles": [
     {
+      "id": "20261228-gimpo-party-government-budget",
+      "title": "김포시 당정협의회, 37개 사업 국·도비 436억 추가 확보 추진",
+      "category": "administration",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 190,
+      "summary": "김포시와 지역 국회의원·시도의원은 24일 당정협의회에서 2027년 재원 확보와 한강변 철책 철거, 북부지원 관할 변경 등 지역 현안을 논의했다.",
+      "body": [
+        "김포시는 28일 제2회 당정협의회 결과를 공개했다. 24일 시청 회의에는 이기형 시장과 김주영·박상혁 국회의원, 김계순 시의회 의장, 지역 도·시의원이 참석했다.",
+        "시는 2027년도 본예산이 1조 8,482억 원이라고 설명했다. 중앙부처와 경기도 공모 26건에서 전체 사업비 534억 원 가운데 399억 원을 외부 재원으로 마련했고, 하반기 특별교부세 44억 원도 확보했다. 앞으로 2년간 37개 사업에 필요한 추가 외부 재원은 약 436억 원으로 제시했다. 이 가운데 지역화폐 발행 지원에 필요한 금액은 약 143억 원이다. 추가 확보 목표는 확정 배정액과 구분된다.",
+        "평화경제특구, 일산대교 통행료 지원, 달빛어린이병원 지정, 체육·도서관 시설 등도 논의했다. 김주영 의원은 백마도~일산대교 사이 철책 철거와 친수공간 조성을 위한 관계기관 협력을 지원하겠다고 밝혔고, 박상혁 의원은 2028년 3월 개원 예정인 인천지법 북부지원으로 김포 관할을 변경하는 입법 필요성을 제기했다. 시는 향후 사업별 예산 확보와 현안 추진 상태를 점검할 계획이다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 당정협의회 보도자료(12.28)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041314&pageIndex=1&pageUnit=10&searchCnd=all"
+        },
+        {
+          "label": "아주경제 12.28 보도",
+          "url": "https://www4.ajunews.com/view/20261228153025268"
+        }
+      ],
+      "tags": [
+        "김포시",
+        "김주영",
+        "박상혁",
+        "김계순",
+        "예산"
+      ],
+      "image": "assets/images/news/20261228-gimpo-party-government-budget.jpg",
+      "imageAlt": "이기형 시장·김주영·박상혁 의원·김계순 시의회 의장 및 지역 도·시의원 당정협의회 기념촬영",
+      "imageCaption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)",
+      "thumbnailType": "photo",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/news/20261228-gimpo-party-government-budget-2.jpg",
+          "alt": "12월 24일 김포시청 당정협의회 회의 모습",
+          "caption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)"
+        }
+      ]
+    },
+    {
+      "id": "20261228-gimpo-social-isolation-forum",
+      "title": "김포 위기 1인가구 조사, 53.7%가 긴급상황에 가족 밖 도움 요청할 사람 없어",
+      "category": "news",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 185,
+      "summary": "김포복지재단 복지정책포럼에서 청년·중장년 위기 1인가구 214명의 고립 실태 조사와 공공·민간 지원망 개선 방안이 발표됐다.",
+      "body": [
+        "김포복지재단은 22일 모담도서관에서 청년·중장년 위기가구의 사회적 고립과 지역 복지 안전망을 주제로 정책포럼을 열었다고 28일 밝혔다.",
+        "연구 발표에 따르면 조사에 응한 위기 1인가구 214명 가운데 53.7%는 긴급한 상황에서 가족 외에 도움을 구할 사람이 없었다. 조사 대상은 위기가구로, 이 수치를 김포 전체 1인가구의 고립률로 해석할 수는 없다.",
+        "종합토론에서는 위기가구 조기 발견, 복지서비스 접근 개선, 일상 지원과 사회관계 회복, 지자체·복지기관 간 지속적 사례관리의 필요성이 논의됐다. 지역 특성을 토대로 실제로 지원을 연결할 수 있는 체계 마련이 후속 과제로 제시됐다."
+      ],
+      "sources": [
+        {
+          "label": "김포복지재단 복지정책포럼(김포시 12.28)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041313&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "사회적 고립",
+        "1인가구",
+        "김포복지재단"
+      ],
+      "image": "assets/images/news/20261228-gimpo-social-isolation-forum.jpg",
+      "imageAlt": "12월 22일 모담도서관 복지정책포럼 종합토론",
+      "imageCaption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)",
+      "thumbnailType": "photo",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/news/20261228-gimpo-social-isolation-forum-2.jpg",
+          "alt": "복지정책포럼 참석자",
+          "caption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)"
+        }
+      ]
+    },
+    {
+      "id": "20261228-gimpo-pungok-ic-followup",
+      "title": "<후속> 풍곡IC 모레 0시 개통…시, 2035년 하루 2만4천~2만5천 대 이용 전망",
+      "category": "administration",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 175,
+      "summary": "김포시는 28일 한강시네폴리스 진입도로 3구간의 30일 0시 개통 일정을 재확인하고 2035년 예상 이용 교통량을 공개했다.",
+      "body": [
+        "김포시는 30일 0시 풍곡IC와 한강시네폴리스 일반산업단지 진입도로 3구간을 개통할 예정이라고 28일 발표했다. 향산지구와 산업단지에서 김포한강로의 서울·강화 방면으로 직접 연결되는 도로다.",
+        "새 발표에 따르면 올해 11월 25일 준공검사가 완료됐으며, 총사업비 762억 원은 국비로 조달됐다. 시는 향산지구 입주 및 2027년 이후 산업단지 조성·기업 유치가 진행될 경우 2035년 하루 이용차량을 2만4천~2만5천 대로 전망했다. 이는 개통 이후 실측치가 아니라 전망치다.",
+        "12월 15일 시 발표는 3구간 길이를 0.75㎞, 이번 발표는 0.95㎞로 설명해 두 자료의 수치가 다르다. 정확한 측정 구간은 추가 확인이 필요하다. 기존 도로의 실제 혼잡 개선 효과는 개통 뒤 통행량과 소요시간을 비교해야 알 수 있다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12.28 풍곡IC 개통 안내",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041280&pageIndex=1&pageUnit=10&searchCnd=all"
+        },
+        {
+          "label": "김포시 12.15 현장 점검",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1040638"
+        },
+        {
+          "label": "선행 기사: 풍곡IC 개통 예정",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261222-gimpo-pungok-ic.html"
+        }
+      ],
+      "tags": [
+        "풍곡IC",
+        "한강시네폴리스",
+        "김포한강로"
+      ],
+      "image": "assets/images/news/20261228-gimpo-pungok-ic-followup.jpg",
+      "imageAlt": "개통 예정인 풍곡IC 진입로",
+      "imageCaption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)",
+      "thumbnailType": "photo",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/news/20261228-gimpo-pungok-ic-followup-2.jpg",
+          "alt": "풍곡IC 연결도로 위치도",
+          "caption": "자료=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형)"
+        }
+      ]
+    },
+    {
+      "id": "20261228-gimpo-telecom-inspection",
+      "title": "김포시 통신공사 사용전검사 처리 14일에서 7일로 단축",
+      "category": "administration",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 140,
+      "summary": "김포시는 2027년 1월부터 허가2과에 통신민원 전담팀을 신설해 정보통신공사 사용전검사 처리기간을 줄인다.",
+      "body": [
+        "김포시가 내년 1월 1일부터 정보통신공사 사용전검사 처리기간을 14일에서 7일로 단축한다고 28일 밝혔다. 건축물 내 정보통신설비가 적정하게 시공됐는지 확인하는 검사다.",
+        "허가2과에 전담팀을 새로 두고 접수부터 검사, 결과 통보까지 일괄 관리한다. 시민·사업자의 행정 대기 시간을 줄이고 건축물 사용 관련 절차를 신속하게 처리하겠다는 계획이다. 실제 처리 기간 단축 효과는 시행 이후 평가할 수 있다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 통신민원 전담팀 신설(12.28)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041279&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "정보통신공사",
+        "민원",
+        "김포시"
+      ],
+      "image": "assets/images/news/20261228-gimpo-telecom-inspection.jpg",
+      "imageAlt": "김포시청 청사 자료사진",
+      "imageCaption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261228-gimpo-violence-support",
+      "title": "김포 바로희망팀, 폭력 피해자 989명에 4,712건 지원…경기도 표창",
+      "category": "news",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 165,
+      "summary": "김포시가 가정·성폭력 등 관계성 범죄 피해자 지원 실적을 발표하며 통합 대응 사업의 경기도지사 기관 표창을 알렸다.",
+      "body": [
+        "김포시는 관계성 범죄 피해자를 돕는 바로희망팀 사업으로 경기도지사 기관 표창 대상에 선정됐다고 28일 밝혔다. 2022년 8월 출범한 팀은 상담사, 사례관리사, 경찰이 협력한다.",
+        "시는 올해 피해자 989명에게 4,712건의 상담·복지·의료·보호시설 연계 등 맞춤 지원을 제공했다고 설명했다. 서비스 건수와 지원받은 사람 수는 서로 다른 집계다.",
+        "신고 또는 상담 이후 필요한 지원을 파악하고 법률 문제는 법률홈닥터와 연결한다. 도움이 필요한 시민은 시 성평등가족과 바로희망팀(031-980-5587~5588)에 문의할 수 있다. 즉각적인 위험에는 112 신고가 우선이다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 피해자 통합지원 실적(12.28)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041278&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "폭력 피해자",
+        "바로희망팀",
+        "복지"
+      ],
+      "image": "assets/images/news/20261228-gimpo-violence-support.jpg",
+      "imageAlt": "김포시청 청사 자료사진",
+      "imageCaption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261228-gimpo-workplace-safety-2027",
+      "title": "김포시 산업안전보건위, 내년 고위험 사업장 평가·3단계 안전점검 확대",
+      "category": "administration",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 155,
+      "summary": "김포시는 24일 4분기 산업안전보건위원회에서 현업 근로자 안전 대책과 2027년 중점과제를 논의했다.",
+      "body": [
+        "김포시는 24일 산업안전보건위원회를 열었다고 28일 밝혔다. 사용자위원과 근로자위원 등 18명이 참석했다.",
+        "시는 올해 위험요인 개선과 위험기계 취득 전 안전성 검토, 현업근로자 직무스트레스 평가를 추진했다고 설명했다. 내년에는 체험형 교육, 고위험 사업장별 위험성평가, 3단계 현장점검, 전문가·관계부서 합동점검을 강화할 예정이다.",
+        "회의에서는 겨울철 야간·새벽 야외작업 종사자가 차량 운전자 눈에 잘 띄도록 하는 안전대책과 교통사고 예방, 근골격계 질환을 줄이는 작업환경 개선도 논의했다. 시의 현장 안전 관리계획과 실제 실행·재해 감소는 별도로 점검할 필요가 있다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 4분기 산업안전보건위원회(12.28)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041277&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "산업안전",
+        "근로자",
+        "위험성평가"
+      ],
+      "image": "assets/images/news/20261228-gimpo-workplace-safety-2027.jpg",
+      "imageAlt": "김포시 4분기 산업안전보건위원회 회의",
+      "imageCaption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)",
+      "thumbnailType": "photo",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/news/20261228-gimpo-workplace-safety-2027-2.jpg",
+          "alt": "산업안전보건위원회의 이기형 시장 발언",
+          "caption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)"
+        }
+      ]
+    },
+    {
+      "id": "20261228-gimpo-disaster-volunteers",
+      "title": "김포 자율방재단 올해 147회 활동…누적 참여 2,238명",
+      "category": "news",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 140,
+      "summary": "김포시 자율방재단이 23일 한 해 활동을 돌아보고 재난 대응에 기여한 단원 40명을 표창했다.",
+      "body": [
+        "김포시자율방재단은 23일 장기동에서 성과보고회를 열었다. 김포시가 28일 공개한 활동 집계에 따르면 올해 재난취약지역 예찰, 제설, 피해복구, 안전 교육 등 147회 활동에 누적 2,238명이 참여했다. 누적 참여인원은 고유 단원 수와 다르다.",
+        "행사에는 시와 방재단 관계자 등 100여 명이 참석했다. 시장상 12명, 시의회 의장상 11명, 국회의원상 12명, 전국 및 경기도 연합회 표창 5명 등 총 40명의 단원이 표창을 받았다.",
+        "시는 민관 협력과 재난취약지역 사전 예찰·현장 대응을 강화할 예정이다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 자율방재단 성과보고회(12.28)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041276&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "자율방재단",
+        "재난안전",
+        "제설"
+      ],
+      "image": "assets/images/news/20261228-gimpo-disaster-volunteers.jpg",
+      "imageAlt": "김포시 자율방재단 방재활동 유공 표창 수여",
+      "imageCaption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)",
+      "thumbnailType": "photo",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/news/20261228-gimpo-disaster-volunteers-2.jpg",
+          "alt": "자율방재단 성과보고회 참석자",
+          "caption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)"
+        }
+      ]
+    },
+    {
+      "id": "20261228-gimpo-construction-winter-safety",
+      "title": "김포시 건축공사장 30곳 방문…한파·폭설 안전수칙 안내",
+      "category": "news",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 135,
+      "summary": "김포시는 7~24일 현장 방문 홍보를 통해 동절기 공사장 안전수칙 준수와 위험 예방을 당부했다.",
+      "body": [
+        "김포시는 12월 7일부터 24일까지 관내 건축공사장 30곳을 방문해 겨울철 안전 홍보활동을 벌였다고 28일 밝혔다.",
+        "한파에 따른 지반·자재 결빙과 미끄럼, 전열기구 화재·누전, 콘크리트 양생 불량 등 위험을 안내했다. 보온물품과 안전 홍보스티커 350개를 배부했으며, 기상 확인, 악천후 시 작업 중지, 안전 통로 확보, 전기시설 점검, 보호장구 착용을 당부했다.",
+        "시는 향후 안전 홍보와 현장 점검을 이어갈 방침이다. 이번 활동은 안전수칙 안내 실적이며 공사장별 위험 개선이나 법정 점검 결과를 공개한 것은 아니다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 건축공사장 동절기 홍보(12.28)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041275&pageIndex=1&pageUnit=10&searchCnd=all"
+        }
+      ],
+      "tags": [
+        "건설현장",
+        "동절기",
+        "산업안전"
+      ],
+      "image": "assets/images/news/20261228-gimpo-construction-winter-safety.jpg",
+      "imageAlt": "건축공사장 동절기 안전 홍보 현장",
+      "imageCaption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)",
+      "thumbnailType": "portrait-card"
+    },
+    {
+      "id": "20261228-gimpo-real-estate-ad-checker",
+      "title": "김포시, 부동산 온라인 광고 누락 자가점검 도구 무료 공개",
+      "category": "news",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 168,
+      "summary": "공인중개사가 매물 광고에 필수 정보를 빠뜨렸는지 게시 전 확인할 수 있는 도구를 김포시가 제작해 공개했다.",
+      "body": [
+        "김포시는 인터넷 매물 광고의 법정 표시사항 누락을 줄이기 위한 자가점검기를 28일 공개했다. 설치나 회원가입 없이 시청 웹페이지에서 PC와 스마트폰으로 이용할 수 있다.",
+        "중개사무소 정보를 최초 한 번 입력하고, 거래 형태와 주택·상가·공장·토지 등 매물 유형을 선택한 뒤 광고 문안을 붙여넣으면 빠른 점검 결과를 제공한다. 별도로 생성되는 요청문을 ChatGPT나 Gemini에 입력해 상세 점검표와 표준 양식을 만들어 활용하는 방식도 안내한다.",
+        "시가 설명한 도구 자체의 입력 정보는 이용 기기에서 처리된다. 다만 외부 AI 서비스에 입력할 경우에는 해당 서비스의 데이터 처리 조건을 따로 고려해야 한다. 도구는 참고용으로, 공부와 광고 내용의 일치 및 최종 법령 준수는 중개사가 확인해야 한다.",
+        "이용 문의는 시 토지정보과(031-980-5276)에서 안내한다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 자가점검기 보도자료(12.28)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041274&pageIndex=1&pageUnit=10&searchCnd=all"
+        },
+        {
+          "label": "김포시 자가점검기 이용 안내",
+          "url": "https://www.gimpo.go.kr/portal/contents.do?key=12221"
+        }
+      ],
+      "tags": [
+        "공인중개사",
+        "AI",
+        "부동산 광고"
+      ],
+      "image": "assets/images/news/20261228-gimpo-real-estate-ad-checker.jpg",
+      "imageAlt": "김포시청 청사 자료사진",
+      "imageCaption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261228-gimpo-2027-administrative-changes",
+      "title": "<후속> 2027년 김포 생활제도 변경…통학버스 48대·통합돌봄 11종 확대 예정",
+      "category": "news",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 165,
+      "summary": "김포시는 28일 2027년 달라지는 시민 생활제도를 공개했다. 복합민원 전담 운영과 경제·교육·보건복지 지원의 구체적인 계획이 포함됐다.",
+      "body": [
+        "김포시는 2027년 생활제도 변경 사항을 28일 발표했다. 앞서 제시한 교통·교육·복지 시정계획에 이어 분야별 제도 변화와 운영 시기를 알렸다.",
+        "시는 3~4월부터 골드라인 배차간격 2분 10초대 운행과 운행횟수 524회 확대를 계획하고, 복합민원 상담·기관 협의를 한 번에 지원하는 민원매니저를 1월부터 확대한다. 골드라인 운행편성에 관한 기존 자료와 이번 설명은 집계 표현이 달라 확정 운행표를 추가 확인할 필요가 있다.",
+        "통학버스 지원은 15개교 48대, 무상보육 지원은 3~5세로 확대될 예정이다. 기존 일상 지원에 방문진료·재활운동·복약지도 등을 더해 의료·요양·돌봄 서비스를 총 11종으로 늘린다는 계획이다. 경로당 부식비는 연간 개소당 120만원을 지원하고 백일해·HPV 예방접종 대상도 확대한다.",
+        "김포페이 충전한도는 월 50만원으로 바뀌며, 혼인지원금 및 공공예식 지원도 추진된다. 세부 신청일과 지원조건은 사업별 공식 안내를 확인해야 한다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 2027 달라지는 행정제도(12.28)",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041272&pageIndex=1&pageUnit=10&searchCnd=all"
+        },
+        {
+          "label": "선행 기사: 교육·복지·안전 시정계획",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261223-gimpo-2027-education-welfare-safety.html"
+        }
+      ],
+      "tags": [
+        "2027년",
+        "통합돌봄",
+        "민원매니저",
+        "교육"
+      ],
+      "image": "assets/images/news/20261228-gimpo-2027-administrative-changes.jpg",
+      "imageAlt": "김포시청 앞 전경 자료사진",
+      "imageCaption": "사진=김포시 뉴스포털 12월 28일 보도자료(공공누리 제2유형, 출처표시·비상업)",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261228-party-supreme-council-48",
+      "title": "제48차 최고위원회 모두발언…사법 책임·민생법안·개인정보보호 논의",
+      "category": "party",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 195,
+      "summary": "28일 조국혁신당 제48차 최고위원회의에서 신장식·김준형·차규근·황현선·김형연이 각각 조희대 탄핵심판, 연말 법안 처리 및 개인정보 보호를 주제로 공개발언했다.",
+      "body": [
+        "조국혁신당은 28일 국회 본관 224호에서 제48차 최고위원회를 열고 다섯 발언자의 모두발언을 공개했다. 신장식 당대표는 탄핵이 헌법상 권력 견제 절차라는 입장을 밝히고, 한동훈 의원의 탄핵 취소 요구 및 조 대법원장의 비상계엄 당시 대응에 관한 해명을 비판했다. 관련 의혹은 헌법재판소에서 증거로 가려져야 한다고 했다.",
+        "김준형 원내대표는 29일 예정된 첫 변론준비기일을 앞두고 곽상언 민주당 의원의 소추 취소 요구를 비판했다. 학생들의 반대 목소리를 경청하되 국회 의결의 사유는 심판정에서 증거로 설명하고, 조 대법원장의 정년 퇴임 전에 신속한 심리가 이뤄져야 한다고 주장했다. 이날 별도 4당 공동 기자회견은 앞서 보도했다.",
+        "차규근 최고위원은 윤이상 재심 무죄를 언급하며 공소청에 상고하지 말라고 촉구했다. 이어 업무추진비 보고와 격려금 집행, 탄핵 대리인 선정, 전원합의체 심리 시간 문제 등을 들어 대법원장의 신뢰 회복 책임을 제기했다. 언급된 자료와 의혹은 차 최고위원의 발언으로, 개별 사실관계에 대한 확정 판단과 구분된다.",
+        "황현선 최고위원은 청년고용 의무 등 시한이 있는 민생법안 처리와 전북 금융중심지·전북대 추가 선정을 촉구했다. 이 발언은 이날 앞서 별도 보도한 내용이다.",
+        "김형연 최고위원은 개인정보를 맡긴 기업의 감독 책임과 유출사고 관련 증거 보존의 중요성을 강조했다. 그는 조사 착수 전에 증거를 없애는 행위에 대응하기 위해 발의한 개인정보 보호법 개정안을 소개하고, 위탁 감독기준 토론회에서 대안을 논의하겠다고 밝혔다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 제48차 최고위원회의 모두발언(12.28)",
+          "url": "https://rebuildingkoreaparty.kr/news/press-release/10216"
+        },
+        {
+          "label": "공식 모두발언 카드",
+          "url": "https://rebuildingkoreaparty.kr/media/webzine/detail/10221"
+        },
+        {
+          "label": "당 공식 차규근 관련 릴스",
+          "url": "https://www.facebook.com/reel/1164221003152195/"
+        },
+        {
+          "label": "선행 기사: 개혁진보 4당 기자회견",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261228-kim-junhyung-four-parties-filibuster.html"
+        },
+        {
+          "label": "선행 기사: 황현선 최고위원 발언",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261228-hwang-supreme-council-livelihood-bills.html"
+        }
+      ],
+      "tags": [
+        "신장식",
+        "김준형",
+        "차규근",
+        "황현선",
+        "김형연",
+        "최고위원회"
+      ],
+      "image": "assets/images/news/20261228-party-supreme-council-48.jpg",
+      "imageAlt": "제48차 최고위원회 신장식·김준형·차규근·황현선·김형연 모두발언 공식 카드",
+      "imageCaption": "자료=조국혁신당 공식 웹자보",
+      "thumbnailType": "portrait-card",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/news/20261228-party-supreme-council-48-2.jpg",
+          "alt": "신장식 최고위원회 발언 카드 — 한동훈 의원 발언 비판",
+          "caption": "자료=조국혁신당 공식 웹자보"
+        },
+        {
+          "after": 2,
+          "image": "assets/images/news/20261228-party-supreme-council-48-3.jpg",
+          "alt": "신장식 최고위원회 발언 카드 — 대법원장 헌법적 책임",
+          "caption": "자료=조국혁신당 공식 웹자보"
+        }
+      ]
+    },
+    {
+      "id": "20261228-kim-hyeongyeon-privacy-outsourcing-forum",
+      "title": "김형연, 개인정보 위탁 감독 토론회…수탁업체 위험에 따른 책임 차등 논의",
+      "category": "party",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 185,
+      "summary": "김형연 의원이 28일 국회에서 개인정보 위탁 감독 기준 마련 토론회를 열고 실효성 있는 점검과 책임체계 개선안을 논의했다.",
+      "body": [
+        "김형연 조국혁신당 의원은 이날 국회의원회관에서 개인정보 위탁업무의 감독 기준을 마련하기 위한 토론회를 개최했다. 의원실에 따르면 올해 11월까지 개인정보보호위원회에 접수된 유출 신고는 1,508건으로 지난해 전체 447건의 약 3.4배에 달했다.",
+        "김 의원은 공급망과 협력사에서 발생하는 침해 위험을 지적하며 법상 감독 의무의 구체적인 범위와 점검 주기, 증빙 기준을 정해야 한다고 밝혔다. 최경진 가천대 교수는 수탁 형태와 데이터 집중 정도에 따라 책임을 달리하고, 서류 확인에 그치지 않는 실제 점검을 제안했다.",
+        "토론에서는 상시 보안 검증, 전문 수탁자에 대한 직접 감독, 피해자 구제와 위탁자의 소비자 보호 책임 유지 등이 거론됐다. 개인정보보호위원회 및 금융위원회 관계자도 위험에 따른 의무 설계와 실무 지침 정비의 필요성을 언급했다.",
+        "김 의원은 당일 최고위에서도 사고 은폐가 기업에 유리하게 작용하지 않도록 접속기록 등 증거를 보존하게 하는 개정안을 소개했다. 토론회 논의 내용은 향후 입법에 반영하겠다는 계획이며 법안 확정과는 구분된다."
+      ],
+      "sources": [
+        {
+          "label": "김형연 의원실 토론회 개최 결과(12.28)",
+          "url": "https://rebuildingkoreaparty.kr/news/press-release/10226"
+        },
+        {
+          "label": "제48차 최고위원회의 김형연 발언",
+          "url": "https://rebuildingkoreaparty.kr/news/press-release/10216"
+        }
+      ],
+      "tags": [
+        "김형연",
+        "개인정보보호",
+        "위탁",
+        "토론회"
+      ],
+      "image": "assets/images/news/20261228-kim-hyeongyeon-privacy-outsourcing-forum.jpg",
+      "imageAlt": "김형연 의원이 개인정보 위탁 감독 토론회에서 발언",
+      "imageCaption": "사진=김형연 의원실 보도자료 첨부",
+      "thumbnailType": "photo",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/news/20261228-kim-hyeongyeon-privacy-outsourcing-forum-2.jpg",
+          "alt": "위탁 개인정보 감독 기준 마련 토론회 참석자 기념촬영",
+          "caption": "사진=김형연 의원실 보도자료 첨부"
+        }
+      ]
+    },
+    {
+      "id": "20261228-kim-jaewon-football-forum-result",
+      "title": "<후속> 김재원 등 4당 축구개혁 토론회…선거인단 확대·감독 선임 기준 공개 제안",
+      "category": "party",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 178,
+      "summary": "김재원 의원이 여야 4당 의원과 개최한 축구협회 개혁 토론회에서 선거제도 개선과 감독 선임의 투명성, 유소년 선수 인권 보호 방안이 논의됐다.",
+      "body": [
+        "김재원 조국혁신당 의원은 28일 조계원·김용태·천하람 의원과 국회의원회관에서 대한축구협회 개혁 국민토론회를 공동 개최했다. 앞서 18일 예정된 회장 선거가 무산되고 공동 태스크포스(TF)가 제도 개편을 논의하는 상황에서 마련된 자리다.",
+        "김유겸 서울대 교수는 192명의 선거인단을 2,000명으로 확대하고 지역별 현장투표를 실시하는 방안을 제안했다. 박주호 전 국가대표 등 토론자들은 감독 선임 과정의 투명성, 선수·지도자·심판·팬의 참여 확대, 유소년 인권 보호를 논의했다.",
+        "김 의원은 축구협회의 자율성을 존중하면서 소수에 집중된 권한을 분산하고 실질적인 감시·견제 체계를 마련해야 한다고 밝혔다. 토론회 제안은 축구협회 개혁 공동 TF와 국회 문화체육관광위원회에 전달될 예정이다."
+      ],
+      "sources": [
+        {
+          "label": "김재원 의원 페이스북 12.28",
+          "url": "https://www.facebook.com/kimjaewon553/posts/pfbid0Bmp6wn4Qy9xnHMpe5PTStMgYRLWdYj1TCbxiYaF15KiyERjj61h2mvDVFQfnqP5nl"
+        },
+        {
+          "label": "뉴스핌 토론회 결과(12.28)",
+          "url": "https://web3.newspim.com/news/view/20261228001023"
+        },
+        {
+          "label": "선행 기사: 토론회 개최 예고",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261226-kim-jaewon-football-reform-forum.html"
+        }
+      ],
+      "tags": [
+        "김재원",
+        "축구협회",
+        "토론회"
+      ],
+      "image": "assets/images/news/20261228-kim-jaewon-football-forum-result.jpg",
+      "imageAlt": "김재원·조계원·김용태·천하람 공동주최 대한축구협회 개혁 토론회 참석자 단체사진",
+      "imageCaption": "사진=김재원 의원 페이스북 원글 첨부",
+      "thumbnailType": "photo",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/news/20261228-kim-jaewon-football-forum-result-2.jpg",
+          "alt": "토론회에서 발언하는 김재원 의원",
+          "caption": "사진=김재원 의원 페이스북 원글 첨부"
+        },
+        {
+          "after": 2,
+          "image": "assets/images/news/20261228-kim-jaewon-football-forum-result-3.jpg",
+          "alt": "축구협회 개혁 국민토론회 종합토론 모습",
+          "caption": "사진=김재원 의원 페이스북 원글 첨부"
+        }
+      ]
+    },
+    {
+      "id": "20261228-park-byeongeon-recusal",
+      "title": "박병언, 조희대 측 재판관 자진 회피 요구에 “공정한 심리 임해야”",
+      "category": "party",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 145,
+      "summary": "박병언 조국혁신당 선임대변인은 28일 대법원장 탄핵심판 대리인단의 재판관 자진 회피 요구와 증거조사 반대 의견을 비판했다.",
+      "body": [
+        "박병언 조국혁신당 선임대변인은 28일 논평에서 조희대 대법원장 측이 김상환 헌법재판소장과 오영준 재판관의 자진 회피를 요구하고 정식 기피 신청은 보류했다고 밝혔다.",
+        "박 대변인은 이러한 요구가 탄핵심판 절차를 지연시키는 것이라 주장했다. 사건 기록 송부 제한에 관한 헌법재판소법 조항이 모든 증인신문과 독자적인 사실 확인까지 막는 규정은 아니라고 설명하며 공정한 심리에 임할 것을 촉구했다. 이는 당의 법리적 입장이며 증거 채택과 재판관의 회피·기피 여부는 헌법재판소의 판단 사항이다."
+      ],
+      "sources": [
+        {
+          "label": "박병언 선임대변인 공식 논평(12.28)",
+          "url": "https://rebuildingkoreaparty.kr/news/commentary-briefing/10228"
+        },
+        {
+          "label": "조국혁신당 페이스북 원글",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid0XQyzyohYnwoNKxetubtDoMbPkdS7r3u6VfYkSXKH4S4a4oNrCyWKQ42Ar95EhJzel"
+        }
+      ],
+      "tags": [
+        "박병언",
+        "탄핵심판",
+        "헌법재판소"
+      ],
+      "image": "assets/images/news/20261228-park-byeongeon-recusal.jpg",
+      "imageAlt": "박병언 선임대변인 자료사진",
+      "imageCaption": "자료사진=박병언 페이스북(김포매거진 기존 보도에서 확인된 인물사진)",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261228-park-byeongeon-cuba-statement",
+      "title": "박병언, 미국의 쿠바 군사행동 비판…“주권국 군사 개입 멈춰야”",
+      "category": "party",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 135,
+      "summary": "박병언 조국혁신당 선임대변인이 28일 미국 대통령의 쿠바 공격 발표에 대해 타국 주권과 국제질서를 위협한다고 비판했다.",
+      "body": [
+        "도널드 트럼프 미국 대통령은 28일 쿠바 군사시설을 공격했다고 발표했다. 로이터는 당시 미국 발표에 대한 쿠바 정부의 즉각적인 공식 반응은 확인되지 않았다고 보도했다.",
+        "이에 박병언 조국혁신당 선임대변인은 같은 날 논평에서 미국의 군사행동이 국제법과 국가 주권을 무시하는 행위라고 비판하며 군사 개입을 중단해야 한다고 주장했다. 강대국의 자의적 무력 사용이 국제사회의 불안을 확대할 수 있다는 우려도 제기했다."
+      ],
+      "sources": [
+        {
+          "label": "박병언 선임대변인 공식 논평(12.28)",
+          "url": "https://rebuildingkoreaparty.kr/news/commentary-briefing/10227"
+        },
+        {
+          "label": "Reuters 12.28 보도",
+          "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
+        }
+      ],
+      "tags": [
+        "박병언",
+        "쿠바",
+        "국제정세"
+      ],
+      "image": "assets/images/news/20261228-park-byeongeon-cuba-statement.jpg",
+      "imageAlt": "박병언 선임대변인 자료사진",
+      "imageCaption": "자료사진=박병언 페이스북(김포매거진 기존 보도에서 확인된 인물사진)",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261228-party-honam-dec29-schedule",
+      "title": "호남민심대장정 29일 일정…무안공항 기억식·산단 중대재해·수산업 간담회",
+      "category": "party",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 155,
+      "summary": "조국혁신당이 29일 호남민심대장정에서 여객기 참사 추모 행사에 참석하고 산업재해와 수산업 현안을 청취할 예정이라고 공개했다.",
+      "body": [
+        "조국혁신당은 28일 페이스북과 공식 웹자보를 통해 29일 호남민심대장정 일정을 공개했다. 오전 9시 3분 무안공항 2층 특설무대에서 열리는 12·29 제주항공 여객기 참사 2주기 기억식에 참석할 예정이다.",
+        "오후 1시 무안군 삼향읍에서 민생기병대 제39부 영암 대불산단 중대재해 현안 간담회를, 오후 3시 30분 목포 신안비치호텔에서 제40부 수산업 발전 현장 정책간담회를 진행할 계획이다. 당은 현장 사정에 따라 세부 일정이 변경될 수 있다고 안내했다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 공식 페이스북 12.29 일정",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid0foWoNh3WgKrDUVjUBJ2184CvgYfZ9imucbmvPwaapoBFJV7mZ4dVQ3b2hGLQuqjyl"
+        },
+        {
+          "label": "민생기병대 제39·40부 공식 웹자보",
+          "url": "https://rebuildingkoreaparty.kr/media/webzine/detail/10232"
+        }
+      ],
+      "tags": [
+        "호남민심대장정",
+        "민생기병대",
+        "중대재해",
+        "수산업"
+      ],
+      "image": "assets/images/news/20261228-party-honam-dec29-schedule.jpg",
+      "imageAlt": "12월 29일 호남민심대장정 일정",
+      "imageCaption": "자료=조국혁신당 페이스북 원글 첨부",
+      "thumbnailType": "portrait-card",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/news/20261228-party-honam-dec29-schedule-2.jpg",
+          "alt": "민생기병대 제39·40부 전국 순회 지도",
+          "caption": "자료=조국혁신당 공식 웹자보"
+        }
+      ]
+    },
+    {
+      "id": "20261228-party-gwangju-senior-policy-requests",
+      "title": "<후속> 빛고을노인건강타운 간담회, 어르신 일자리 12개월·봉사활동 실비 건의",
+      "category": "party",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 152,
+      "summary": "조국혁신당은 28일 24일 빛고을노인건강타운 방문 때 나온 어르신의 구체적인 정책 요구를 공개했다.",
+      "body": [
+        "조국혁신당 민생기병대는 24일 광주 빛고을노인건강타운을 방문한 후 28일 공개 카드에서 어르신들의 건의 내용을 소개했다.",
+        "현장에서는 기존 10개월 노인 일자리 사업 기간을 12개월로 늘리고, 봉사자의 활동 실비 예산을 확보해 달라는 요구가 나왔다. 파크골프장 건립 및 체육진흥기금 지원도 요청했다. 당은 이들 요구를 챙기겠다고 밝혔다. 아직 사업 변경이나 추가 예산이 확정됐다는 뜻은 아니다.",
+        "앞선 24일 현장 방문 보도에 이어 이날 카드에서 구체적 현장 요구사항이 공개된 것이다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 공식 페이스북 민생기병대 37부(12.28)",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid02b72wop5exyff5EDAbsFs1jCSAizGt4GLUzKY1GHw5jpMjRyzD22VYPAxPaxN6kf4l"
+        },
+        {
+          "label": "선행 기사: 12.24 현장 방문",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261224-shin-honam-dec24-field.html"
+        }
+      ],
+      "tags": [
+        "빛고을노인건강타운",
+        "노인 일자리",
+        "민생기병대"
+      ],
+      "image": "assets/images/news/20261228-party-gwangju-senior-policy-requests.jpg",
+      "imageAlt": "빛고을노인건강타운 방문과 어르신 정책 요구 카드",
+      "imageCaption": "자료=조국혁신당 페이스북 원글 첨부",
+      "thumbnailType": "portrait-card"
+    },
+    {
+      "id": "20261228-gimpo-ppp-protest-dec27",
+      "title": "국민의힘 김포갑 당협, 27일 북변동에서 풍무역까지 탄핵 반대 집회·행진",
+      "category": "administration",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 130,
+      "summary": "국민의힘 김포갑 당협과 소속 시의원들이 27일 김포5일장과 풍무역 일대에서 조희대 대법원장 탄핵에 반대하는 집회와 도보 행진을 진행했다.",
+      "body": [
+        "김포신문 보도에 따르면 국민의힘 김포시갑 당원협의회는 27일 북변동 김포5일장에서 집회를 연 뒤 사우동 김포대로를 따라 풍무역까지 행진했다. 박진호 당협위원장과 박재영·반주영·황성석 시의원 등이 참석했다.",
+        "참가자들은 조희대 대법원장 탄핵에 반대하고 삼권분립 수호를 요구했다. 박 위원장은 대학생들의 탄핵 반대 움직임을 지지하며 집회 참가자들에게 동참을 요청했다. 집회 주최 측의 정치적 주장과 헌법재판소의 탄핵심판 결과는 구분된다."
+      ],
+      "sources": [
+        {
+          "label": "김포신문 12.27 현장 취재",
+          "url": "https://www.igimpo.com/news/articleView.html?idxno=95496"
+        }
+      ],
+      "tags": [
+        "김포시갑",
+        "국민의힘",
+        "김포시의회",
+        "집회"
+      ],
+      "image": "assets/images/infographics/20261228-gimpo-ppp-protest-dec27.svg",
+      "imageAlt": "김포5일장부터 풍무역까지 집회 이동 경로 개념도",
+      "imageCaption": "제작=김포매거진 | 김포신문 12.27 현장 보도 기준",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261228-kim-junhyung-four-parties-filibuster",
       "title": "김준형, 개혁진보 4당 기자회견…“민생법안 먼저 처리해야”",
       "category": "party",
@@ -15474,5 +16154,5 @@
       "updated": "2026-12-10"
     }
   ],
-  "updated": "2026-12-28T07:01:18.487Z"
+  "updated": "2026-12-28T09:13:41.460Z"
 }
