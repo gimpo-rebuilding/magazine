@@ -15,6 +15,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
+from article_video import validate_videos
 from typing import Any, Callable
 
 KST = timezone(timedelta(hours=9))
@@ -63,7 +64,7 @@ SOURCE_ALLOWED_KEYS = {"label", "url"}
 ARTICLE_DATA_ALLOWED_KEYS = {
     "id", "title", "category", "date", "updated", "type", "priority", "summary",
     "body", "sources", "tags", "image", "imageAlt", "imageCaption",
-    "thumbnailType", "imagePlacement", "headings", "figures",
+    "thumbnailType", "imagePlacement", "headings", "figures", "videos",
 }
 PRIORITY_MIN, PRIORITY_MAX = 1, 200
 MAX_TITLE_LEN = 150
@@ -393,6 +394,11 @@ def validate_package(pkg: Any, expected_slot: str) -> None:
             raise ValidationError("INVALID_HEADINGS", f"headings는 객체여야 함: {art_id}")
         if "figures" in data and not isinstance(data["figures"], list):
             raise ValidationError("INVALID_FIGURES", f"figures는 배열이어야 함: {art_id}")
+
+        try:
+            validate_videos(data)
+        except ValueError as exc:
+            raise ValidationError("INVALID_VIDEO", f"{art_id}: {exc}") from exc
 
         assets = item.get("inline_assets", [])
         if not isinstance(assets, list) or len(assets) > MAX_INLINE_ASSETS:

@@ -5,6 +5,7 @@ No research notes or fixed paragraph indices are injected into the feature.
 """
 import html
 import re
+from article_video import segments, video_html
 
 ID = '20261227-gimpo-transport-series-06'
 STYLE = """<style id="gm-series06-style">
@@ -80,6 +81,8 @@ def render(a, base, e, linkify):
     for f in a.get('figures',[]):figures.setdefault(f['after'],[]).append(f)
     def para(s,cls=''):
         return f'<p{(" class="+chr(34)+cls+chr(34)) if cls else ""}>{linkify(e(s))}</p>'
+    def media_para(i,cls=''):
+        return ''.join(video_html(part,base) if isinstance(part,dict) else para(part,cls) for part in segments(b[i],[v for v in a.get('videos',[]) if v.get('after')==i]))
     def figure(src,alt,caption,hero=False):
         u=base+src if src.startswith('assets/') else src
         return f'<figure class="{"s6-hero" if hero else "feature-figure"}"><a href="{e(u)}" target="_blank" rel="noopener" aria-label="이미지 크게 보기"><img src="{e(u)}" alt="{e(alt)}" width="1600" height="900" {"" if hero else "loading=lazy"}></a><figcaption>{e(caption)} <a class="s6-zoom" href="{e(u)}" target="_blank" rel="noopener">크게 보기 ↗</a></figcaption></figure>'
@@ -91,13 +94,13 @@ def render(a, base, e, linkify):
             out+='<tr role="row">'+''.join(f'<td role="cell"><span class="s6-label" aria-hidden="true">{e(t["head"][j])}</span><span class="s6-cell">{e(c)}</span></td>' for j,c in enumerate(r))+'</tr>'
         return out+'</tbody></table></div>'
     out='<div class="s6">'
-    if b and 0 not in headings:out+=para(b[0],'s6-deck')
+    if b and 0 not in headings:out+=media_para(0,'s6-deck')
     if a.get('image'):out+=figure(a['image'],a['imageAlt'],a['imageCaption'],True)
     mainheads=[(i,h) for i,h in headings.items() if re.match(r'^\d+\.',h)]
     intent_start=next((i for i,h in headings.items() if h=='기획의도'),None)
     if intent_start is not None:
         intent_end=next((i for i in sorted(headings) if i>intent_start),len(b))
-        out+='<aside class="s6-intent"><h2>기획의도</h2>'+''.join(para(p) for p in b[intent_start:intent_end])+'</aside>'
+        out+='<aside class="s6-intent"><h2>기획의도</h2>'+''.join(media_para(i) for i in range(intent_start,intent_end))+'</aside>'
     else:intent_end=1 if b and 0 not in headings else 0
     out+='<nav class="s6-toc" aria-label="이 기사의 목차"><strong>이 기사의 목차</strong><ol>'+''.join(f'<li><a href="#s6-{i}">{e(h.split(". ",1)[-1])}</a></li>' for i,h in mainheads)+'</ol></nav>'
     opened=False
@@ -107,7 +110,7 @@ def render(a, base, e, linkify):
             if opened:out+='</section>'
             out+=f'<section id="s6-{i}" aria-labelledby="s6-h-{i}"><h2 class="feature-heading" id="s6-h-{i}">{e(headings[i])}</h2>'
             opened=True
-        if p:out+=para(p)
+        if p:out+=media_para(i)
         for t in tables.get(i,[]):out+=table(t)
         for f in figures.get(i,[]):out+=figure(f['image'],f['alt'],f['caption'])
     if opened:out+='</section>'
