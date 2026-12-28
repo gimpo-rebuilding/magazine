@@ -21,7 +21,7 @@ function normalize(v){
 function segments(p,vs){const chars=Array.from(p),out=[];let pos=0;const ordered=vs.map((v,i)=>({v,i,at:Number.isInteger(v.offset)?v.offset:chars.length})).filter(x=>x.at>=0&&x.at<=chars.length).sort((a,b)=>a.at-b.at||a.i-b.i);for(const x of ordered){if(x.at>pos)out.push(chars.slice(pos,x.at).join(''));out.push(x.v);pos=x.at}if(pos<chars.length)out.push(chars.slice(pos).join(''));return out}
 function player(raw){
  let v;try{v=normalize(raw)}catch{return null}
- const fig=document.createElement('figure');fig.style.cssText='margin:18px auto;max-width:100%;text-align:center';let el,original;
+ const fig=document.createElement('figure');fig.className='article-video';fig.dataset.ratio=v.ratio;fig.style.cssText='margin:18px auto;max-width:100%;text-align:center';let el,original;
  el=document.createElement('iframe');el.loading='lazy';el.title=v.provider==='youtube'?'YouTube 영상':'Facebook 영상';el.allowFullscreen=true;el.allow='encrypted-media; picture-in-picture; fullscreen';el.referrerPolicy='strict-origin-when-cross-origin';el.style.cssText='display:block;width:100%;aspect-ratio:'+v.ratio.replace(':',' / ')+';border:0;margin:auto;'+(v.ratio==='9:16'?'max-width:360px;':'');if(v.provider==='youtube'){el.src='https://www.youtube-nocookie.com/embed/'+v.youtubeId;original='https://www.youtube.com/'+(v.ratio==='9:16'?'shorts/'+v.youtubeId:'watch?v='+v.youtubeId)}else{el.src='https://www.facebook.com/plugins/video.php?show_text=false&href='+encodeURIComponent(v.url);original=v.url}
  fig.append(el);const a=document.createElement('a');a.href=original;a.target='_blank';a.rel='noopener noreferrer';a.textContent='원본 영상 보기';a.style.cssText='display:block;font-size:.85rem;margin-top:6px';fig.append(a);return fig;
 }
