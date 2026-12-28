@@ -1,6 +1,66 @@
 {
   "articles": [
     {
+      "id": "20261228-kim-junhyung-four-parties-filibuster",
+      "title": "김준형, 개혁진보 4당 기자회견…“민생법안 먼저 처리해야”",
+      "category": "party",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 150,
+      "summary": "김준형 조국혁신당 원내대표가 28일 개혁진보 4당 원내대표 공동 기자회견을 열고 연말 일몰 민생법안의 우선 처리를 요구했다고 밝혔다.",
+      "body": [
+        "김준형 조국혁신당 원내대표는 28일 페이스북에서 개혁진보 4당 원내대표가 이날 국회 소통관에서 공동 기자회견을 열었다고 밝혔다. 국민의힘의 필리버스터(무제한 토론) 방침과 민주당의 청해부대 파견 연장 수정 동의안 처리 추진을 함께 지적하며 연내 민생법안 처리를 우선할 것을 요구했다.",
+        "김 원내대표는 필리버스터가 소수 정당을 보호하는 중요한 민주주의 제도라고 전제하면서도, 조희대 대법원장 탄핵을 둘러싼 이견은 헌법재판소에서 다투고 국회는 민생법안을 처리해야 한다고 주장했다.",
+        "또 양당이 필리버스터 중단과 민생법안 처리를 협의하지 않고 청해부대 파견 연장 수정 동의안 처리에만 뜻을 모은다면 개혁진보 4당은 더 이상 토론 종결 표결에 협조하지 않겠다는 입장을 밝혔다. 이번 보도는 김 원내대표가 공개한 기자회견 관련 발언에 근거하며, 이후 본회의 처리 결과는 아직 확인되지 않았다."
+      ],
+      "sources": [
+        {
+          "label": "김준형 의원 페이스북 공개 게시물 (12.28)",
+          "url": "https://www.facebook.com/joonforpeace/posts/pfbid0PaznfKGRZXAiWHaU394LCwkPnVXwHgxrB11bhAwbtb6e2LbxPJrmsg943yAs719Cl"
+        }
+      ],
+      "tags": [
+        "김준형",
+        "개혁진보 4당",
+        "민생법안",
+        "필리버스터"
+      ],
+      "image": "assets/images/news/20261228-kim-junhyung-four-parties-filibuster.jpg",
+      "imageAlt": "12월 28일 개혁진보 4당 원내대표 국회 소통관 기자회견 카드",
+      "imageCaption": "사진=김준형 의원 페이스북 원글 첨부 이미지",
+      "thumbnailType": "portrait-card"
+    },
+    {
+      "id": "20261228-lim-hearing-constitutional-duty",
+      "title": "임명희, 조희대 대법원장 측 각하 요구에 “증인신문·집중심리에 임해야”",
+      "category": "party",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 150,
+      "summary": "임명희 조국혁신당 대변인이 28일 조희대 대법원장 탄핵심판과 관련해 증인신문과 집중심리를 통한 사실관계 확인을 촉구했다.",
+      "body": [
+        "임명희 조국혁신당 대변인은 28일 공식 페이스북 논평에서 조희대 대법원장 탄핵심판 대리인단이 본안 변론 없는 각하와 집중심리 반대를 주장했다며 이를 비판했다.",
+        "임 대변인은 국회가 묻는 것은 특정 판결에 대한 불복이 아니라 대법원장의 헌법 수호 의지와 직무 수행의 정당성이라고 주장했다. 특히 12·3 비상계엄 당시 사법권 수호 조치에 대해 근거 규정이 없다는 취지의 주장을 문제 삼으며, 사법부 수장의 헌법적 책무를 강조했다.",
+        "그는 증인신문과 집중심리를 통해 국민적 의혹에 관한 사실관계를 밝힐 것을 요구했다. 해당 내용은 당 대변인의 논평으로, 탄핵소추 사유의 인정 여부와 최종 판단은 헌법재판소의 심판에 달려 있다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 공식 페이스북 임명희 대변인 논평 (12.28)",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid027YXSG8PLahBBX4dcCGJhR8MDNgnYTfbvygLVY6bJb6mUrGLiNmUJxarzh2QJrscJl"
+        }
+      ],
+      "tags": [
+        "임명희",
+        "조국혁신당",
+        "탄핵심판",
+        "헌법재판소"
+      ],
+      "image": "assets/images/20261210-lim-myeonghui-facebook.webp",
+      "imageAlt": "임명희 조국혁신당 대변인 자료사진",
+      "imageCaption": "자료사진=임명희 대변인 페이스북",
+      "thumbnailType": "portrait-card"
+    },
+    {
       "id": "20261228-hwang-supreme-council-livelihood-bills",
       "title": "황현선 “정쟁은 내일 다시 할 수 있지만, 멈춘 민생에는 내일이 없다”",
       "category": "party",
@@ -15414,5 +15474,5 @@
       "updated": "2026-12-10"
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-28T07:01:18.487Z"
 }
