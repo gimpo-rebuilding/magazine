@@ -1,0 +1,20 @@
+{
+  "slot": "2026-12-28T08",
+  "status": "success",
+  "package_sha256": "1c67e8038a404bcb73fb9cef8c8377f1e212a4d56418df3db13c580a4acede84",
+  "commit_sha": "aaf44265cb8a872c3c0c6da26f174a0620d53bd9",
+  "published_ids": [
+    "20261228-cho-impeachment-student-respect",
+    "20261227-cho-pyeongtaek-yearend-banners",
+    "20261227-cho-park-baekji-capital-plan",
+    "20261228-shin-jangheung-children-mourning",
+    "20261227-shin-hwang-jeong-sejong-kimgilmo",
+    "20261227-shin-online-membership",
+    "20261227-cha-gwaksangeon-restraint",
+    "20261227-cha-impeachment-team-briefing",
+    "20261227-cha-constitutional-experts-forum"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-28T09:40:22+09:00"
+}
