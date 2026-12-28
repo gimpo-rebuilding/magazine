@@ -14,6 +14,8 @@ assert.deepEqual(V.segments(p.body[0],p.videos),['가😀',p.videos[0],'나다']
 assert.equal(V.parseBody(mark+'\n\n본문',m).videos[0].offset,0);
 assert.equal(V.parseBody('본문\n\n'+mark,m).videos[0].offset,2);
 assert.throws(()=>V.parseBody(mark+mark+'본문',m));
-const u={provider:'upload',size:V.MAX};assert.throws(()=>V.limits([u,u]));assert.throws(()=>V.limits([{...u,size:V.MAX+1}]));
+const u={provider:'upload',path:'assets/videos/test.mp4',size:8};
+assert.throws(()=>V.normalize(u));assert.throws(()=>V.parseBody('본문'+mark,new Map([[k,u]])));assert.throws(()=>V.normalize({...yt,path:u.path}));
+assert.throws(()=>V.external('https://example.com/video.mp4'));
 const old=[{after:0,youtubeId:'jBaqQ4atS7Q'}],map=new Map();p=V.parseBody(V.encodeBody(['본문'],old,map),map);assert.equal(p.videos[0].offset,2);assert.equal(p.videos[0].ratio,'9:16');
 console.log('Article video tests passed');

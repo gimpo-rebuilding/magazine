@@ -1,6 +1,5 @@
-import unittest, tempfile
-from pathlib import Path
-from article_video import validate_videos, segments, video_html, MAX
+import unittest
+from article_video import validate_videos, segments, video_html
 class VideoTests(unittest.TestCase):
     def article(self,v): return {'body':['가😀나다','둘째'], 'videos':v}
     def test_legacy(self):
@@ -18,15 +17,11 @@ class VideoTests(unittest.TestCase):
         self.assertIn('facebook.com/plugins/video.php',video_html(v,'https://test/'))
         for u in ['https://facebook.com.evil/reel/12345','javascript:alert(1)','https://www.facebook.com@evil.test/reel/12345']:
             with self.assertRaises(ValueError):validate_videos(self.article([{**v,'url':u}]))
-    def test_upload(self):
+    def test_upload_rejected(self):
         v={'after':0,'provider':'upload','path':'assets/videos/test.mp4','size':8,'ratio':'16:9'}
-        with tempfile.TemporaryDirectory() as d:
-            p=Path(d)/v['path'];p.parent.mkdir(parents=True);p.write_bytes(b'\x00\x00\x00\x08ftyp')
-            validate_videos(self.article([v]),Path(d))
-            self.assertIn('<video controls',video_html(v,'https://test/'))
-            for bad in [{**v,'size':MAX+1},{**v,'path':'../test.mp4'},{**v,'size':7}]:
-                with self.assertRaises(ValueError):validate_videos(self.article([bad]),Path(d))
-        with self.assertRaises(ValueError):validate_videos(self.article([{**v,'size':MAX},{**v,'size':MAX}]))
+        with self.assertRaises(ValueError):validate_videos(self.article([v]))
+        self.assertEqual(video_html(v,'https://test/'),'')
+        with self.assertRaises(ValueError):validate_videos(self.article([{'provider':'youtube','after':0,'youtubeId':'jBaqQ4atS7Q','path':v['path']}]))
     def test_invalid_cursor(self):
         with self.assertRaises(ValueError):validate_videos(self.article([{'after':0,'offset':20,'youtubeId':'jBaqQ4atS7Q'}]))
 if __name__=='__main__':unittest.main()

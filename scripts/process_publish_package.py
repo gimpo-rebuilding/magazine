@@ -397,8 +397,6 @@ def validate_package(pkg: Any, expected_slot: str) -> None:
 
         try:
             validate_videos(data)
-            if any(v.get("provider")=="upload" for v in data.get("videos",[])):
-                raise ValueError("MP4 direct upload is administrator-only")
         except ValueError as exc:
             raise ValidationError("INVALID_VIDEO", f"{art_id}: {exc}") from exc
 
