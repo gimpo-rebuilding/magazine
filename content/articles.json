@@ -1,6 +1,54 @@
 {
   "articles": [
     {
+      "id": "20261228-jeong-jeju-governor-public-agency",
+      "title": "<후속> 정춘생, 위성곤 제주지사와 공공기관 이전 대응 논의…“실질적 지원 방안 마련해야”",
+      "category": "party",
+      "date": "2026-12-28",
+      "type": "뉴스",
+      "priority": 181,
+      "summary": "정춘생 조국혁신당 의원이 위성곤 제주도지사를 만나 제2차 공공기관 지방이전 계획에 따른 제주 지역의 후속 대응을 논의했다.",
+      "body": [
+        "정춘생 조국혁신당 의원은 28일 위성곤 제주특별자치도지사를 만나 공공기관 지방이전 문제와 향후 대응 방안을 논의했다고 이날 페이스북을 통해 밝혔다. 정 의원은 국무총리실 산하 제주 발전 관계부처 태스크포스(TF)에서 제주에 대한 실질적인 지원 방안을 마련해야 한다고 강조했다.",
+        "정부가 23일 발표한 제2차 공공기관 지방이전 계획에 따르면 이전 대상 174개 기관 가운데 제주에 배정된 기관은 한국문화관광연구원 한 곳이다. 정 의원은 앞서 24일 제주도의회 도민카페에서 기자회견을 열고 제주 지역의 배정 결과를 비판하며 여야의 공동 대응을 제안했다. 이날 면담은 그에 이은 후속 활동이다.",
+        "위 지사도 이날 제주 지역 국회의원들과 한성숙 국무총리를 만나 국가기관의 제주 신설·집적화, 관광도시 육성 등 후속 대책을 건의했다. 국무조정실 산하 관계부처 TF의 첫 회의는 30일 예정돼 있다고 뉴스1이 보도했다. 이러한 건의가 정부의 확정된 추가 이전 계획이나 예산 약속을 의미하는 것은 아니다.",
+        "정 의원은 제주 출신 국회의원으로서 실질적인 지원책이 마련될 때까지 제주도와 긴밀히 협력하겠다고 밝혔다. 추가 기관 이전 규모와 구체적인 지원 사업은 향후 정부의 논의 및 발표를 지켜봐야 한다."
+      ],
+      "sources": [
+        {
+          "label": "정춘생 의원 페이스북 원문(12월 28일 17시 22분)",
+          "url": "https://www.facebook.com/jeongchunsaeng/posts/pfbid02C2LWpkBNrHfZWsvd9YK9YQSSYG7kbVixz96L83Ktm3uDNf9cDEQnGkYkcnzCpHvql"
+        },
+        {
+          "label": "뉴스1, 위성곤 제주지사 정부·여당 후속 대책 요구(12월 28일)",
+          "url": "https://www.news1.kr/local/jeju/6400598"
+        },
+        {
+          "label": "선행 기사: 정춘생 의원 12월 24일 제주 기자회견",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261224-jeong-jeju-public-agency.html"
+        }
+      ],
+      "tags": [
+        "정춘생",
+        "위성곤",
+        "제주도",
+        "공공기관 지방이전",
+        "지역균형발전"
+      ],
+      "image": "assets/images/news/20261228-jeong-jeju-governor-public-agency.jpg",
+      "imageAlt": "정춘생 의원이 위성곤 제주특별자치도지사와 면담하는 모습",
+      "imageCaption": "사진=정춘생 의원 페이스북(12월 28일 원글 첨부)",
+      "thumbnailType": "photo",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/news/20261228-jeong-jeju-governor-public-agency-2.jpg",
+          "alt": "위성곤 제주도지사와 정춘생 의원이 공공기관 지방이전 대응 방안을 논의하는 모습",
+          "caption": "사진=정춘생 의원 페이스북(12월 28일 원글 첨부)"
+        }
+      ]
+    },
+    {
       "id": "20261228-gimpo-party-government-budget",
       "title": "김포시 당정협의회, 37개 사업 국·도비 436억 추가 확보 추진",
       "category": "administration",
@@ -16154,5 +16202,5 @@
       "updated": "2026-12-10"
     }
   ],
-  "updated": "2026-12-28T09:13:41.460Z"
+  "updated": "2026-12-28"
 }
