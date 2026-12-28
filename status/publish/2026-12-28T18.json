@@ -1,0 +1,12 @@
+{
+  "slot": "2026-12-28T18",
+  "status": "success",
+  "package_sha256": "0c4ef384595d1f079f2c05666b8c51da20f9f87cf38f4ef496948d7faad7c493",
+  "commit_sha": "ad349802dc7968171588c88963f0acfc2774e5fa",
+  "published_ids": [
+    "20261228-hwang-supreme-council-livelihood-bills"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-28T10:25:55+09:00"
+}
