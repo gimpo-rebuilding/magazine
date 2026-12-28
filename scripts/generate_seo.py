@@ -1,4 +1,5 @@
 from pathlib import Path
+from article_video import segments, video_html, validate_videos
 import json, html, re
 from series06_layout import ID as SERIES06_ID, STYLE as SERIES06_STYLE, render as render_series06
 from datetime import datetime, timezone, timedelta
@@ -43,6 +44,7 @@ series03_path=root/'content/series03-charts.json'
 series03_data=json.loads(series03_path.read_text(encoding='utf-8')) if series03_path.is_file() else {}
 for a in data['articles']:
     assert re.fullmatch('[a-z0-9-]+',a['id'])
+    validate_videos(a,root)
     im=''
     if a.get('image'):
         im=f'<figure><img src="{e(a["image"] if a["image"].startswith(("https://","http://")) else url+a["image"])}" alt="{e(a.get("imageAlt"))}" style="width:100%;height:auto">'+(f'<figcaption>{e(a["imageCaption"])}</figcaption>' if a.get('imageCaption') else '')+'</figure>'
@@ -67,10 +69,14 @@ for a in data['articles']:
                 body+=f'<section class="series-intent" aria-label="기획의도" style="{intent_style}"><h2 class="feature-heading" style="font-size:1.05rem;margin:0 0 12px;">기획의도</h2>'
                 in_intent=True
             elif heading: body+=f'<h2 class="feature-heading">{e(heading)}</h2>'
-            paragraph=linkify(e(p))
-            if in_intent and p.startswith('**') and p.endswith('**'): paragraph=f'<strong>{e(p[2:-2])}</strong>'
-            if in_intent: body+=f'<p style="font-size:inherit;line-height:inherit;margin:0 0 10px;">{paragraph}</p>'
-            else: body+=f'<p>{paragraph}</p>'
+            for part in segments(p,[v for v in a.get('videos',[]) if v.get('after')==i]):
+                if isinstance(part,dict):
+                    body+=video_html(part,url)
+                    continue
+                paragraph=linkify(e(part))
+                if in_intent and part.startswith('**') and part.endswith('**'): paragraph=f'<strong>{e(part[2:-2])}</strong>'
+                if in_intent: body+=f'<p style="font-size:inherit;line-height:inherit;margin:0 0 10px;">{paragraph}</p>'
+                else: body+=f'<p>{paragraph}</p>'
             if in_intent and i==(0 if a['id'] in ('20261212-gimpo-transport-series-03','20261216-gimpo-transport-series-04') else 8):
                 body+='</section>'
                 in_intent=False

@@ -1,6 +1,7 @@
 """Deterministic pre-deployment checks. Network failures are warnings only."""
 import argparse, datetime, json, re, sys, urllib.request, urllib.parse
 from pathlib import Path
+from article_video import validate_videos
 from concurrent.futures import ThreadPoolExecutor
 from xml.etree import ElementTree
 
@@ -24,6 +25,8 @@ def check(root, baseline=None):
         if type(a.get("priority")) is not int or not 1<=a["priority"]<=200: errors.append(f"{i}: invalid priority")
         body=a.get("body")
         if not isinstance(body,list) or not body or any(not isinstance(p,str) or not p.strip() for p in body): errors.append(f"{i}: invalid body")
+        try: validate_videos(a,root)
+        except (ValueError,TypeError) as exc: errors.append(f"{i}: {exc}")
         sources=a.get("sources")
         original_column = i == "20261211-ai-trust-column" and a.get("category") == "column" and a.get("type") == "위원장 칼럼"
         if not isinstance(sources,list) or (not sources and not original_column): errors.append(f"{i}: missing sources"); sources=[]
