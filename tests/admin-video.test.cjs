@@ -1,0 +1,27 @@
+const {JSDOM}=require('jsdom'),fs=require('node:fs'),assert=require('node:assert/strict');
+const d=new JSDOM(fs.readFileSync('admin.html','utf8'),{url:'https://gimpo-rebuilding.github.io/magazine/admin.html',runScripts:'outside-only'});
+const w=d.window;w.__assert=assert;w.__console=console;w.HTMLElement.prototype.scrollIntoView=function(){};
+w.eval(fs.readFileSync('assets/js/article-video.js','utf8'));
+const script=fs.readFileSync('assets/js/admin.js','utf8').replace(/^import .*?;\n/,'const createClient=()=>({auth:{getSession:async()=>({data:{session:null},error:null})}});\n');
+w.eval(script+`
+const assert=window.__assert;
+const article={id:'test',title:'테스트',date:'2026-12-28',body:['가😀나다','두번째'],image:'assets/images/test.png',sources:[{label:'원문',url:'https://example.com/'}],figures:[],videos:[]};
+resetEditor(article);
+const editorEl=$('articleBody');const r=document.createRange();r.setStart(editorEl.firstChild.firstChild,3);r.collapse(true);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);rememberSelection();
+window.prompt=()=> 'https://www.youtube.com/shorts/jBaqQ4atS7Q';
+$('addArticleVideo').click();
+assert.equal(editorEl.querySelectorAll('span.editor-video').length,1);
+let out=serializeRich();
+assert.equal(JSON.stringify(out.body),JSON.stringify(article.body));assert.equal(out.videos[0].after,0);assert.equal(out.videos[0].offset,2);
+const a=build();assert.equal(a.videos[0].youtubeId,'jBaqQ4atS7Q');
+assert.equal(draft().articleVideos.length,1);
+$('previewArticle').click();assert.equal($('articlePreview').querySelectorAll('iframe').length,1);
+resetEditor({...article,videos:a.videos});out=serializeRich();assert.equal(out.videos[0].offset,2);assert.equal(JSON.stringify(out.body),JSON.stringify(article.body));
+editorEl.querySelector('.editor-video button').click();assert.equal(serializeRich().videos.length,0);
+const legacy={...article,body:['가😀나다','두번째'],videos:[{after:1,youtubeId:'jBaqQ4atS7Q',title:'기존 영상'}]};resetEditor(legacy);out=serializeRich();assert.equal(out.videos[0].after,1);assert.equal(out.videos[0].offset,3);assert.equal(out.videos[0].title,'기존 영상');
+const mixed={...article,figures:[{after:0,image:'assets/images/test.png',caption:'설명',alt:'사진'}],videos:[{after:0,offset:2,provider:'facebook',url:'https://www.facebook.com/reel/1164221003152195',ratio:'9:16'}]};resetEditor(mixed);out=serializeRich();assert.equal(out.figures[0].after,0);assert.equal(out.videos[0].after,0);assert.equal(out.videos[0].offset,2);$('previewArticle').click();assert.equal($('articlePreview').querySelectorAll('iframe[src*="facebook.com/plugins/video.php"]').length,1);
+window.prompt=()=> 'https://example.com/movie.mp4';$('addArticleVideo').click();assert.equal(editorEl.querySelectorAll('span.editor-video').length,1);
+assert.equal(document.querySelectorAll('input[accept*="mp4"]').length,0);
+const bold={...article,body:['**가😀나다**','두번째']};resetEditor(bold);const rr=document.createRange();rr.setStart(editorEl.firstChild.querySelector('strong').firstChild,3);rr.collapse(true);sel.removeAllRanges();sel.addRange(rr);rememberSelection();window.prompt=()=> 'https://www.youtube.com/watch?v=jBaqQ4atS7Q';$('addArticleVideo').click();out=serializeRich();assert.equal(out.body[0],'**가😀****나다**');assert.equal(out.videos[0].offset,6);
+window.__console.log('Integrated admin DOM tests PASS: cursor+emoji, existing video, image, draft, preview, deletion, upload rejection, formatting');
+`);
