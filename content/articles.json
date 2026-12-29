@@ -1,6 +1,99 @@
 {
   "articles": [
     {
+      "id": "20261229-us-cuba-international-law-column",
+      "title": "[위원장 칼럼] 미국은 국제법 위에 있는가",
+      "category": "column",
+      "date": "2026-12-29",
+      "type": "위원장 칼럼",
+      "priority": 185,
+      "summary": "쿠바 공습은 강대국의 판단이 국제법보다 앞설 수 있는가라는 질문을 던진다. 동맹과 무조건적인 동조를 구분하고, 쿠바 국민의 주권과 자기결정권을 존중해야 한다.",
+      "body": [
+        "이성호 | 조국혁신당 김포시지역위원장",
+        "미국이 쿠바를 공습했다.",
+        "트럼프 대통령은 쿠바가 미국의 안보를 위협하고 있다는 것을 명분으로 내세웠다. 그러나 쿠바의 공격이 임박했다는 구체적인 증거는 공개하지 않았다. 쿠바 정부는 미국의 주장을 부인하며 외교관계 단절을 선언했다.",
+        "나는 미국에 묻고 싶다.",
+        "어느 나라가 자국의 안보에 위협이 된다고 판단하면 그 나라를 공격해도 되는 것인가?",
+        "그렇다면 국제법은 왜 존재하는가?",
+        "유엔 헌장 제2조는 다른 국가의 영토 보전과 정치적 독립을 침해하는 무력의 위협과 사용을 금지하고 있다. 제51조가 인정하는 자위권 역시 마음에 들지 않는 국가를 마음대로 공격할 수 있는 권리는 아니다.",
+        "그것은 미국에도, 러시아에도, 중국에도 똑같이 적용되어야 한다.",
+        "트럼프 대통령은 쿠바 국민이 자신의 지도자와 미래를 선택할 수 있어야 한다고 말한다.",
+        "옳은 말이다.",
+        "그런데 그 선택을 왜 미국이 대신하려 하는가?",
+        "쿠바의 정치체제를 비판하는 것과 쿠바의 주권을 부정하는 것은 전혀 다른 문제다. 쿠바 국민의 자유와 인권을 존중한다면 그들의 미래를 결정할 권리부터 존중해야 한다.",
+        "올해 베네수엘라와 이란에 이어 쿠바까지 미국의 군사행동 대상이 됐다. 국제사회의 합의보다 강대국 지도자의 판단이 앞서는 세상이 과연 우리가 원하는 국제질서인가.",
+        "대한민국은 미국의 동맹국이다.",
+        "그러나 동맹이라는 이유로 미국의 모든 행동에 정당성을 부여해야 하는 것은 아니다. 오히려 강대국 사이에서 살아온 우리야말로 국가의 주권과 민족의 자기결정권이 얼마나 소중한 것인지 잘 알고 있지 않은가.",
+        "미국의 침략을 규탄하는 것은 반미가 아니다. 국제법과 평화를 지키자는 것이다.",
+        "힘이 곧 법이 되는 세상에서 대한민국의 안전도 보장될 수 없다.",
+        "미국은 군사행동을 중단하고 협상의 자리로 돌아와야 한다.",
+        "쿠바의 미래는 쿠바 국민의 것이다."
+      ],
+      "sources": [
+        {
+          "label": "미 백악관 쿠바 공습 팩트시트(2026.12.28, 미국 정부의 주장)",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/"
+        },
+        {
+          "label": "미 백악관 기자회견 영상(2026.12.28, 본문 사진 원본)",
+          "url": "https://www.whitehouse.gov/videos/president-trump-hosts-a-press-conference-dec-28-2026/"
+        },
+        {
+          "label": "연합뉴스 트럼프 기자회견 보도(2026.12.29)",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261228174752071"
+        },
+        {
+          "label": "쿠바 대표 유엔 기자회견 원문(외교관계 단절 발표)",
+          "url": "https://transcripts.un.org/en/asset/k1o/k1obh81lc9"
+        },
+        {
+          "label": "유엔 사무총장 쿠바 공습 관련 성명",
+          "url": "https://transcripts.un.org/en/asset/k15/k15qcy0gac"
+        },
+        {
+          "label": "유엔 헌장 제2조·제51조",
+          "url": "https://www.un.org/en/about-us/un-charter/full-text"
+        },
+        {
+          "label": "Sarang, HAV Sunrise over La Havana (2019.2.8, Wikimedia Commons, Public Domain)",
+          "url": "https://commons.wikimedia.org/wiki/File:HAV_Sunrise_over_La_Havana.jpg"
+        }
+      ],
+      "tags": [
+        "쿠바",
+        "미국",
+        "국제법",
+        "주권",
+        "평화",
+        "위원장칼럼"
+      ],
+      "image": "assets/images/20261229-us-cuba-international-law-column.jpg",
+      "imageAlt": "미국의 힘을 상징하는 법봉과 쿠바가 표시된 지구본, 균형 저울을 그린 개념 삽화",
+      "imageCaption": "김포매거진 AI 생성 시사 삽화 | 국제법과 국가 주권을 상징적으로 표현한 그림",
+      "thumbnailType": "illustration",
+      "figures": [
+        {
+          "after": 2,
+          "image": "assets/images/figures/20261229-us-cuba-international-law-column-press.jpg",
+          "alt": "쿠바 공습 관련 기자회견에서 발언하는 도널드 트럼프 미국 대통령",
+          "caption": "미 백악관 공식 기자회견 영상(2026.12.28) 화면 갈무리·일부 크롭"
+        },
+        {
+          "after": 7,
+          "image": "assets/images/20261229-us-cuba-international-law-column.jpg",
+          "alt": "법봉과 지구본, 쿠바의 국기와 저울을 그린 시사 삽화",
+          "caption": "김포매거진 AI 생성 시사 삽화 | 실제 공습 장면이 아닌 상징적 표현"
+        },
+        {
+          "after": 11,
+          "image": "assets/images/figures/20261229-us-cuba-international-law-column-havana.jpg",
+          "alt": "쿠바 아바나의 일출과 도시 실루엣",
+          "caption": "쿠바 수도 아바나의 일출(2019.2.8 자료사진, 현재 공습 현장 아님) | Sarang / Wikimedia Commons, Public Domain, 크기 조정"
+        }
+      ],
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "id": "20261229-gimpo-gyeyang-ganghwa-compensation",
       "title": "<후속> 계양~강화 고속도로 보상 절차 시작…1월 11일까지 토지·지장물 열람",
       "category": "news",
