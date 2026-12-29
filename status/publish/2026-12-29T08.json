@@ -1,0 +1,23 @@
+{
+  "slot": "2026-12-29T08",
+  "status": "success",
+  "package_sha256": "6d96f0a2a21f84260572335d7f0ada097d1f319484b7cd9deb93847a86554b71",
+  "commit_sha": "4eef6f8fd20c153dd2f8040f7ff9d3cabb4b21e0",
+  "published_ids": [
+    "20261229-cho-shin-kim-jeong-baek-muan-2nd",
+    "20261229-cho-impeachment-specific-person",
+    "20261228-cho-student-extremist-warning",
+    "20261228-cho-pyeongtaek-theieum",
+    "20261228-cho-pyeongtaek-youth-association",
+    "20261228-cho-pyeongtaek-hospice",
+    "20261228-shin-nonghyup-deposit-tax",
+    "20261228-jeong-baek-women-assembly",
+    "20261228-jeong-gangseo-sports",
+    "20261228-cha-pine-wilt-forum-dec29",
+    "20261228-baek-youth-legislation-seminar",
+    "20261228-kim-jaewon-russian-ambassador"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-29T09:29:38+09:00"
+}
