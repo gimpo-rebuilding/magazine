@@ -36,3 +36,10 @@
 
 /* Persistent reader quick links; no popup or automatic navigation. */
 .gm-quick{position:fixed;right:max(10px,calc((100vw - 1330px)/2));bottom:clamp(24px,12vh,110px);z-index:30;display:flex;flex-direction:column;gap:7px;width:76px}.gm-quick a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:68px;padding:8px 3px;border-radius:9px;font-size:11px;font-weight:700;line-height:1.2;text-align:center;box-shadow:0 2px 8px #102b4629;text-decoration:none}.gm-quick svg{width:26px;height:26px}.gm-quick-join{background:#00398d;color:#fff}.gm-quick-chat{background:#fee500;color:#382323}.gm-quick a:hover{filter:brightness(.94)}@media(min-width:681px) and (max-width:1330px){body:has(.gm-quick){padding-right:86px}}@media(max-width:680px){body:has(.gm-quick){padding-right:58px}.gm-quick{right:5px;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:50px;gap:5px}.gm-quick a{min-height:52px;border-radius:7px;font-size:9px;padding:5px 2px;gap:3px}.gm-quick svg{width:21px;height:21px}.gm-quick a span{max-width:46px;word-break:keep-all}}
+
+/* Keep publisher identification beneath the magazine content. */
+header .mast:has(> .edition:only-child){justify-content:flex-end;padding:10px 0 0;border-bottom:0}
+.gm-footer-identity > .identity{display:block;width:120px;margin:12px auto 0}
+.gm-footer-identity > .identity img{display:block;width:100%;height:auto;max-height:none}
+.gm-footer-identity > .identity strong{font-size:11px;line-height:1.5}
+.gm-footer-identity > .identity strong[hidden]{display:none}
