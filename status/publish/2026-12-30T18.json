@@ -1,12 +1,12 @@
 {
   "slot": "2026-12-30T18",
   "status": "success",
-  "package_sha256": "7685934c52dacf25db85595c582110ccea1868db1dee80729f90a456c486bb6b",
-  "commit_sha": "126557bb01becf6c57e9cfc23ff4d9b03f1bb664",
+  "package_sha256": "52108dab164ec6f0496ff32249a71af5b5e7f0edded8f4fc337944a5fc0565be",
+  "commit_sha": "16419591b92158ca9033b5d835533a30a16bdf3a",
   "published_ids": [
     "20261230-gimpo-newyear-banner-8sites"
   ],
   "error_code": "",
   "error_kind": "",
-  "recorded_at": "2026-12-30T12:05:27+09:00"
+  "recorded_at": "2026-12-30T12:24:23+09:00"
 }
