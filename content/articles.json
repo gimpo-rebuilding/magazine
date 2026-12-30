@@ -1,6 +1,40 @@
 {
   "articles": [
     {
+      "id": "20261230-kim-junhyung-year-end-diplomacy",
+      "title": "김준형, 2026년 외교 10대 이슈 영상 공개…전쟁 속 선거의 의미 조명",
+      "category": "party",
+      "date": "2026-12-30",
+      "type": "뉴스",
+      "priority": 141,
+      "summary": "김준형 조국혁신당 원내대표가 연말 외교 이슈를 정리한 영상을 공개하고, 전쟁이 이어진 가운데 헝가리·미국·이스라엘의 선거에 주목했다.",
+      "body": [
+        "김준형 조국혁신당 원내대표는 30일 페이스북을 통해 올해의 주요 외교 이슈를 정리한 김준형TV 영상을 소개했다. 영상에서는 2026년 국제 정세를 돌아보고 2027년 세계 정세와 한미관계도 전망했다고 밝혔다.",
+        "김 원내대표는 전쟁이 계속되는 상황에서도 헝가리와 미국, 이스라엘의 선거를 돌아보면 올해는 투표의 영향력이 드러난 해라는 평가를 덧붙였다. 이는 김 원내대표가 게시물에서 밝힌 연말 국제정세에 대한 해석이다.",
+        "김 원내대표가 선정한 개별 외교 이슈와 내년 전망의 세부 내용은 아래의 김준형TV 원본 영상에서 확인할 수 있다."
+      ],
+      "sources": [
+        {
+          "label": "김준형 의원 페이스북 | 2026년 10대 외교 이슈",
+          "url": "https://www.facebook.com/joonforpeace/posts/pfbid02qpd27a1Scuqmz5pc5sdL1oxTTsDFFb5A49HVsf7PKKND18ULRnpz87zNc26ErnnDl"
+        },
+        {
+          "label": "김준형TV | 2026년 외교 이슈 정리 영상",
+          "url": "https://www.youtube.com/watch?v=cpXDvjc9V2s"
+        }
+      ],
+      "tags": [
+        "김준형",
+        "외교",
+        "국제정세",
+        "한미관계"
+      ],
+      "image": "assets/images/news/20261223-kim-junhyung-profile.jpg",
+      "imageAlt": "김준형 의원 페이스북 프로필 사진",
+      "imageCaption": "사진=김준형 의원 페이스북 프로필(자료사진, 원글은 영상 링크 게시물)",
+      "thumbnailType": "portrait-card"
+    },
+    {
       "id": "20261230-party-gwangju-housing-cooperative-relief",
       "title": "<후속> 광주 지역주택조합 37% 분쟁…조국혁신당, 전수조사·피해구제 촉구",
       "category": "party",
