@@ -1,0 +1,30 @@
+{
+  "slot": "2026-12-30T08",
+  "status": "success",
+  "package_sha256": "0b4a79f8e655354c841b6eb8123299f71258771895c85688ed1550a31b69afeb",
+  "commit_sha": "0acce7c822f841863a4236cf8f8acaec118e0029",
+  "published_ids": [
+    "20261230-cho-impeachment-separation-powers",
+    "20261230-shin-jeong-kim-geuntae-15th",
+    "20261230-hwang-jeonju-ordinance-site",
+    "20261230-jeong-gangseo-newyear-banner",
+    "20261229-cho-pyeongtaek-farmers-38th",
+    "20261229-cho-pyeongtaek-disabled-welfare",
+    "20261229-cho-pyeongtaek-honam-association",
+    "20261229-hwang-filibuster-regions",
+    "20261229-jeong-lee-eonju-assembly",
+    "20261229-jeong-baek-jaewon-gang-picketing-plenary",
+    "20261229-seo-environment-three-bills",
+    "20261229-cha-baek-constitutional-experts-detail",
+    "20261229-cha-impeachment-preparatory-report",
+    "20261229-cha-student-dialogue-hongik",
+    "20261229-cha-pine-wilt-forum-result",
+    "20261229-baek-goyang-un-ai-hub",
+    "20261229-shin-mokpo-fisheries",
+    "20261229-jeong-gangseo-honam-association",
+    "20261229-park-impeachment-focus"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-30T10:34:11+09:00"
+}
