@@ -1,6 +1,479 @@
 {
   "articles": [
     {
+      "id": "20261231-gimpo-bongseongsan-sunrise-cancel",
+      "title": "<후속> 새해 봉성산 해맞이 행사 취소…결빙·강추위 안전 우려",
+      "category": "news",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 220,
+      "summary": "김포시는 1월 1일 봉성산 해맞이 행사를 취소하고 주요 진입부에 안전관리 인력을 배치하기로 했다.",
+      "body": [
+        "김포시는 31일 하성면 봉성산 재두루미 전망대와 한국가톨릭문화원 주차장에서 2027년 1월 1일 열기로 했던 해맞이 행사를 취소한다고 밝혔다.",
+        "행사를 앞두고 눈이 내린 뒤 기온이 떨어지면서 등산로와 계단, 전망대 데크가 얼어붙을 가능성이 있고, 당일 영하 13도 안팎의 추위가 예보된 데 따른 결정이다. 일출 전 산행과 인파 밀집에 따른 낙상 위험, 응급환자 이송의 어려움도 고려했다.",
+        "시는 개인적으로 해맞이를 하러 오는 시민을 위해 주요 진입부에 안전 인력을 배치하고 산행 자제를 권고할 계획이다. 현장 안전 안내와 시 홈페이지의 추가 공지를 확인할 필요가 있다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 31일 보도자료",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041471"
+        },
+        {
+          "label": "김포매거진 선행 보도",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261223-gimpo-bongseongsan-new-year.html"
+        }
+      ],
+      "tags": [
+        "해맞이",
+        "봉성산",
+        "행사 취소",
+        "안전"
+      ],
+      "image": "assets/images/news/20261231-gimpo-bongseongsan-sunrise-cancel.webp",
+      "imageAlt": "김포시청 전경 자료사진",
+      "imageCaption": "자료사진=김포시 12월 31일 보도자료(시청 전경)",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261231-gimpo-integrated-care-17-agencies",
+      "title": "<후속> 김포시, 17개 기관과 통합돌봄 협약…특화서비스 예산 16억원",
+      "category": "news",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 200,
+      "summary": "12월 31일 통합돌봄과 일상돌봄 제공·협력기관이 협약을 체결했다. 내년 특화서비스를 6종에서 11종으로 확대할 계획이다.",
+      "body": [
+        "김포시는 31일 시청에서 지역사회 통합돌봄 및 일상돌봄서비스 업무협약을 체결했다. 통합돌봄 특화서비스 제공·협력기관 12개와 일상돌봄 제공기관 6개가 참여했으며 중복 참여 기관 1개를 제외하면 모두 17개 기관·단체다.",
+        "내년 지역특화서비스 예산은 올해 3억 원에서 16억 원으로, 서비스 종류는 6종에서 11종으로 늘린다. 선정된 일상생활·주거 분야 제공기관 9곳은 가사와 이동, 식사, 방문목욕·이미용, 주거환경 개선 등을 지원한다.",
+        "보건의료 분야의 의사회와 한의사회는 방문진료 참여를 지원하고 약사회는 방문복약지도 인력을 구성한다. 돌봄이 필요한 청·중장년 및 가족돌봄청년 대상 일상돌봄에는 가사, 식사·영양관리, 병원동행, 심리지원 등이 포함된다.",
+        "시는 참여기관과 대상자 의뢰·연계, 제공인력 교육, 안전사고 예방과 개인정보 보호 등 서비스 품질 관리에 협력할 방침이다. 구체적인 서비스 이용은 대상 요건과 사업별 안내에 따른다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 31일 보도자료",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041497"
+        },
+        {
+          "label": "김포매거진 선행 보도",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261228-gimpo-2027-administrative-changes.html"
+        }
+      ],
+      "tags": [
+        "통합돌봄",
+        "일상돌봄",
+        "보건의료",
+        "복지"
+      ],
+      "image": "assets/images/news/20261231-gimpo-integrated-care-17-agencies.webp",
+      "imageAlt": "통합돌봄 협약서와 참석자",
+      "imageCaption": "사진=김포시 12월 31일 통합돌봄 업무협약 보도자료",
+      "thumbnailType": "photo",
+      "figures": [
+        {
+          "after": 1,
+          "image": "assets/images/figures/20261231-gimpo-integrated-care-agreement-remarks.webp",
+          "alt": "통합돌봄 협약식에서 발언하는 이기형 김포시장",
+          "caption": "사진=김포시 12월 31일 통합돌봄 업무협약 보도자료"
+        }
+      ]
+    },
+    {
+      "id": "20261231-gimpo-guraedong-stream-water-quality",
+      "title": "구래동천 악취 민원 영업장 23곳 점검…11곳 방류수 기준 초과",
+      "category": "news",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 197,
+      "summary": "김포시는 구래동천 주변 방류수 검사 결과 기준을 초과한 11곳에 개선명령과 과태료 총 1,480만원을 부과했다.",
+      "body": [
+        "김포시는 구래동천 악취와 수질오염 민원에 대응해 12월 16일 인근 영업장 23곳에서 현장점검과 방류수 시료 채취를 실시했다고 31일 밝혔다.",
+        "12월 22일 회신된 수질검사 결과 12곳은 기준에 적합했고 11곳은 기준을 초과했다. 시는 하수도법에 따라 기준 초과 영업장에 개선명령을 내리고 과태료 총 1,480만 원을 부과했다.",
+        "시는 오수처리시설의 부적정 운영 개선과 하천 악취·오염 예방을 위해 사후관리 및 현장점검을 이어갈 방침이다. 이번 결과는 구래동천 주변에 대한 특정 점검 결과이며, 관내 모든 영업장의 수질 상태를 나타내지는 않는다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 31일 보도자료",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041496"
+        }
+      ],
+      "tags": [
+        "구래동천",
+        "악취",
+        "수질검사",
+        "환경"
+      ],
+      "image": "assets/images/news/20261231-gimpo-guraedong-stream-water-quality.webp",
+      "imageAlt": "구래동천 주변 방류수 시료 채취",
+      "imageCaption": "사진=김포시 12월 31일 구래동천 수질검사 보도자료",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261231-gimpo-pay-discount-rates-2027",
+      "title": "<후속> 김포페이 평월 8%·명절 15% 할인…가맹점 스티커도 통일",
+      "category": "news",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 195,
+      "summary": "김포시는 2027년 명절 할인율을 10%에서 15%로 확대하고 신규 가맹점 표시 스티커를 배부한다.",
+      "body": [
+        "김포시는 31일 2027년 김포페이 할인율을 평월 8%, 명절 15%로 운영한다고 발표했다. 명절 할인율은 올해 10%보다 5%포인트 높아진다.",
+        "앞서 발표한 대로 1월부터 월 충전한도는 20만 원에서 50만 원으로 늘어나고 보유한도는 200만 원에서 100만 원으로 줄어든다. 보유액이 100만 원을 초과하면 잔액이 기준 이하로 줄어들 때까지 추가 충전을 할 수 없다. 자동충전 기능은 종료된다.",
+        "가맹점 연매출 등록기준은 12억 원 이하에서 15억 원 이하로 완화한다. 시는 구형과 신형 표시가 섞여 있는 문제를 개선하기 위해 새 통일 스티커를 제작·배부하고 기존 스티커를 제거해 교체하도록 안내할 예정이다.",
+        "할인과 충전 한도는 서로 다른 기준이다. 실제 세부 적용 시기 및 이용 조건은 김포페이 앱과 시 홈페이지의 사업별 안내를 확인하면 된다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 31일 보도자료",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041470"
+        },
+        {
+          "label": "김포매거진 선행 보도",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261223-gimpo-local-currency-2027.html"
+        }
+      ],
+      "tags": [
+        "김포페이",
+        "지역화폐",
+        "할인율",
+        "소상공인"
+      ],
+      "image": "assets/images/news/20261231-gimpo-pay-discount-rates-2027.webp",
+      "imageAlt": "김포페이 가맹점 QR 결제 안내 자료사진",
+      "imageCaption": "자료사진=김포시 12월 31일 김포페이 보도자료(기존 가맹점 안내)",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261231-gimpo-birth-postpartum-support-2027",
+      "title": "<후속> 김포 출산축하금 첫째 50만원…산후조리비·영유아 검사도 지원 확대",
+      "category": "news",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 194,
+      "summary": "내년 1월 1일 이후 출생아부터 첫째 출산축하금과 시 자체 산후조리비 지원을 시행한다.",
+      "body": [
+        "김포시는 2027년 1월 1일 이후 출생아부터 출산축하금 지급 범위를 첫째 자녀로 확대한다고 31일 밝혔다. 첫째는 50만 원, 둘째 이상은 100만 원이며 김포시에 주민등록을 두고 180일 이상 계속 거주하는 등 지원 요건을 충족한 가정에 김포페이로 지급한다.",
+        "경기도 산후조리비 지원사업이 2026년 출생아까지 지원하는 것으로 확정된 데 따라 시 자체 산후조리비 사업도 신설한다. 내년 1월 1일 이후 출산에 대해 출산 1회당 50만 원을 김포페이로 지원할 계획이다.",
+        "영유아 발달 정밀검사비 지원 대상은 국가 지원에서 제외된 건강검진 추적검사 요망 판정 영유아까지 확대하고 본인부담금을 최대 20만 원 지원한다. 산모·신생아 건강관리 시 자체사업도 이어가 소득수준과 관계없이 서비스 이용을 지원할 예정이다.",
+        "시는 9월 관련 조례를 개정했으며 이번에 출생 기준일과 금액 등 시행 내용을 공개했다. 신청은 각 사업의 세부 자격과 절차에 따른다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 31일 보도자료",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041467"
+        },
+        {
+          "label": "김포매거진 선행 보도",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261223-gimpo-2027-education-welfare-safety.html"
+        }
+      ],
+      "tags": [
+        "출산축하금",
+        "산후조리비",
+        "영유아",
+        "복지"
+      ],
+      "image": "assets/images/news/20261231-gimpo-birth-postpartum-support-2027.webp",
+      "imageAlt": "이기형 시장과 어린이 자료사진",
+      "imageCaption": "자료사진=김포시 12월 31일 출산·양육 지원 보도자료",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261231-gimpo-education-zone-2026-results",
+      "title": "김포 교육특구 27개 사업 성과 공유…내년 원어민·대학연계 AI·SW 교육 지속 추진",
+      "category": "administration",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 180,
+      "summary": "12월 28일 실무협의회에서 사업 실적을 점검하고 교육혁신선도지역 공모 재응모 방침을 밝혔다.",
+      "body": [
+        "김포시는 28일 시청에서 관련 부서와 김포교육지원청 장학사 등 12명이 참여한 교육특구 4분기 실무협의회를 열었다고 31일 밝혔다. 올해 지역책임돌봄, 글로벌 교육, 미래산업 인재 양성 등 27개 사업의 추진 경과와 성과를 공유했다.",
+        "시는 2026년 9월 발표된 2025년 교육특구 운영성과평가에서 A등급을 받았다고 설명했다. 이번 회의에서는 지속할 필요가 있는 교육사업과 참여 기관의 의견을 검토했다.",
+        "내년에도 원어민 프로그램과 대학 연계 AI·SW 사업을 이어가고 교육혁신선도지역 공모 재응모를 추진할 계획이다. 재응모 결과나 신규 지원액이 확정됐다는 발표는 아니다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 31일 보도자료",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041464"
+        }
+      ],
+      "tags": [
+        "교육특구",
+        "교육지원청",
+        "AI 교육",
+        "교육혁신"
+      ],
+      "image": "assets/images/news/20261231-gimpo-education-zone-2026-results.webp",
+      "imageAlt": "2026년 4분기 교육특구 실무협의회",
+      "imageCaption": "사진=김포시 12월 31일 교육특구 실무협의회 보도자료",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261231-gimpo-tennis-kim-dongju-national",
+      "title": "김포시청 테니스 김동주, 2027년 국가대표 선발",
+      "category": "culture",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 175,
+      "summary": "김동주 선수가 12월 22일 국가대표로 최종 선발됐다. 대표 활동 기간은 2027년 1월부터 12월까지다.",
+      "body": [
+        "김포시청 직장운동경기부 테니스팀 김동주 선수가 대한테니스협회의 국가대표 선발 규정에 따라 지난 22일 2027년 국가대표로 최종 선발됐다고 김포시가 31일 밝혔다. 대표 활동 기간은 1월 1일부터 12월 31일까지다.",
+        "김 선수는 올해 국제테니스연맹(ITF) M15 마안산 대회 복식 우승, 김천 M15 단식 3위와 제81회 한국테니스선수권 단식 3위 등의 성적을 냈다.",
+        "이기형 시장은 30일 김 선수를 만나 축하하고 부상 없이 활동할 수 있도록 지원하겠다는 뜻을 전했다. 시는 김 선수가 모나스티르 국제대회와 2월 국가대표 소집을 거쳐 데이비스컵 출전을 준비할 계획이라고 설명했다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 31일 보도자료",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041463"
+        }
+      ],
+      "tags": [
+        "김동주",
+        "테니스",
+        "국가대표",
+        "김포시청"
+      ],
+      "image": "assets/images/news/20261231-gimpo-tennis-kim-dongju-national.webp",
+      "imageAlt": "김동주 선수와 이기형 김포시장",
+      "imageCaption": "사진=김포시 12월 31일 테니스 국가대표 선발 보도자료",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261231-gimpo-geomdan-church-donation",
+      "title": "<후속> 검단중앙교회, 김포 취약계층 위해 성금 1천만원 기탁",
+      "category": "news",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 154,
+      "summary": "김포시는 28~29일 나눔DAY에서 검단중앙교회도 성금 1천만원을 전달했다고 31일 밝혔다.",
+      "body": [
+        "김포시는 31일 연말 나눔DAY 결과를 발표하며 검단중앙교회가 어려운 시민을 위해 성금 1천만 원을 기탁했다고 밝혔다. 이번 행사는 12월 28일부터 29일까지 진행됐다.",
+        "시가 전날 공개한 기업과 신협 기탁 자료에 이어 이번 발표에서는 관외 기관인 검단중앙교회의 참여가 새롭게 확인됐다. 코린토·코콤·관내 신협의 기부는 같은 나눔 행사에서 전달된 것으로 앞선 보도에 포함됐다.",
+        "성금과 성품은 김포복지재단을 통해 지원이 필요한 시민에게 전달될 예정이다. 시는 내년에도 매월 정례 나눔DAY를 이어갈 계획이다."
+      ],
+      "sources": [
+        {
+          "label": "김포시 12월 31일 보도자료",
+          "url": "https://www.gimpo.go.kr/news/selectBbsNttView.do?bbsNo=466&key=9377&nttNo=1041462"
+        },
+        {
+          "label": "김포매거진 선행 보도",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261230-gimpo-donation-winter.html"
+        }
+      ],
+      "tags": [
+        "나눔DAY",
+        "검단중앙교회",
+        "김포복지재단",
+        "기부"
+      ],
+      "image": "assets/images/news/20261231-gimpo-geomdan-church-donation.webp",
+      "imageAlt": "검단중앙교회 성금 1천만원 전달",
+      "imageCaption": "사진=김포시 12월 31일 나눔DAY 보도자료",
+      "thumbnailType": "photo"
+    },
+    {
+      "id": "20261231-gimpo-fire-newyear-alert",
+      "title": "김포소방서, 31일 오후 6시부터 특별경계근무…1월 4일 오전까지",
+      "category": "news",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 198,
+      "summary": "연말연시 화재에 대비해 1월 4일 오전 9시까지 특별경계근무 제1호를 운영한다.",
+      "body": [
+        "김포소방서는 12월 31일 오후 6시부터 2027년 1월 4일 오전 9시까지 특별경계근무 제1호를 실시한다고 밝혔다. 소방청도 전국 소방관서에 같은 기간의 연말연시 특별경계근무를 발령했다.",
+        "김포소방서가 지역언론에 공개한 자료에 따르면 최근 5년간(2021~2025년) 연말연시 특별경계근무 기간 김포에서는 화재 25건으로 1명이 다치고 약 4억 8천만 원의 재산피해가 발생했다. 부주의가 10건(40%), 전기적 요인이 8건(32%)을 차지했다.",
+        "소방서는 취약지역 예방순찰과 현장 지휘체계를 강화한다. 시민에게는 히터 주변 가연물을 치우고, 라텍스 매트 위 전기장판 사용과 문어발식 콘센트를 피하며, 외출할 때 난방용품의 전원을 끄고 플러그를 분리하도록 안내했다."
+      ],
+      "sources": [
+        {
+          "label": "소방청 12월 24일 특별경계근무 보도자료",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795293&pWise=mMain&pWiseMain=L1"
+        },
+        {
+          "label": "김포신문 | 김포소방서 지역 집계",
+          "url": "https://www.igimpo.com/news/articleView.html?idxno=95539"
+        },
+        {
+          "label": "Kettle News | 12월 31일 신아일보 보도 재수록",
+          "url": "https://www.kettlenews.com/news/2026/12/31/gimpo-fire-station-sets-special-new-year-alert-duty"
+        }
+      ],
+      "tags": [
+        "김포소방서",
+        "연말연시",
+        "화재예방"
+      ],
+      "image": "assets/images/infographics/20261231-gimpo-fire-newyear-alert.svg",
+      "imageAlt": "연말연시 5년간 김포 화재 25건 원인과 특별경계근무 기간",
+      "imageCaption": "인포그래픽=김포매거진, 소방청 및 김포소방서 지역언론 발표 기준",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261231-gimpo-council-kim-manifesto-award",
+      "title": "김계순 김포시의회 의장, 지방선거 매니페스토 약속대상 우수상",
+      "category": "administration",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 181,
+      "summary": "김계순 의장이 29일 한국매니페스토실천본부 주최 지방선거부문 시상식에서 기초지방의원 우수상을 받았다.",
+      "body": [
+        "김계순 김포시의회 의장이 지난 29일 서울 영등포아트홀에서 열린 한국매니페스토실천본부의 2026 지방선거부문 매니페스토 약속대상 시상식에서 기초지방의원 부문 우수상을 받았다. 더팩트와 뉴스1이 이날 수상을 각각 보도했다.",
+        "김 의장은 고촌읍·사우동·풍무동을 지역구로 하는 제9대 김포시의회 전반기 의장이다. 수상 소감에서 시민과의 약속을 임기 중 실제 변화로 만들어야 한다는 입장을 밝혔다.",
+        "이번 수상은 지방선거부문 약속대상으로, 임기 중 전체 공약 이행률에 대한 평가 결과와는 구별된다."
+      ],
+      "sources": [
+        {
+          "label": "더팩트 | 12월 29일 수상 보도",
+          "url": "https://news.tf.co.kr/read/national/2406746.htm"
+        },
+        {
+          "label": "뉴스1 | 12월 29일 수상 보도",
+          "url": "https://www.news1.kr/local/incheon/6402071"
+        },
+        {
+          "label": "김포시의회 | 의장 약력 및 공식 프로필",
+          "url": "https://www.gimpocouncil.go.kr/cnts/bbs/view.php?bbsCd=itc&bbsSubCd=itc0102"
+        }
+      ],
+      "tags": [
+        "김계순",
+        "시의회",
+        "매니페스토"
+      ],
+      "image": "assets/images/officials/person-8.jpg",
+      "imageAlt": "김계순 김포시의회 의장 공식 프로필",
+      "imageCaption": "자료사진=김포시의회 공식 의원 프로필(시상식 사진 아님)",
+      "thumbnailType": "portrait-card"
+    },
+    {
+      "id": "20261231-gimpo-wide-area-transport-plan-5",
+      "title": "<후속> 제5차 광역교통시행계획 확정…신정지선 김포 연장·광역급행철도 신규 반영",
+      "category": "administration",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 205,
+      "summary": "국토부가 22일 확정한 2026~2030 광역교통시행계획의 수도권 계획도에서 김포 관련 철도사업의 신규·계속 구분이 확인된다.",
+      "body": [
+        "국토교통부 대도시권광역교통위원회는 22일 제5차 대도시권 광역교통시행계획(2026~2030년)을 심의·의결했다. 국토부가 공개한 수도권 광역철도 계획도에는 서울 2호선 신정지선 김포 연장과 인천국제공항 제2터미널~교산·장기~원주를 잇는 수도권 광역급행철도가 신규 사업으로 표기돼 있다. 서울 5호선 김포·검단 연장은 계속사업에 포함됐다.",
+        "정부는 광역교통시설 178개 사업의 전체 투자규모를 149조 1천억 원으로 제시했다. 전체 국비 규모는 55조 4천억 원이며, 이 가운데 대광위가 2030년까지 투자할 국비 계획은 약 10조 3천억 원이다. 전국 계획의 총사업비와 김포 개별 사업비는 서로 다르다.",
+        "이 시행계획은 대도시권 광역교통 특별법에 따른 5년 단위 중기 법정계획으로, 앞서 발표된 제5차 국가철도망 구축계획 공청회안과 별개의 계획이다. 관계기관 협의와 타당성 분석 등 후속 절차가 남아 있다. 신규 반영 자체가 착공·개통 시점이나 개별 사업비 집행의 확정을 의미하지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "국토교통부 | 제5차 광역교통시행계획 12월 22일 확정",
+          "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978508"
+        },
+        {
+          "label": "국토교통부 수도권 광역철도 계획도",
+          "url": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/23/04.jpg"
+        },
+        {
+          "label": "관보 | 제5차 광역교통시행계획 고시 열람",
+          "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001798097448058000&isTocOrder=N&tocId=I0000000000000001798000931547000"
+        },
+        {
+          "label": "김포매거진 특별기획 6호",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261227-gimpo-transport-series-06.html"
+        }
+      ],
+      "tags": [
+        "광역교통시행계획",
+        "신정지선",
+        "GTX",
+        "서울5호선"
+      ],
+      "image": "assets/images/infographics/20261231-gimpo-wide-area-transport-plan-5.svg",
+      "imageAlt": "국토부 제5차 광역교통시행계획 수도권 신규·계속 사업 분류 인포그래픽",
+      "imageCaption": "인포그래픽=김포매거진, 국토부 12월 22일 광역교통시행계획 및 계획도 기준",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261231-party-busan-dome-arena-response",
+      "title": "혁신당 부산시당, 북항 돔아레나 후보지 선정 환영…재원·사직야구장 대책 검증 촉구",
+      "category": "party",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 190,
+      "summary": "부산 북항이 정부의 복합형 돔구장 최종 후보지에 선정된 데 대해 조국혁신당 부산시당은 환영하고 재원과 운영계획 검증을 제안했다.",
+      "body": [
+        "문화체육관광부가 31일 부산 북항을 대규모 스포츠·공연 복합형 돔구장의 최종 건립 후보지 중 한 곳으로 선정했다. 부산시 계획은 북항 재개발 랜드마크 부지에 4만 석 이상 규모의 돔아레나를 조성하는 내용이다.",
+        "조국혁신당 부산시당은 후보지 선정을 환영하는 논평을 냈다고 뉴시스와 연합뉴스가 보도했다. 시당은 사업이 시민의 자산이 되도록 협력하는 한편 재원 조달과 운영수지, 공공성을 점검하겠다는 입장이다.",
+        "시당은 부지 매입과 건립에 약 1조 6천억 원이 제시된 데 배후시설 개발비를 더하면 전체 사업비가 3조 원을 넘을 수 있다고 추산했다. 이는 시당의 추산으로 확정 사업비가 아니다. 부산도시공사 38%, 국비·민간투자 각각 31%의 분담안이 실제 자금 조달로 이어질지 검증할 것도 요구했다.",
+        "또한 인접 오페라하우스의 소음과 진동, 행사 중복 시 관객 동선 문제를 설계 단계부터 독립적으로 검증하고 롯데 홈구장 활용과 사직야구장 재건축 방향을 명확히 해야 한다고 제안했다. 부산시장은 사직야구장 관련 후속 논의 결과를 별도로 설명하겠다고 밝혔다."
+      ],
+      "sources": [
+        {
+          "label": "문화체육관광부 | 12월 31일 돔구장 후보지 선정",
+          "url": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22954"
+        },
+        {
+          "label": "뉴시스 | 부산시당 논평·여야 반응",
+          "url": "https://files.newsis.com/view/NISX20261231_0003931367"
+        },
+        {
+          "label": "연합뉴스 | 12월 31일 부산 정치권 반응",
+          "url": "https://www.yna.co.kr/view/AKR20261231113100051"
+        }
+      ],
+      "tags": [
+        "부산시당",
+        "북항",
+        "돔아레나",
+        "재원조달"
+      ],
+      "image": "assets/images/infographics/20261231-party-busan-dome-arena-response.svg",
+      "imageAlt": "부산 북항 돔아레나 1조 6천억원 제시 재원분담안과 배후시설 포함 시당 추산 구분",
+      "imageCaption": "인포그래픽=김포매거진, 부산시 계획 관련 보도와 혁신당 부산시당 논평 보도 기준",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
+      "id": "20261231-party-hwasun-hospital-final-designation",
+      "title": "<후속> 화순전남대병원 상급종합병원 재지정 최종 탈락…2027~29년 47곳 지정",
+      "category": "party",
+      "date": "2026-12-31",
+      "type": "뉴스",
+      "priority": 188,
+      "summary": "보건복지부가 24일 발표한 제6기 지정 명단에서 화순전남대병원이 제외됐다. 병원은 암 진료 기능을 유지하겠다고 밝혔다.",
+      "body": [
+        "보건복지부는 12월 24일 제6기(2027~2029년) 상급종합병원 47곳을 지정했다. 신청한 63개 기관 가운데 화순전남대학교병원은 최종 명단에 포함되지 않았다. 앞서 심사 결과에 이의를 제기했던 병원은 2011년 지정 이후 약 15년 만에 상급종합병원 지위를 잃게 됐다.",
+        "복지부 지정 결과와 연합뉴스 보도에 따르면 전남광주 지역에서는 전남대학교병원 광주 본원과 조선대학교병원 두 곳이 지정됐다. 연합뉴스는 화순전남대병원이 신생아 중환자실 인력·시설 요건은 갖췄지만 진료 실적 기준에 미달했다고 보도했다.",
+        "병원은 지정 제외가 중증 암 치료 역량과는 무관하며 기존 암 진료 기능과 역할을 유지하고 의료 인프라 투자를 이어가겠다는 입장을 밝혔다. 전남광주통합특별시도 재정 지원 방안 검토를 언급했다.",
+        "앞서 12월 11일 조국혁신당 전남광주시당은 병원 재지정 문제에 관계기관 공동 대응을 촉구한 바 있다. 이번 최종 결과는 그 요구와 이의신청 이후의 새로운 상황이다. 재지정 탈락과 이후 별도 지원 방안은 구별된다."
+      ],
+      "sources": [
+        {
+          "label": "보건복지부 | 12월 24일 제6기 상급종합병원 지정",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795291&pWise=mSub&pWiseSub=C4"
+        },
+        {
+          "label": "연합뉴스 | 12월 24일 최종 재지정 탈락 및 병원 입장",
+          "url": "https://www.yna.co.kr/view/AKR20261224035851054?section=health%2Fall"
+        },
+        {
+          "label": "김포매거진 | 12월 11일 혁신당 시당 공동대응 요구",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261211-hwasun-hospital-joint-response.html"
+        },
+        {
+          "label": "김포매거진 | 12월 20일 이의신청 보도",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261220-hwasun-hospital-appeal.html"
+        }
+      ],
+      "tags": [
+        "화순전남대병원",
+        "상급종합병원",
+        "전남광주시당",
+        "공공의료"
+      ],
+      "image": "assets/images/infographics/20261231-party-hwasun-hospital-final-designation.svg",
+      "imageAlt": "제6기 상급종합병원 지정 63 신청 47 지정 및 전남광주 지정 기관",
+      "imageCaption": "인포그래픽=김포매거진, 보건복지부 12월 24일 지정 결과 및 연합뉴스 보도 기준",
+      "thumbnailType": "infographic",
+      "imagePlacement": "thumbnail-only"
+    },
+    {
       "category": "party",
       "date": "2026-12-31",
       "type": "뉴스",
