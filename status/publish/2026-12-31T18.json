@@ -1,0 +1,13 @@
+{
+  "slot": "2026-12-31T18",
+  "status": "success",
+  "package_sha256": "4d6e1fcccf03b47fb7eacb81026a99957b6471f4457a5d1a0918d22f1af5cb2a",
+  "commit_sha": "eef4e9a1f161aaa7b0e201ac8c3c88eabdcff5c5",
+  "published_ids": [
+    "20261231-cha-hongik-student-dialogue-result",
+    "20261231-cha-impeachment-audit-briefing"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-31T23:30:09+09:00"
+}
