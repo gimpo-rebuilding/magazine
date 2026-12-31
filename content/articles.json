@@ -5,7 +5,7 @@
       "date": "2026-12-31",
       "type": "뉴스",
       "priority": 200,
-      "thumbnailType": "illustration",
+      "thumbnailType": "portrait-card",
       "id": "20261231-lee-hyeonjin-public-agency-outsourced-workers",
       "title": "이현진 노동위원장, 공공기관 지방이전 하청 노동자 고용보장 촉구",
       "summary": "조국혁신당 노동위원회가 공공기관과 정부 부처의 지방이전 과정에서 청소·경비·시설관리 등 하청·용역 노동자의 일자리와 생계도 보호해야 한다고 요구했다.",
@@ -29,9 +29,9 @@
         "하청 노동자",
         "고용승계"
       ],
-      "image": "assets/images/illustrations/20261231-lee-hyeonjin-public-agency-outsourced-workers.webp",
-      "imageAlt": "공공기관 이전 과정에서 시설관리·청소·경비 노동자의 고용 문제를 표현한 개념 삽화",
-      "imageCaption": "삽화=김포매거진 제작(AI 생성·개념 이미지, 실제 인물이나 현장 사진 아님)"
+      "image": "assets/images/news/20261231-lee-hyeonjin-profile.png",
+      "imageAlt": "이현진 노동위원장 자료사진",
+      "imageCaption": "자료사진=이현진 위원장 페이스북 제공(인물 부분 발췌)"
     },
     {
       "category": "party",
