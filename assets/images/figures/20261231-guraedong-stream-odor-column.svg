@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="구래동천 점검 결과와 사후 검증 과제">
+<rect width="800" height="450" rx="0" fill="#f4f7f8"/>
+<g font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif"><text x="40" y="51" fill="#132d3a" font-size="28" font-weight="700">구래동천 방류수 점검 결과</text><text x="40" y="81" fill="#465d66" font-size="17">12월 16일 영업장 23곳 조사 · 12월 22일 검사 결과</text>
+<rect x="40" y="108" width="720" height="68" rx="10" fill="#b64f32"/>
+<path d="M50 108 H415.65 V176 H50 Q40 176 40 166 V118 Q40 108 50 108 Z" fill="#26756c"/>
+<text x="228" y="151" font-size="25" font-weight="700" text-anchor="middle" fill="#fff">12곳 준수</text><text x="588" y="151" font-size="25" font-weight="700" text-anchor="middle" fill="#fff">11곳 초과</text>
+<text x="588" y="204" font-size="18" font-weight="700" text-anchor="middle" fill="#a7442a">점검 대상의 47.8%</text>
+<rect x="40" y="230" width="330" height="126" rx="12" fill="#dcebea"/><text x="62" y="261" font-size="17" font-weight="700" fill="#28645c">12월 31일 발표된 조치</text><text x="62" y="299" font-size="24" font-weight="700" fill="#173e3a">개선명령</text><text x="62" y="333" font-size="24" font-weight="700" fill="#173e3a">과태료 1,480만원</text>
+<path d="M381 292 H416" fill="none" stroke="#72858b" stroke-width="3"/><path d="M410 285 L418 292 L410 299" fill="none" stroke="#72858b" stroke-width="3"/>
+<rect x="430" y="230" width="330" height="126" rx="12" fill="#fff" stroke="#78909c" stroke-width="2" stroke-dasharray="7 5"/><text x="452" y="261" font-size="17" font-weight="700" fill="#455a64">다음 단계 · 칼럼 제안</text><text x="452" y="299" font-size="22" font-weight="700" fill="#132d3a">재검사 적합 여부</text><text x="452" y="333" font-size="22" font-weight="700" fill="#132d3a">실제 악취 감소 확인</text>
+<text x="40" y="390" fill="#455a64" font-size="17">※ 방류수 기준 초과 비율이며 악취 측정 결과가 아닙니다.</text><text x="40" y="422" fill="#526b75" font-size="15">출처: 김포시 보도자료(2026.12.31) | 김포매거진 편집부</text></g></svg>
