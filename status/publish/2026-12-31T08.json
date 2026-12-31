@@ -1,0 +1,25 @@
+{
+  "slot": "2026-12-31T08",
+  "status": "success",
+  "package_sha256": "c36f0a4c9304fd1095a797436f92b1726c3a79a4901ebdda5f41d22e1190eca4",
+  "commit_sha": "942a4fd27bb4f96a19bca27bf1f59ca8f76a8d64",
+  "published_ids": [
+    "20261231-cho-impeachment-duty-testimony",
+    "20261231-cho-newyear-welfare-alliance",
+    "20261230-cho-teachers-declaration",
+    "20261230-cho-gwangju-lecture-townhall",
+    "20261230-cho-pyeongtaek-oseong-meetings",
+    "20261230-shin-seo-yeongam-winter-rain",
+    "20261230-shin-kbc-player-change",
+    "20261230-jeong-keunbyeol-scholarship",
+    "20261230-jeong-gangseo-resident-autonomy",
+    "20261230-jeong-jeju-expatriate-press",
+    "20261230-cha-prosecution-abuse-argument",
+    "20261231-baek-2026-report",
+    "20261230-baek-first-home-tax-act",
+    "20261230-seo-wildlife-act"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2026-12-31T09:28:17+09:00"
+}
