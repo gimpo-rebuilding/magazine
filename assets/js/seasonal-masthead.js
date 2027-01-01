@@ -1,8 +1,6 @@
-/* Seasonal masthead: homepage-only, KST Jan 1–7 2027. No article/admin changes. */
+/* Seasonal masthead: public magazine reader pages, KST Jan 1–7 2027. */
 (function () {
   'use strict';
-  const query = new URLSearchParams(location.search);
-  if (['article', 'section', 'search'].some(key => query.has(key))) return;
   const dayKst = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
   if (dayKst < '2027-01-01' || dayKst > '2027-01-07') return;
   const brand = document.querySelector('header > .brand');
