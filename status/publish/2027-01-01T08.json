@@ -1,0 +1,20 @@
+{
+  "slot": "2027-01-01T08",
+  "status": "success",
+  "package_sha256": "b3d0380c780335ce443f400dee312bfa94b8d3c66af5a1283a9f6bdd2f304e4a",
+  "commit_sha": "bc8409564c6ff8dda92021c7b71026d0b72ee50d",
+  "published_ids": [
+    "20270101-shin-newyear-message",
+    "20261231-shin-hwang-gang-buan-byeonsan",
+    "20261231-shin-jeong-baek-local-tax-pass",
+    "20261231-kim-sunmin-ytn-normalization",
+    "20261231-cha-2026-report",
+    "20261231-baek-national-pension-one-person",
+    "20261231-baek-rare-disease-forum",
+    "20261231-park-impeachment-questions",
+    "20261230-gang-iksan-yearend"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2027-01-01T09:33:03+09:00"
+}
