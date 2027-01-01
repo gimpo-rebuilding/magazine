@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="720" viewBox="0 0 800 720">
+<rect width="800" height="720" fill="#f6f8fb"/>
+<rect x="22" y="20" width="756" height="680" rx="14" fill="#fff" stroke="#d5e0eb"/>
+<g font-family="Noto Sans CJK KR, Arial, sans-serif" fill="#163655">
+<text x="51" y="68" font-size="32" font-weight="700">2027, 생활의 변화를 읽는 숫자</text>
+<text x="52" y="101" font-size="16" fill="#526779">각 지표별로 단위가 다릅니다. 서로 다른 지표의 길이는 비교하지 않습니다.</text>
+<g transform="translate(52 122)">
+<text y="21" font-size="20" font-weight="700">01  골드라인 출근 배차</text><text x="695" y="20" text-anchor="end" font-size="15" fill="#526779">구래역 기준 5회 구간 · 초</text>
+<rect y="38" width="600" height="17" rx="5" fill="#e6edf4"/><rect y="38" width="600" height="17" rx="5" fill="#aebdcc"/><text x="614" y="53" font-size="15">150</text>
+<rect y="63" width="600" height="17" rx="5" fill="#e6edf4"/><rect y="63" width="520" height="17" rx="5" fill="#1a6498"/><text x="533" y="78" font-size="15" font-weight="700">130</text>
+<text y="105" font-size="16" fill="#37617c">2026.12.31부터 5회 적용 발표 · 2027년 3~4월 15회 확대 계획</text>
+</g>
+<path d="M52 250H748" stroke="#d9e3eb"/>
+<g transform="translate(52 265)">
+<text y="22" font-size="20" font-weight="700">02  김포페이 월 충전한도</text><text x="695" y="20" text-anchor="end" font-size="15" fill="#526779">만원</text>
+<rect y="38" width="600" height="17" rx="5" fill="#e6edf4"/><rect y="38" width="240" height="17" rx="5" fill="#aebdcc"/><text x="254" y="53" font-size="15">20</text>
+<rect y="63" width="600" height="17" rx="5" fill="#e6edf4"/><rect y="63" width="600" height="17" rx="5" fill="#1a6498"/><text x="614" y="78" font-size="15" font-weight="700" fill="#163655">50</text>
+<text y="106" font-size="16" fill="#37617c">2027.1.1부터 변경 · 평월 8%, 명절 15% 할인 운영계획</text>
+</g>
+<path d="M52 395H748" stroke="#d9e3eb"/>
+<g transform="translate(52 411)">
+<text y="22" font-size="20" font-weight="700">03  통합돌봄 지역특화서비스 예산</text><text x="695" y="20" text-anchor="end" font-size="15" fill="#526779">억원</text>
+<rect y="38" width="600" height="17" rx="5" fill="#e6edf4"/><rect y="38" width="112.5" height="17" rx="5" fill="#aebdcc"/><text x="126" y="53" font-size="15">3</text>
+<rect y="63" width="600" height="17" rx="5" fill="#e6edf4"/><rect y="63" width="600" height="17" rx="5" fill="#1a6498"/><text x="614" y="78" font-size="15" font-weight="700">16</text>
+<text y="106" font-size="16" fill="#37617c">2026년 대비 2027년 계획 · 서비스 6종 → 11종</text>
+</g>
+<rect x="52" y="550" width="696" height="77" rx="7" fill="#eaf2f8"/>
+<text x="69" y="577" font-size="16" font-weight="700">시민의 확인 기준</text>
+<text x="69" y="604" font-size="15">실제 통근시간 · 일상 결제 편의 · 돌봄 대기시간과 이용률</text>
+<rect x="52" y="645" width="15" height="15" rx="3" fill="#aebdcc"/><text x="76" y="658" font-size="13">변경 전</text>
+<rect x="153" y="645" width="15" height="15" rx="3" fill="#1a6498"/><text x="177" y="658" font-size="13">변경 후 또는 올해 계획</text>
+<text x="52" y="680" font-size="12" fill="#536678">출처: 김포시 2026.12.30 골드라인 / 12.31 김포페이·통합돌봄 보도자료 | 2027.1.1 기준</text>
+</g></svg>

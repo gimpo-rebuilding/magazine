@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="435" viewBox="0 0 800 435">
+<rect width="800" height="435" fill="#f6f8fb"/><rect x="18" y="18" width="764" height="399" rx="12" fill="#fff" stroke="#d4e1ed"/>
+<g font-family="Noto Sans CJK KR, Arial, sans-serif" fill="#153756">
+<text x="45" y="58" font-size="26" font-weight="700">2026년 김포시 시정 만족도</text><text x="45" y="84" font-size="15" fill="#536678">성인 시민 1,000명 대면조사 · 2026년 10~11월 · 5점 척도</text>
+<rect x="45" y="105" width="215" height="185" rx="8" fill="#e8f2fa"/>
+<text x="63" y="139" font-size="18" font-weight="700">종합 만족도</text><text x="63" y="213" font-size="61" font-weight="700" fill="#17649a">3.73</text><text x="63" y="238" font-size="16">5점 만점</text><text x="63" y="264" font-size="15">전년 대비 +0.04점</text>
+<text x="285" y="121" font-size="18" font-weight="700">상대적으로 높게 평가된 분야</text>
+<text x="285" y="152" font-size="15">생활·안전</text><rect x="285" y="161" width="410" height="14" rx="4" fill="#e8edf1"/><rect x="285" y="161" width="341.12" height="14" rx="4" fill="#6593b3"/><text x="637" y="173" font-size="15" font-weight="700">4.16</text>
+<text x="285" y="205" font-size="15">문화·관광·체육</text><rect x="285" y="214" width="410" height="14" rx="4" fill="#e8edf1"/><rect x="285" y="214" width="330.46" height="14" rx="4" fill="#6593b3"/><text x="627" y="227" font-size="15" font-weight="700">4.03</text>
+<text x="285" y="258" font-size="15">보건·복지</text><rect x="285" y="267" width="410" height="14" rx="4" fill="#e8edf1"/><rect x="285" y="267" width="329.64" height="14" rx="4" fill="#6593b3"/><text x="626" y="280" font-size="15" font-weight="700">4.02</text>
+<rect x="45" y="307" width="710" height="66" rx="7" fill="#f6eddc"/><text x="62" y="332" font-size="14" fill="#785a25">조사에서 개선 요구가 가장 높았던 분야</text><text x="62" y="356" font-size="19" font-weight="700">교통   ·   일자리·경제</text><text x="45" y="398" font-size="12" fill="#526779">자료: 김포시 성과관리 만족도 조사(2026.12.29 발표)｜김포매거진 제작</text>
+</g></svg>
