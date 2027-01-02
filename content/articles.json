@@ -70,7 +70,16 @@
       "imageAlt": "에코뮤지엄의 문화 거점과 주민 연구 결과, 전시 탐방 및 문화상품을 연결한 개념도",
       "imageCaption": "편집부 제작 개념도. 자료=김포문화재단(2026년 12월 31일 보도자료). 실제 지리적 위치나 이동 경로를 표시한 지도는 아님.",
       "thumbnailType": "infographic",
-      "imagePlacement": "thumbnail-only"
+      "imagePlacement": "thumbnail-only",
+      "figures": [
+        {
+          "after": 2,
+          "image": "assets/images/news/20270102-gimpo-eco-museum-award.svg",
+          "alt": "에코뮤지엄의 문화 거점과 주민 연구 결과, 전시 탐방 및 문화상품을 연결한 개념도",
+          "caption": "편집부 제작 개념도. 자료=김포문화재단(2026년 12월 31일 보도자료). 실제 지리적 위치나 이동 경로를 표시한 지도는 아님.",
+          "sourceUrl": "https://www.gcf.or.kr/main/pst/view.do?pst_id=news&pst_sn=5825"
+        }
+      ]
     },
     {
       "id": "20270102-cha-impeachment-injunction-response",
@@ -114,7 +123,16 @@
       "imageAlt": "12월 29일 1차 변론준비기일, 1월 2일 가처분 검토 반박, 1월 12일 2차 변론준비기일의 절차 흐름",
       "imageCaption": "편집부 제작 일정 도표. 자료=경향신문·아주경제 2027년 1월 2일 보도. 가처분은 검토 중이며 접수·결정 미확인.",
       "thumbnailType": "infographic",
-      "imagePlacement": "thumbnail-only"
+      "imagePlacement": "thumbnail-only",
+      "figures": [
+        {
+          "after": 2,
+          "image": "assets/images/news/20270102-cha-impeachment-injunction-response.svg",
+          "alt": "12월 29일 1차 변론준비기일, 1월 2일 가처분 검토 반박, 1월 12일 2차 변론준비기일의 절차 흐름",
+          "caption": "편집부 제작 일정 도표. 자료=경향신문·아주경제 2027년 1월 2일 보도. 가처분은 검토 중이며 접수·결정 미확인.",
+          "sourceUrl": "https://www3.ajunews.com/view/20270102153612568"
+        }
+      ]
     },
     {
       "id": "20270102-party-cheonghae-iran-pause",
