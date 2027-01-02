@@ -1,0 +1,14 @@
+{
+  "slot": "2027-01-02T08",
+  "status": "success",
+  "package_sha256": "f5110bb8bd7c0487c54b5c58ae06c1dd05de118d18d1a7639125f945bb71e79e",
+  "commit_sha": "27a378cf0b99558631ed1a176cf96b3a8e265202",
+  "published_ids": [
+    "20270101-shin-jeong-baek-bongha-pyeongsan-followup",
+    "20270101-lim-everyone-recovery",
+    "20270101-lim-gangneung-promise"
+  ],
+  "error_code": "",
+  "error_kind": "",
+  "recorded_at": "2027-01-02T09:41:23+09:00"
+}
