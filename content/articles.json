@@ -1,6 +1,50 @@
 {
   "articles": [
     {
+      "id": "20270102-party-cheonghae-iran-pause",
+      "title": "조국혁신당, 이란 공습 재개에 청해부대 추가 파견 보류·국회 재논의 촉구",
+      "category": "party",
+      "date": "2027-01-02",
+      "type": "뉴스",
+      "priority": 190,
+      "summary": "박병언 선임대변인은 2일 공식 논평에서 중동 정세가 급변한 상황을 이유로 청해부대 추가 파견과 확대 구역 작전의 보류를 요구했다.",
+      "body": [
+        "미국과 이스라엘이 이란에 대한 공습을 재개하면서 중동 정세가 악화된 가운데, 조국혁신당은 2일 청해부대 파견연장 동의안에 대한 국회의 재논의를 촉구했다. 박병언 선임대변인이 당 공식 페이스북에 공개한 논평을 통해 추가 전력 파견과 확대 구역의 작전을 즉각 보류해야 한다고 밝혔다.",
+        "박 대변인은 정부가 전쟁 불개입 방침을 밝혔더라도 분쟁 당사국이 한국을 참전국으로 받아들이면 장병과 교민, 선원의 안전이 위태로워질 수 있다고 주장했다. 우리 국민 보호라는 청해부대의 임무를 넘어 다른 나라의 전쟁에 관여해서는 안 된다는 입장이다.",
+        "앞서 국회는 지난해 12월 29일 청해부대 파견연장 수정동의안을 가결했다. 이데일리의 2일 보도에 따르면 파견 기간을 연장하고 작전구역을 확대하되 전쟁 불개입 원칙과 장병 안전을 부대의견에 명시했다. 정부는 국민과 선박 보호가 목적이라는 입장을 내놓은 바 있다.",
+        "뉴시스는 2일 국가안보실이 중동 정세와 대응책을 점검할 계획이며 외교부도 재외국민 보호 대책회의를 소집했다고 보도했다. 조국혁신당의 파견 보류·철회 요구는 당의 공식 입장이며, 실제 파견 계획의 변경이나 철회 결정이 확인된 것은 아니다."
+      ],
+      "sources": [
+        {
+          "label": "조국혁신당 공식 페이스북 | 박병언 선임대변인 1월 2일 논평",
+          "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid03DEjNtktYxj4YKEqmV6LRrRtNCmYy8Aa3kBMA53kgRqB36UmjEeoE6J5S5jqJm9Ql"
+        },
+        {
+          "label": "이데일리 | 1월 2일 청해부대 파견연장 동의안과 중동 정세",
+          "url": "https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01334966648593784"
+        },
+        {
+          "label": "뉴시스 | 국가안보실·외교부 대응",
+          "url": "https://files.newsis.com/view/NISX20270102_0003932699"
+        },
+        {
+          "label": "김포매거진 | 12월 30일 파견 연장 관련 브리핑",
+          "url": "https://gimpo-rebuilding.github.io/magazine/articles/20261230-park-briefing-muan-dispatch.html"
+        }
+      ],
+      "tags": [
+        "조국혁신당",
+        "박병언",
+        "청해부대",
+        "이란",
+        "재외국민 보호"
+      ],
+      "image": "assets/images/news/20261228-park-byeongeon-recusal.jpg",
+      "imageAlt": "박병언 조국혁신당 선임대변인 자료사진",
+      "imageCaption": "자료사진=박병언 페이스북(김포매거진 2026년 12월 28일 보도에서 확인한 인물사진).",
+      "thumbnailType": "portrait-card"
+    },
+    {
       "id": "20270101-lim-gangneung-promise",
       "title": "임명희, 강릉 새해 약속…“믿고 맡길 수 있는 대안, 확실한 대체재로 거듭나겠다”",
       "category": "party",
